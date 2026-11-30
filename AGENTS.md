@@ -8,6 +8,10 @@ Before creating or modifying any FHIR profile, extension, value set, code system
 
 New clinical forms follow `docs/new-form.ru.md`.
 
+## Opening a pull request
+
+Before opening a pull request, follow `.claude/skills/create-dhp-pr/SKILL.md`: it applies the mechanical fixes from the modelling guidelines and the terminology quality checklist to what the branch changes, runs the checks and the build, and then opens the PR.
+
 ## Build Commands
 - **Full build**: `scripts/_genonce.sh` (runs SUSHI itself - don't run SUSHI separately)
 - **Narrative only**: `scripts/fast-narrative-rebuild.sh` re-renders `input/pagecontent/*.md` in all languages without the publisher
