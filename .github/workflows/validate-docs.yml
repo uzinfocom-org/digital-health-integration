@@ -31,8 +31,9 @@ jobs:
       - name: Install Sushi
         run: sudo npm install -g fsh-sushi
 
-      # Validate with the same official publisher that release.yml publishes with:
-      # the optimised 3.0.0 build could not match UZ Core 0.13.0's Encounter.type slice.
+      # Validate with an official publisher release: the optimised 3.0.0 build could not
+      # match UZ Core 0.13.0's Encounter.type slice. Pinned to 3.0.5 since 3.0.6+ take
+      # 90+ minutes here instead of ~20.
       - name: Install IG publisher
         run: |
           # Download the IG Publisher directly rather than via scripts/_updatePublisher.sh.
@@ -41,7 +42,7 @@ jobs:
           # the whole build. Fetching the jar directly avoids the broken check.
           mkdir -p input-cache
           curl -fL --retry 4 --retry-delay 10 -o input-cache/publisher.jar \
-            https://github.com/HL7/fhir-ig-publisher/releases/latest/download/publisher.jar
+            https://github.com/HL7/fhir-ig-publisher/releases/download/3.0.5/publisher.jar
           file input-cache/publisher.jar | grep -q "Java archive" || { echo "::error::publisher.jar download invalid"; exit 1; }
 
       - name: Check that the IG builds successfully
