@@ -40,7 +40,6 @@ unused ValueSet/ballard-male-genital-maturity-vs
 unused ValueSet/ballard-plantar-surface-vs
 unused ValueSet/ballard-popliteal-angle-vs
 unused ValueSet/ballard-square-window-vs
-unused ValueSet/cyanosis-distribution-vs
 unused ValueSet/diagnosis-role-integration-vs
 unused ValueSet/ear-morphology-vs
 unused ValueSet/form-003-observation-code-vs

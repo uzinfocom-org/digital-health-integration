@@ -4,6 +4,8 @@
 
 [Form 097 LOINC Displays](CodeSystem-form-097-loinc-supplement-cs.html): 097-shaklda ishlatiladigan LOINC kodlarining o'zbekcha va ruscha nomlari.
 
+[Form097 Cyanosis Distribution to SNOMED CT](ConceptMap-cyanosis-distribution-cm.html): DMED ning sianoz tarqalishi kodlarini [Form097 Cyanosis Distribution ValueSet](ValueSet-cyanosis-distribution-vs.html) endi ishlatadigan SNOMED CT Generalized va Perioral kvalifikatorlariga moslaydi.
+
 #### O'zgartirildi
 
 [003-shakl](form-003-mapping.html), [066-shakl](form-066-mapping.html) va [066-1-shakl](form-066-1-mapping.html) kasallik boshlanishidan yotqizilgunga qadar o'tgan vaqtni kodlangan kategoriya o'rniga LOINC 77977-7 Illness duration kodi va DMED kategoriyasidan olingan soatlardagi oraliq bilan yozadi. 066 va 066-1-shakllar yo'llanma mavjudligini SNOMED CT 3457005 Patient referral kodi bilan, 003-shakl esa dinamikadagi ahvolni 278844005 General clinical state kodi bilan LOINC hujjat kodlari o'rniga kodlaydi.

@@ -4,6 +4,8 @@
 
 [Form 097 LOINC Displays](CodeSystem-form-097-loinc-supplement-cs.html): узбекские и русские названия кодов LOINC, используемых в форме 097.
 
+[Form097 Cyanosis Distribution to SNOMED CT](ConceptMap-cyanosis-distribution-cm.html): сопоставляет коды DMED распространённости цианоза с квалификаторами SNOMED CT Generalized и Perioral, которые теперь использует [Form097 Cyanosis Distribution ValueSet](ValueSet-cyanosis-distribution-vs.html).
+
 #### Изменено
 
 [Blood Service Operations](CodeSystem-blood-component-processing-cs.html) (ранее Blood component processing operations): добавлен код контроля качества продукта крови.
