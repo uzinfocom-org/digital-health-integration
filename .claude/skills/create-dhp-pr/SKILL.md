@@ -97,7 +97,8 @@ python3 .claude/skills/create-dhp-pr/scripts/check-concepts.py <CodeSystem-id> .
 Do not add lines to `.github/scripts/check_terminology_baseline.txt`; when you fix
 a problem listed there, remove its line. Pass `check-concepts.py` the ids of the
 CodeSystems the branch adds or changes; without ids it checks every CodeSystem in
-the IG, which reports problems that are not this branch's.
+the IG, which reports problems that are not this branch's. If you change the script, run
+`python3 .claude/skills/create-dhp-pr/tests/test_check_concepts.py`.
 
 Open `output/qa.html` and fix the new errors and warnings rather than adding
 lines to `input/ignoreWarnings.txt`. If a fix changes the build result, build
