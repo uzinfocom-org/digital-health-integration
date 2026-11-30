@@ -66,12 +66,12 @@ A few fixes need more than the rule says:
   own profiles. Profiles here have descriptive names (`BloodDonorEligibilityFlag`,
   `blood-donor-eligibility-flag`) and derive from the UZ Core profile where one
   exists.
-- For checklist rules 2.2, 2.3, 2.4 and 2.8, run `scripts/check-concepts.py` from this
-  skill (stage 4) and fix every error it reports. Its warnings are often
-  legitimate (a shared term, a `#` in a LOINC-style name) or need a translation
-  (a concept with no term in the CodeSystem's language): fix the obvious slips,
-  such as a backslash where a slash was meant, and list the rest as judgement
-  items.
+- For checklist rules 2.2, 2.3, 2.4 and 2.8, run `scripts/check-concepts.py`
+  from this skill (stage 4) and fix every error it reports on a concept the
+  branch adds or changes. Its warnings are often legitimate (a shared term, a
+  `#` in a LOINC-style name) or need a translation (a concept with no term in
+  the CodeSystem's language): fix the obvious slips, such as a backslash where a
+  slash was meant, and list the rest as judgement items.
 - If the branch works around something UZ Core has merged but not released, the
   workaround is tracked by an issue labelled `needs-core-release`, and every spot
   to undo carries a `CORE-RELEASE #<issue>` comment.
@@ -98,8 +98,9 @@ python3 .claude/skills/create-dhp-pr/scripts/check-concepts.py <CodeSystem-id> .
 
 Do not add lines to `.github/scripts/check_terminology_baseline.txt`; when you fix
 a problem listed there, remove its line. Pass `check-concepts.py` the ids of the
-CodeSystems the branch adds or changes; without ids it checks every CodeSystem in
-the IG, which reports problems that are not this branch's. If you change the script, run
+CodeSystems the branch adds or changes; without ids it checks every CodeSystem in the IG. It reports every concept
+in a CodeSystem, including ones the branch did not touch, so fix only those
+the branch adds or changes. If you change the script, run
 `python3 .claude/skills/create-dhp-pr/tests/test_check_concepts.py`.
 
 Open `output/qa.html` and fix the new errors and warnings rather than adding
