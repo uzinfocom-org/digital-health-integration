@@ -1,8 +1,8 @@
-Profile: Form066SurgicalProcedure
+Profile: SurgicalProcedure
 Parent: UZCoreProcedure
 Id: form-066-surgical-procedure
-Title: "Form 066 Surgical Procedure"
-Description: "An operation recorded in the surgical procedures section of a form 066 hospital discharge summary. The operation code is an ICHI stem code, narrowed to the codes DMED carries."
+Title: "Surgical procedure"
+Description: "An operation recorded in the surgical procedures section of a form, coded with an ICHI stem code narrowed to the codes DMED carries. The id and canonical URL still name form 066, where the profile was first used, and are kept for backwards compatibility."
 * ^experimental = true
 * ^status = #active
 * ^date = "2026-09-28"

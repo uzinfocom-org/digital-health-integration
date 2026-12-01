@@ -4,8 +4,18 @@
 # (And include comments like this justifying why)
 # See https://github.com/FHIR/sample-ig/blob/master/input/ignoreWarnings.txt for examples
 
+# Publisher issue where codesystems and valuesets can no longer share the same title, as in the core IG
+There are multiple resources with the same title%
+
+# DMED has two tokens for the same stool culture test, so both map to 625-4 as equivalent
+%The codes stool-culture and feces_back_seeding are both mapped to 625-4 as 'equivalent'%
+
 # Faulty error in IG publisher, this link does work
 The link 'https://dhp.uz/fhir/core/%
+
+# The modelling guidelines give an original CodeSystem and the ValueSet over it the same title; the
+# publisher flags that as a duplicate table of contents entry - uz.dhp.core suppresses it for every title
+There are multiple resources with the same title [DMED dispensary disease nature]%
 
 # SDC only publishes for R4 (no R5 package exists); we depend on it cross-version so the
 # sdc-questionnaire-calculatedExpression used by the DMED screening questionnaires resolves - same suppression as in uz.dhp.core
@@ -94,3 +104,6 @@ The Target Code System http://hl7.org/fhir/sid/icd-10 is not fully defined and p
 # every diagram, so the two inline diagrams on the screening page share ids. Remove once the
 # template makes diagram ids unique per diagram (https://github.com/HL7/ig-template-base2/pull/55).
 %cervical-breast-cancer-screening.html: The html source has duplicate element ids: ent0001%
+
+# CI workflows and editors use the helper scripts in scripts/ and .github/scripts/; the IG Publisher never runs them. Root-folder scripts stay an error and aren't covered by this
+% in sub-folders: %

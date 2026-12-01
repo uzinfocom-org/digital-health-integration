@@ -11,6 +11,7 @@ Alias: $bodysite = http://hl7.org/fhir/ValueSet/body-site
 Alias: $bodySite-condition = http://hl7.org/fhir/ValueSet/body-site
 Alias: $clinical-findings = http://hl7.org/fhir/ValueSet/clinical-findings
 Alias: $condition-clinical = http://terminology.hl7.org/CodeSystem/condition-clinical
+Alias: $condition-disease-course = http://hl7.org/fhir/StructureDefinition/condition-diseaseCourse
 Alias: $condition-ver-status = http://terminology.hl7.org/CodeSystem/condition-ver-status
 Alias: $condition-verification-status = http://terminology.hl7.org/CodeSystem/condition-ver-status
 Alias: $consent-action = http://terminology.hl7.org/CodeSystem/consentaction

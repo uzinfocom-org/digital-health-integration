@@ -669,7 +669,7 @@ Usage: #inline
 
 
 Instance: procedure-surgery-066
-InstanceOf: Form066SurgicalProcedure
+InstanceOf: SurgicalProcedure
 Usage: #inline
 * language = #en
 * status = #completed

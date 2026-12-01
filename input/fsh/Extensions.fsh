@@ -172,3 +172,15 @@ Context: ServiceRequest
 * value[x] only CodeableConcept
 * value[x] 1..1
 * valueCodeableConcept from OrdersFundingResolutionVS (required)
+
+// dispensary registration (Д-учёт)
+Extension: DispensaryDiseaseEpisodicity
+Id: dispensary-disease-episodicity
+Title: "Dispensary Disease Episodicity"
+Description: "Whether the disease for which a patient is placed under dispensary observation was detected for the first time in the patient's life or for the first time in the current year."
+Context: Condition
+* ^status = #draft
+* ^experimental = true
+* value[x] 1..1
+* value[x] only CodeableConcept
+* valueCodeableConcept from DispensaryDiseaseEpisodicityVS (required)
