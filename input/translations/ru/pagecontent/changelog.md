@@ -6,6 +6,18 @@
 
 [Dispensary Condition](StructureDefinition-dispensary-condition.html) фиксирует диагноз, по которому пациент взят на диспансерный учёт. Значение DMED `disease_nature` передаётся в расширении HL7 `condition-diseaseCourse` для острого и подострого заболевания или в новом расширении [Dispensary Disease Episodicity](StructureDefinition-dispensary-disease-episodicity.html) для впервые выявленного в жизни или в текущем году, кодами SNOMED CT, кроме локального `chr-0128-0005` для текущего года. [ConceptMap DMED](ConceptMap-dmed-dispensary-disease-nature-to-dhp.html) даёт код для каждого значения DMED.
 
+[Prescription MedicationDispense](StructureDefinition-prescription-medication-dispense.html) передаёт GTIN и коды Асл белгиси отдельными идентификаторами; ключ выдачи — только ID DMED. Отказ в отпуске передаётся со статусом `declined` и причиной; в DMED он также отменяет рецепт.
+
+[Prescription Provenance](StructureDefinition-prescription-provenance.html) может ссылаться и на UZ Core DeviceRequest — для рецепта на внутриматочную систему.
+
+[Интеграция рецептов](prescription.html) описывает, как DMED передаёт в DHP электронные рецепты, отпуск и введение препаратов, с шестью профилями Prescription. ConceptMap переводят тип и статус рецепта DMED, МНН, лекарственную форму, путь введения, режим приёма, период кратности и причину отмены в коды UZ Core и международные коды. Публикуются только бесспорные соответствия, поэтому значение DMED без соответствия отклоняется, пока его не проверят. Введение ссылается на позицию склада поста DMED, из которой введён препарат: это одна партия с серией и сроком годности, её идентификатор — в новой системе идентификаторов [позиции склада курса лечения DMED](NamingSystem-dmed-treatment-item-identifier-system.html). Введение ссылается на Encounter приёма, в котором создан курс, и на CarePlan курса, если они есть в DHP, и всегда передаёт id курса и назначения курса в новых системах идентификаторов [курса лечения DMED](NamingSystem-dmed-treatment-course-identifier-system.html) и [назначения курса лечения DMED](NamingSystem-dmed-treatment-course-order-identifier-system.html). Рецепт так же может ссылаться на Encounter приёма, на котором он выписан.
+
+[Карта действующих веществ реестра Фармкомитета](ConceptMap-pharmcom-registry-substance-to-inn-cm.html) сопоставляет 1 426 из 1 802 [действующих веществ реестра](CodeSystem-pharmcom-registry-substance-cs.html) в препаратах с кодами МНН, включая соли и гидраты, с кодами МНН UZ Core для `Medication.ingredient`.
+
+[Карта кодов АТХ реестра Фармкомитета](ConceptMap-pharmcom-registry-atc-to-who-atc-cm.html) заменяет 76 кодов АТХ реестра, которых нет в текущем WHO ATC.
+
+[Карта лекарственных форм реестра Фармкомитета](ConceptMap-pharmcom-registry-dose-form-to-medication-doseform-cm.html) сопоставляет 650 форм реестра с формами UZ Core.
+
 Кодовые системы токенов DMED и [ConceptMap](form-003-mapping.html) для Формы 003 сопоставляют значения титульного листа (способ транспортировки, результат лечения, трудоспособность, причину госпитализации и обследование при поступлении) с кодами, которые передаёт документ, а группа крови, резус-фактор и тип диагноза переиспользуют карты Форм 111 и 027.
 
 Кодовые системы токенов DMED и [ConceptMap](form-027-mapping.html) для Формы 027 сопоставляют тип диагноза, а также вид, цель и статус госпитализации. Кодовые системы [Hospitalization purpose](CodeSystem-hospitalization-purpose-cs.html) и [Hospitalization referral order parameter](CodeSystem-hospitalization-referral-order-parameter-cs.html) кодируют цели направления, которых нет в core `encounter-type-cs`, и условия лечения, а второй [пример](Bundle-example-form-027-emergency-admission.html) показывает экстренную госпитализацию без направления.

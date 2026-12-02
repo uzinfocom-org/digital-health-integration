@@ -10,6 +10,18 @@ DMED source code systems and [ConceptMaps](form-003-mapping.html) for Form 003 m
 
 DMED source code systems and [ConceptMaps](form-027-mapping.html) for Form 027 map diagnosis type and hospitalization type, purpose and status. The [Hospitalization purpose](CodeSystem-hospitalization-purpose-cs.html) and [Hospitalization referral order parameter](CodeSystem-hospitalization-referral-order-parameter-cs.html) code systems code the referral purposes that core `encounter-type-cs` lacks and the treatment setting, and a second [example](Bundle-example-form-027-emergency-admission.html) covers an emergency admission without a referral.
 
+[Prescription MedicationDispense](StructureDefinition-prescription-medication-dispense.html) carries the source-reported GTIN and Asl Belgisi package codes as separate identifiers; only the DMED dispense identifier is the event key. A refusal to dispense is sent with status `declined` and a reason; in DMED it also cancels the prescription.
+
+[Prescription Provenance](StructureDefinition-prescription-provenance.html) can also target a UZ Core DeviceRequest, for a prescription of an intrauterine system.
+
+The [Pharmaceutical Committee registry ATC map](ConceptMap-pharmcom-registry-atc-to-who-atc-cm.html) replaces 76 registry ATC codes that are not in the current WHO ATC.
+
+The [Pharmaceutical Committee registry dose form map](ConceptMap-pharmcom-registry-dose-form-to-medication-doseform-cm.html) maps the 650 registry dose forms to UZ Core dose forms.
+
+The [Pharmaceutical Committee registry substance map](ConceptMap-pharmcom-registry-substance-to-inn-cm.html) maps 1,426 of the 1,802 [registry active substances](CodeSystem-pharmcom-registry-substance-cs.html) of products that have INN codes, including salts and hydrates, to UZ Core INN codes for `Medication.ingredient`.
+
+The [Prescription integration](prescription.html) describes how DMED sends electronic prescriptions, dispenses and administrations to DHP, with six Prescription profiles. ConceptMaps translate the DMED prescription type, status, INN, dose form, route, intake timing, frequency period and cancellation reason to UZ Core and international codes. Only mappings without doubt are published, so a DMED value without one is rejected until it is reviewed. An administration points to the DMED ward stock item it was given from, one batch with its lot number and expiry date, identified in the new [DMED treatment course stock item](NamingSystem-dmed-treatment-item-identifier-system.html) identifier system. An administration refers to the appointment Encounter the course was created in and to the course CarePlan when DHP has them, and always carries the course and course order ids in the new [DMED treatment course](NamingSystem-dmed-treatment-course-identifier-system.html) and [DMED treatment course order](NamingSystem-dmed-treatment-course-order-identifier-system.html) identifier systems. A prescription may likewise refer to the appointment Encounter it was written in.
+
 #### Changed
 
 [Blood Service Operations](CodeSystem-blood-component-processing-cs.html), formerly Blood component processing operations, adds a code for blood product quality control.

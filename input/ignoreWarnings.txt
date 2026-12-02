@@ -107,3 +107,10 @@ The Target Code System http://hl7.org/fhir/sid/icd-10 is not fully defined and p
 
 # CI workflows and editors use the helper scripts in scripts/ and .github/scripts/; the IG Publisher never runs them. Root-folder scripts stay an error and aren't covered by this
 % in sub-folders: %
+
+# Many-to-one ConceptMaps from flat source code systems (Pharmaceutical Committee registry
+# substances and dose forms, DMED INNs, dose forms and routes, cancer registry ICD-10): several
+# source codes map to one target, which the validator reads as a claim about the source
+# hierarchy. The source code systems have no hierarchy, so the relationships stay as mapped.
+%should subsume %
+%which means that they have the same meaning%
