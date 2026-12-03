@@ -1,4 +1,4 @@
-### Ishlab chiqilmoqda
+### Versiya 0.14.0
 
 #### Qo'shildi
 
