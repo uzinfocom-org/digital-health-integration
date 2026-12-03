@@ -196,6 +196,25 @@ Operatsiya kodi - `Procedure.code` ichida `http://id.who.int/icd/release/11/ichi
 
 ---
 
+### DMED qiymatlarini o'girish
+
+Ushbu ConceptMap'larda 066-shakldagi har bir DMED qiymati uchun FHIR kodi ko'rsatilgan.
+
+| DMED maydoni | ConceptMap |
+|----|----|
+| `medical_care_form` | [dmed-form-066-medical-care-form-to-priority](ConceptMap-dmed-form-066-medical-care-form-to-priority.html) |
+| `urgency_time` | [dmed-form-066-urgency-time-to-disease-injury-delay](ConceptMap-dmed-form-066-urgency-time-to-disease-injury-delay.html) |
+| `bed_type` | [dmed-form-066-bed-type-to-organizational-specialization](ConceptMap-dmed-form-066-bed-type-to-organizational-specialization.html) |
+| `outcome_treatment` | [dmed-form-066-treatment-outcome-to-subject-status](ConceptMap-dmed-form-066-treatment-outcome-to-subject-status.html) |
+| `payment_type` | [dmed-form-066-payment-type-to-coverage-type](ConceptMap-dmed-form-066-payment-type-to-coverage-type.html) |
+| `social_status` | [dmed-form-066-social-status-to-national](ConceptMap-dmed-form-066-social-status-to-national.html) |
+| `benefit_category` | [dmed-form-066-benefit-category-to-national](ConceptMap-dmed-form-066-benefit-category-to-national.html) |
+| `tuberculosis resistance` | [dmed-form-066-tuberculosis-resistance-to-sensitivity](ConceptMap-dmed-form-066-tuberculosis-resistance-to-sensitivity.html) |
+
+Davolash natijasi (`result_treatment`) va tashxis turi (`disease-codes data[].type`) boshqa shakllardagi kabi DMED qiymatlariga ega, shuning uchun 066-shakl [003-shakl davolash natijasi xaritasi](ConceptMap-dmed-form-003-result-treatment-discharge-disposition-cm.html) va [027-shakl tashxis turi xaritasi](ConceptMap-dmed-form-027-diagnosis-type-cm.html)dan foydalanadi. `outcome_treatment` maydonining `death_certificate` qiymati uchun kod yo'q: o'lim `result_treatment` orqali yuboriladi. 066-shaklda yo'q DMED maydonlari (`arrival_type`, `transportation_kind`, `hospitalization_reason`) uchun xarita yo'q.
+
+---
+
 ### Bundle tuzilishi
 
 066-shakl hujjati [Form066HospitalDischargeComposition](StructureDefinition-form-066-hospital-discharge-composition.html) Composition'ini o'z ichiga olgan FHIR Bundle sifatida tuzilgan:

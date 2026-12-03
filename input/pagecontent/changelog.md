@@ -10,6 +10,8 @@ DMED source code systems and [ConceptMaps](form-003-mapping.html) for Form 003 m
 
 DMED source code systems and [ConceptMaps](form-027-mapping.html) for Form 027 map diagnosis type and hospitalization type, purpose and status. The [Hospitalization purpose](CodeSystem-hospitalization-purpose-cs.html) and [Hospitalization referral order parameter](CodeSystem-hospitalization-referral-order-parameter-cs.html) code systems code the referral purposes that core `encounter-type-cs` lacks and the treatment setting, and a second [example](Bundle-example-form-027-emergency-admission.html) covers an emergency admission without a referral.
 
+DMED source code systems and [ConceptMaps](form-066-mapping.html) for Form 066 map medical care form, delay to admission, bed type, health state at discharge, payment type, social status, benefit category and tuberculosis drug resistance to the codes the document sends. Treatment result and diagnosis type reuse the Form 003 and Form 027 maps. DMED `insurance_17_decree` maps to the single general PF-17 coverage code `covtp-0001-00015`; no specific fund is inferred.
+
 #### Changed
 
 [Blood Service Operations](CodeSystem-blood-component-processing-cs.html), formerly Blood component processing operations, adds a code for blood product quality control.

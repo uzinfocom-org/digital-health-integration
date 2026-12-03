@@ -194,6 +194,25 @@ The operation code is an ICHI stem code (Target.Action.Means) carried on `Proced
 
 ---
 
+### DMED value maps
+
+These ConceptMaps give the FHIR code for each DMED Form 066 value.
+
+| DMED field | ConceptMap |
+|----|----|
+| `medical_care_form` | [dmed-form-066-medical-care-form-to-priority](ConceptMap-dmed-form-066-medical-care-form-to-priority.html) |
+| `urgency_time` | [dmed-form-066-urgency-time-to-disease-injury-delay](ConceptMap-dmed-form-066-urgency-time-to-disease-injury-delay.html) |
+| `bed_type` | [dmed-form-066-bed-type-to-organizational-specialization](ConceptMap-dmed-form-066-bed-type-to-organizational-specialization.html) |
+| `outcome_treatment` | [dmed-form-066-treatment-outcome-to-subject-status](ConceptMap-dmed-form-066-treatment-outcome-to-subject-status.html) |
+| `payment_type` | [dmed-form-066-payment-type-to-coverage-type](ConceptMap-dmed-form-066-payment-type-to-coverage-type.html) |
+| `social_status` | [dmed-form-066-social-status-to-national](ConceptMap-dmed-form-066-social-status-to-national.html) |
+| `benefit_category` | [dmed-form-066-benefit-category-to-national](ConceptMap-dmed-form-066-benefit-category-to-national.html) |
+| `tuberculosis resistance` | [dmed-form-066-tuberculosis-resistance-to-sensitivity](ConceptMap-dmed-form-066-tuberculosis-resistance-to-sensitivity.html) |
+
+The treatment result (`result_treatment`) and the diagnosis type (`disease-codes data[].type`) carry the same DMED values as in other forms, so Form 066 reuses the [Form 003 treatment result map](ConceptMap-dmed-form-003-result-treatment-discharge-disposition-cm.html) and the [Form 027 diagnosis type map](ConceptMap-dmed-form-027-diagnosis-type-cm.html). The DMED value `death_certificate` of `outcome_treatment` has no target: a death is sent through `result_treatment`. DMED fields that Form 066 does not have (`arrival_type`, `transportation_kind`, `hospitalization_reason`) get no map.
+
+---
+
 ### Bundle structure
 
 The Form 066 document is structured as a FHIR Bundle containing a [Form066HospitalDischargeComposition](StructureDefinition-form-066-hospital-discharge-composition.html) Composition:

@@ -196,6 +196,25 @@
 
 ---
 
+### Перевод значений DMED
+
+В этих ConceptMap указан код FHIR для каждого значения DMED в форме 066.
+
+| Поле DMED | ConceptMap |
+|----|----|
+| `medical_care_form` | [dmed-form-066-medical-care-form-to-priority](ConceptMap-dmed-form-066-medical-care-form-to-priority.html) |
+| `urgency_time` | [dmed-form-066-urgency-time-to-disease-injury-delay](ConceptMap-dmed-form-066-urgency-time-to-disease-injury-delay.html) |
+| `bed_type` | [dmed-form-066-bed-type-to-organizational-specialization](ConceptMap-dmed-form-066-bed-type-to-organizational-specialization.html) |
+| `outcome_treatment` | [dmed-form-066-treatment-outcome-to-subject-status](ConceptMap-dmed-form-066-treatment-outcome-to-subject-status.html) |
+| `payment_type` | [dmed-form-066-payment-type-to-coverage-type](ConceptMap-dmed-form-066-payment-type-to-coverage-type.html) |
+| `social_status` | [dmed-form-066-social-status-to-national](ConceptMap-dmed-form-066-social-status-to-national.html) |
+| `benefit_category` | [dmed-form-066-benefit-category-to-national](ConceptMap-dmed-form-066-benefit-category-to-national.html) |
+| `tuberculosis resistance` | [dmed-form-066-tuberculosis-resistance-to-sensitivity](ConceptMap-dmed-form-066-tuberculosis-resistance-to-sensitivity.html) |
+
+Результат лечения (`result_treatment`) и тип диагноза (`disease-codes data[].type`) имеют те же значения DMED, что и в других формах, поэтому форма 066 использует [карту результата лечения формы 003](ConceptMap-dmed-form-003-result-treatment-discharge-disposition-cm.html) и [карту типа диагноза формы 027](ConceptMap-dmed-form-027-diagnosis-type-cm.html). У значения `death_certificate` поля `outcome_treatment` нет кода: смерть передаётся через `result_treatment`. Для полей DMED, которых нет в форме 066 (`arrival_type`, `transportation_kind`, `hospitalization_reason`), карт нет.
+
+---
+
 ### Структура Bundle
 
 Документ Формы 066 структурирован как FHIR Bundle, содержащий Composition [Form066HospitalDischargeComposition](StructureDefinition-form-066-hospital-discharge-composition.html):
