@@ -2,6 +2,8 @@
 
 #### Added
 
+[Ambulance Encounter](StructureDefinition-ambulance-encounter.html), based on [UZ Core Encounter](https://dhp.uz/fhir/core/en/StructureDefinition-uz-core-encounter.html), records an emergency medical service (ambulance) call: the call card number, patient, responsible ambulance organization, participants, reason for the call, actual period, diagnoses, discharge disposition and destination, and the call location, with an [example](Encounter-example-ambulance-call-encounter.html). The [Ambulance](ambulance.html) page maps the call card fields onto it. The call card number uses the new [ambulance call card number](NamingSystem-ambulance-call-card-number-system.html) identifier system `https://dhp.uz/fhir/core/sid/doc/uz/ambulance-call-card`.
+
 [Blood InventoryReport](StructureDefinition-blood-inventoryreport.html) reports blood stock snapshots and disposal, with a blood group value set, the UZ Core blood product type value set, and examples.
 
 [Dispensary Condition](StructureDefinition-dispensary-condition.html) records the diagnosis for which a patient is placed under dispensary observation. The DMED `disease_nature` value goes in the HL7 `condition-diseaseCourse` extension for acute and subacute, or in the new [Dispensary Disease Episodicity](StructureDefinition-dispensary-disease-episodicity.html) extension for first detected in life or in the current year, as SNOMED CT except the local `chr-0128-0005` for the current year. The [DMED ConceptMap](ConceptMap-dmed-dispensary-disease-nature-to-dhp.html) gives the code for each DMED value.
