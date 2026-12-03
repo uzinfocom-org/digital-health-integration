@@ -18,9 +18,7 @@ Coded values use SNOMED CT or LOINC wherever an equivalent concept exists. Local
 
 ### Program and source identifiers
 
-<!-- CORE-RELEASE #178 -->
-
-**Screening program type.** Besides its record identifier, a screening resource carries a second `identifier` that says which screening program it belongs to. Its system is `https://dhp.uz/fhir/core/sid/prg/uz/program` and its value is the program's code from the table in the next section.
+**Screening program type.** Besides its record identifier, a screening resource carries a second `identifier` that says which screening program it belongs to. Its system is the UZ Core [health program](https://dhp.uz/fhir/core/en/NamingSystem-uzb-health-program.html) system `https://dhp.uz/fhir/core/sid/prg/uz/program`, and its value is the program's identifier from the table in the next section. The older `https://dhp.uz/fhir/core/sid/uz/screening-program-type` system is deprecated for new writes, and historical records need an explicit migration policy.
 
 - Add it to Observation, DiagnosticReport, ServiceRequest, Condition, Consent and Specimen, and to a Questionnaire and its QuestionnaireResponse when the whole questionnaire belongs to one program.
 - Leave it off Patient, Practitioner and PractitionerRole: they are shared across programs.

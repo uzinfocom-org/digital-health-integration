@@ -18,9 +18,7 @@ Kodlanadigan qiymatlar ekvivalent tushuncha mavjud bo'lgan hamma joyda SNOMED CT
 
 ### Dastur va manba tizimi identifikatorlari
 
-<!-- CORE-RELEASE #178 -->
-
-**Skrining dasturi turi.** Skrining resursi yozuv identifikatoridan tashqari qaysi skrining dasturiga tegishli ekanini bildiruvchi ikkinchi `identifier` ga ega. Uning tizimi - `https://dhp.uz/fhir/core/sid/prg/uz/program`, qiymati - keyingi bo'limdagi jadvaldan dastur kodi.
+**Skrining dasturi turi.** Skrining resursi yozuv identifikatoridan tashqari qaysi skrining dasturiga tegishli ekanini bildiruvchi ikkinchi `identifier` ga ega. Uning tizimi - UZ Core ning [sog'liqni saqlash dasturi](https://dhp.uz/fhir/core/uz/NamingSystem-uzb-health-program.html) tizimi `https://dhp.uz/fhir/core/sid/prg/uz/program`, qiymati - keyingi bo'limdagi jadvaldan dastur identifikatori. Avvalgi `https://dhp.uz/fhir/core/sid/uz/screening-program-type` tizimi yangi yozuvlar uchun ishlatilmaydi, tarixiy yozuvlar uchun esa aniq migratsiya siyosati kerak.
 
 - Observation, DiagnosticReport, ServiceRequest, Condition, Consent va Specimen da, shuningdek so'rovnoma butunlay bitta dasturga tegishli bo'lsa, Questionnaire va QuestionnaireResponse da ko'rsatiladi.
 - Patient, Practitioner va PractitionerRole da ko'rsatilmaydi: ular barcha dasturlar uchun umumiy.
