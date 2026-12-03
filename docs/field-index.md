@@ -173,7 +173,7 @@ Obstetric
 
 | Concept | Labels (uz / ru) | FHIR path | Code / value set | Reference | Also in | Notes |
 |---|---|---|---|---|---|---|
-| Surgical operation | Operatsiya, Kod (ICHI) / Операция | [Procedure](https://dhp.uz/fhir/core/en/StructureDefinition-uz-core-procedure.html).code; occurrenceDateTime; performer.actor | [ICHI Codes Accepted by DMED](https://terminology.dhp.uz/fhir/integrations/ValueSet/dmed-ichi-vs) | 066 | 003, 096 | Drift: 096 codes operations in SNOMED. |
+| Surgical operation | Operatsiya, Kod (ICHI) / Операция | [Procedure](https://dhp.uz/fhir/core/en/StructureDefinition-uz-core-procedure.html).code; occurrenceDateTime; performer.actor; category[priority] (main `1` or concomitant `2`, [Procedure priority](https://terminology.dhp.uz/fhir/integrations/ValueSet/procedure-priority-vs)) | [ICHI Codes Accepted by DMED](https://terminology.dhp.uz/fhir/integrations/ValueSet/dmed-ichi-vs) | 066 | 003, 096 | Drift: 096 codes operations in SNOMED. |
 | Medication order | Dori buyurilishi / Назначение лекарственного средства | [MedicationRequest](https://dhp.uz/fhir/core/en/StructureDefinition-uz-core-medicationrequest.html).medication; dosageInstruction | SNOMED CT or [UZ Core Medication Classification](https://dhp.uz/fhir/core/en/ValueSet-medication-classification-vs.html) | 096 | 003, 027 | |
 | Medication given | Dori yuborilishi / Введение лекарственного средства | MedicationAdministration.medication; occurence[x]; dosage | SNOMED CT or UZ Core Medication Classification | 096 | 003, 097, 011 | Base resource (no UZ Core profile). |
 | Neonatal eye prophylaxis | Gonoblenoreya profilaktikasi / Профилактика гонобленнореи | Procedure.code; occurrenceDateTime | `chr-0085-0001` | 096 | 097 | |

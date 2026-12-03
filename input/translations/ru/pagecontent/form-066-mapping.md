@@ -130,11 +130,13 @@
 
 Код операции - это стержневой код ICHI (Target.Action.Means), передаваемый в `Procedure.code` с системой `http://id.who.int/icd/release/11/ichi`. Выбирайте его из [ICHI Codes Accepted by DMED](https://terminology.dhp.uz/fhir/integrations/ValueSet/dmed-ichi-vs) - это то, что принимает DMED. Часть этих кодов в ICHI неактивна и оставлена только для того, чтобы уже имеющиеся в DMED записи проходили валидацию - новую операцию кодируйте активным кодом. Процедура вне формы 066 кодируется из [ICHI Codes](https://terminology.dhp.uz/fhir/core/ValueSet/ichi-vs).
 
+DMED отмечает один код ICHI каждой операции как основной (`ichi[].is_main`). Каждый код ICHI передаётся отдельным Procedure; основной несёт `Procedure.category[priority]` `1` "the primary procedure", остальные - `2` "for ranked secondary procedures" из [Procedure priority](ValueSet-procedure-priority-vs.html).
+
 | UZ | RU | Путь FHIR | Код | Пример |
 |----|----|------------|------|---------|
 | Sana va vaqti | Дата и время операции | [Procedure](https://dhp.uz/fhir/core/en/StructureDefinition-uz-core-procedure.html).occurrenceDateTime | - | 2026-01-08T11:30:00+05:00 |
 | Kod (ICHI) | Код операции | Procedure.code | [ICHI Codes Accepted by DMED](https://terminology.dhp.uz/fhir/integrations/ValueSet/dmed-ichi-vs) | JBB.AE.AD |
-| Asosiy | Основная операция | Procedure.category | Local | Main |
+| Asosiy | Основная операция | Procedure.category[priority] | [Procedure priority](ValueSet-procedure-priority-vs.html): `1` "the primary procedure" for the main operation, `2` "for ranked secondary procedures" for a concomitant one (DMED `ichi[].is_main`) | `1` "the primary procedure" |
 | Nomi | Наименование операции | Procedure.code.text | - | Bronchoscopy |
 | Shifokor | Врач | Procedure.performer.actor | [Practitioner](https://dhp.uz/fhir/core/en/StructureDefinition-uz-core-practitioner.html) | Rasulov B.B. |
 

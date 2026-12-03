@@ -4,11 +4,13 @@
 
 [Blood InventoryReport](StructureDefinition-blood-inventoryreport.html) reports blood stock snapshots and disposal, with a blood group value set, the UZ Core blood product type value set, and examples.
 
-[Dispensary Condition](StructureDefinition-dispensary-condition.html) records the diagnosis for which a patient is placed under dispensary observation. The DMED `disease_nature` value goes in the HL7 `condition-diseaseCourse` extension for acute and subacute, or in the new [Dispensary Disease Episodicity](StructureDefinition-dispensary-disease-episodicity.html) extension for first detected in life or in the current year, as SNOMED CT except the local `chr-0128-0005` for the current year. The [DMED ConceptMap](ConceptMap-dmed-dispensary-disease-nature-to-dhp.html) gives the code for each DMED value.
+[Dispensary Condition](StructureDefinition-dispensary-condition.html) records the diagnosis for which a patient is placed under dispensary observation. The DMED `disease_nature` value goes in the HL7 `condition-diseaseCourse` extension for acute and subacute, or in the new [Dispensary Disease Episodicity](StructureDefinition-dispensary-disease-episodicity.html) extension for first detected in life or in the current year, as SNOMED CT except the local `chr-0128-0005` for the current year. The [DMED ConceptMap](ConceptMap-dmed-dispensary-disease-nature-to-dhp.html) gives the code for each DMED value. The dispensary EpisodeOfCare examples, including Form 027, use the dedicated Core type `chr-0130-0001` (Dispensary observation).
 
 DMED source code systems and [ConceptMaps](form-003-mapping.html) for Form 003 map the title page values for transport mobility, treatment result, work capacity, hospitalization reason and admission screening to the codes the document sends, and blood group, Rh factor and diagnosis type reuse the Form 111 and Form 027 maps.
 
 DMED source code systems and [ConceptMaps](form-027-mapping.html) for Form 027 map diagnosis type and hospitalization type, purpose and status. The [Hospitalization purpose](CodeSystem-hospitalization-purpose-cs.html) and [Hospitalization referral order parameter](CodeSystem-hospitalization-referral-order-parameter-cs.html) code systems code the referral purposes that core `encounter-type-cs` lacks and the treatment setting, and a second [example](Bundle-example-form-027-emergency-admission.html) covers an emergency admission without a referral.
+
+[Procedure priority](ValueSet-procedure-priority-vs.html) marks an operation as main or concomitant with HL7 v2 table 0418 codes `1` and `2`, with Russian and Uzbek [translations](CodeSystem-procedure-priority-cs.html). [Surgical procedure](StructureDefinition-form-066-surgical-procedure.html) carries it in the optional `category[priority]` slice, and the [form 066](form-066-mapping.html) mapping fills it from DMED `ichi[].is_main`.
 
 #### Changed
 
@@ -27,6 +29,8 @@ The guide's pages use the look of the [DHP developer documentation](https://docs
 #### Documentation
 
 [Blood Donor Eligibility Flag](StructureDefinition-blood-donor-eligibility-flag.html) shows how to record lifting a deferral early: the flag is set to `inactive` and a Provenance records who lifted it and why ([example](Provenance-example-blood-donor-deferral-lifted-provenance.html)).
+
+The [Form 003](form-003-mapping.html) and [Form 027](form-027-mapping.html) mapping pages put the hospitalization identifier assigned by the information system (DMED `hospitalization.id`) into `https://dhp.uz/fhir/core/sid/doc/uz/medical-record-number`, as Forms 066, 096 and 097 do, instead of the inpatient card number. The card number stays in the Form 003 section text.
 
 ### Version 0.13.1
 

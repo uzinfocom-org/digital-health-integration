@@ -673,7 +673,8 @@ InstanceOf: SurgicalProcedure
 Usage: #inline
 * language = #en
 * status = #completed
-* category = $sct#387713003 "Surgical procedure (procedure)"
+* category[0] = $sct#387713003 "Surgical procedure (procedure)"
+* category[priority] = $v2-0418#1 "the primary procedure"
 * code = $ichi|2026.9.17#JBB.AE.AD "Bronchoscopy"
 * code.text = "Diagnostic bronchoscopy"
 * subject = Reference(urn:uuid:06600002-1111-2222-3333-444444444444)

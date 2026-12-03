@@ -8,7 +8,9 @@
 
 [Blood InventoryReport](StructureDefinition-blood-inventoryreport.html) qon zaxiralari va utilizatsiyasini qayd etadi; qon guruhi to'plami va hisobot misollari qo'shildi, mahsulot turlari uchun UZ Core to'plami ishlatiladi.
 
-[Dispensary Condition](StructureDefinition-dispensary-condition.html) bemor dispanser hisobiga olingan tashxisni qayd etadi. DMED `disease_nature` qiymati o'tkir va yarim o'tkir kasallik uchun HL7 `condition-diseaseCourse` kengaytmasida yoki hayotda yoki joriy yilda birinchi marta aniqlangan kasallik uchun yangi [Dispensary Disease Episodicity](StructureDefinition-dispensary-disease-episodicity.html) kengaytmasida, joriy yil uchun mahalliy `chr-0128-0005` dan tashqari SNOMED CT kodlari bilan yuboriladi. [DMED ConceptMap](ConceptMap-dmed-dispensary-disease-nature-to-dhp.html) har bir DMED qiymati uchun kodni beradi.
+[Dispensary Condition](StructureDefinition-dispensary-condition.html) bemor dispanser hisobiga olingan tashxisni qayd etadi. DMED `disease_nature` qiymati o'tkir va yarim o'tkir kasallik uchun HL7 `condition-diseaseCourse` kengaytmasida yoki hayotda yoki joriy yilda birinchi marta aniqlangan kasallik uchun yangi [Dispensary Disease Episodicity](StructureDefinition-dispensary-disease-episodicity.html) kengaytmasida, joriy yil uchun mahalliy `chr-0128-0005` dan tashqari SNOMED CT kodlari bilan yuboriladi. [DMED ConceptMap](ConceptMap-dmed-dispensary-disease-nature-to-dhp.html) har bir DMED qiymati uchun kodni beradi. Dispanser hisobi EpisodeOfCare misollari, jumladan 027-shakl, alohida Core `chr-0130-0001` (Dispanser kuzatuvi) turidan foydalanadi.
+
+[Procedure priority](ValueSet-procedure-priority-vs.html) operatsiyani HL7 v2 0418 jadvalining `1` va `2` kodlari bilan asosiy yoki yondosh deb belgilaydi, rus va o'zbek tillaridagi [tarjimalari](CodeSystem-procedure-priority-cs.html) bilan. [Surgical procedure](StructureDefinition-form-066-surgical-procedure.html) uni ixtiyoriy `category[priority]` kesimida uzatadi, [066-shakl](form-066-mapping.html) moslashtirishi esa uni DMED `ichi[].is_main` dan to'ldiradi.
 
 #### O'zgartirildi
 
@@ -25,6 +27,8 @@ Qo'llanma sahifalari [DHP dasturchilar hujjatlari](https://docs.dhp.uz/uz/) uslu
 [Surgical procedure](StructureDefinition-form-066-surgical-procedure.html) (avvalgi nomi Form 066 Surgical Procedure) endi faqat 066-shaklga tegishli emas va [003-shakl](form-003-mapping.html)dagi operatsiyalarni ham profillaydi. Profilning id va kanonik URL manzili o'zgarmagan.
 
 #### Hujjatlashtirish
+
+[003-shakl](form-003-mapping.html) va [027-shakl](form-027-mapping.html) moslashtirish sahifalari `https://dhp.uz/fhir/core/sid/doc/uz/medical-record-number` ga statsionar karta raqami o'rniga axborot tizimi bergan gospitalizatsiya identifikatorini (DMED `hospitalization.id`) yozadi, 066, 096 va 097-shakllardagi kabi. Karta raqami 003-shakl bo'limi matnida qoladi.
 
 [Blood Donor Eligibility Flag](StructureDefinition-blood-donor-eligibility-flag.html): chetlatishni muddatidan oldin olib tashlash tavsiflandi - flag `inactive` ga o'tkaziladi, Provenance esa kim va nima sababdan olib tashlaganini qayd etadi ([misol](Provenance-example-blood-donor-deferral-lifted-provenance.html)).
 

@@ -130,11 +130,13 @@ O'lim sabablari xuddi shu tarzda (`Condition.category`, [Diagnosis Role](CodeSys
 
 Operatsiya kodi - `Procedure.code` ichida `http://id.who.int/icd/release/11/ichi` tizimi bilan uzatiladigan ICHI o'zak kodi (Target.Action.Means). Uni [ICHI Codes Accepted by DMED](https://terminology.dhp.uz/fhir/integrations/ValueSet/dmed-ichi-vs) dan tanlang - DMED shu kodlarni qabul qiladi. Bu kodlarning ba'zilari ICHI da nofaol va faqat DMED da mavjud yozuvlar validatsiyadan o'tishi uchun qoldirilgan - yangi operatsiyani faol kod bilan kodlang. 066-shakldan tashqari qayd etilgan protsedura [ICHI Codes](https://terminology.dhp.uz/fhir/core/ValueSet/ichi-vs) dan kodlanadi.
 
+DMED har bir operatsiyaning bitta ICHI kodini asosiy deb belgilaydi (`ichi[].is_main`). Har bir ICHI kodi alohida Procedure sifatida uzatiladi; asosiysi `Procedure.category[priority]` `1` "the primary procedure", qolganlari esa [Procedure priority](ValueSet-procedure-priority-vs.html) dan `2` "for ranked secondary procedures" bilan uzatiladi.
+
 | UZ | RU | FHIR yo'li | Kod | Misol |
 |----|----|------------|------|---------|
 | Sana va vaqti | Дата и время операции | [Procedure](https://dhp.uz/fhir/core/en/StructureDefinition-uz-core-procedure.html).occurrenceDateTime | - | 2026-01-08T11:30:00+05:00 |
 | Kod (ICHI) | Код операции | Procedure.code | [ICHI Codes Accepted by DMED](https://terminology.dhp.uz/fhir/integrations/ValueSet/dmed-ichi-vs) | JBB.AE.AD |
-| Asosiy | Основная операция | Procedure.category | Local | Main |
+| Asosiy | Основная операция | Procedure.category[priority] | [Procedure priority](ValueSet-procedure-priority-vs.html): `1` "the primary procedure" for the main operation, `2` "for ranked secondary procedures" for a concomitant one (DMED `ichi[].is_main`) | `1` "the primary procedure" |
 | Nomi | Наименование операции | Procedure.code.text | - | Bronchoscopy |
 | Shifokor | Врач | Procedure.performer.actor | [Practitioner](https://dhp.uz/fhir/core/en/StructureDefinition-uz-core-practitioner.html) | Rasulov B.B. |
 

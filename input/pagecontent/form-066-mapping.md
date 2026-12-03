@@ -128,11 +128,13 @@ Causes of death are tagged the same way (`Condition.category`, [Diagnosis Role](
 
 The operation code is an ICHI stem code (Target.Action.Means) carried on `Procedure.code` with system `http://id.who.int/icd/release/11/ichi`. Pick it from [ICHI Codes Accepted by DMED](https://terminology.dhp.uz/fhir/integrations/ValueSet/dmed-ichi-vs), which is what DMED accepts. Some of those codes are inactive in ICHI and are only there so records DMED already holds stay valid - code a new operation with an active one. A procedure recorded outside form 066 is coded from [ICHI Codes](https://terminology.dhp.uz/fhir/core/ValueSet/ichi-vs).
 
+DMED marks one ICHI code of each operation as the main one (`ichi[].is_main`). Each ICHI code is sent as its own Procedure; the main one carries `Procedure.category[priority]` `1` "the primary procedure" and every other one `2` "for ranked secondary procedures" from [Procedure priority](ValueSet-procedure-priority-vs.html).
+
 | UZ | RU | FHIR Path | Code | Example |
 |----|----|------------|------|---------|
 | Sana va vaqti | Дата и время операции | [Procedure](https://dhp.uz/fhir/core/en/StructureDefinition-uz-core-procedure.html).occurrenceDateTime | - | 2026-01-08T11:30:00+05:00 |
 | Kod (ICHI) | Код операции | Procedure.code | [ICHI Codes Accepted by DMED](https://terminology.dhp.uz/fhir/integrations/ValueSet/dmed-ichi-vs) | JBB.AE.AD |
-| Asosiy | Основная операция | Procedure.category | Local | Main |
+| Asosiy | Основная операция | Procedure.category[priority] | [Procedure priority](ValueSet-procedure-priority-vs.html): `1` "the primary procedure" for the main operation, `2` "for ranked secondary procedures" for a concomitant one (DMED `ichi[].is_main`) | `1` "the primary procedure" |
 | Nomi | Наименование операции | Procedure.code.text | - | Bronchoscopy |
 | Shifokor | Врач | Procedure.performer.actor | [Practitioner](https://dhp.uz/fhir/core/en/StructureDefinition-uz-core-practitioner.html) | Rasulov B.B. |
 

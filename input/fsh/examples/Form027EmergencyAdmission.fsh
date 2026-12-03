@@ -122,7 +122,7 @@ Usage: #inline
 * language = #en
 * status = #in-progress
 * identifier[0].system = "https://dhp.uz/fhir/core/sid/doc/uz/medical-record-number"
-* identifier[=].value = "MRN-027-2026-0002" // Inpatient medical record number, not hospitalization.id
+* identifier[=].value = "20845" // DMED hospitalization.id, the same as in Forms 003 and 066
 * class = $v3-ActCode#IMP "inpatient encounter"
 * type[nationalType] = encounter-type-cs#mserv-0001-00004 "Treatment services"
 * subject = Reference(urn:uuid:027b0002-1111-2222-3333-444444444444)

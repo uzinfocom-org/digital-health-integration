@@ -395,7 +395,7 @@ InstanceOf: UZCoreEpisodeOfCare
 Usage: #inline
 * language = #en
 * status = #active
-* type[serviceType] = $episode-of-care-type#mserv-0001-00001 "Preventive services"
+* type[serviceType] = $episode-of-care-type#chr-0130-0001 "Dispensary observation"
 * patient = Reference(urn:uuid:02700002-1111-2222-3333-444444444444)
 * managingOrganization = Reference(urn:uuid:02700004-1111-2222-3333-444444444444)
 
@@ -404,10 +404,9 @@ Instance: servicerequest-027
 InstanceOf: UZCoreServiceRequest
 Usage: #inline
 * language = #en
-// Inpatient medical record number associated with the referral, when assigned.
-// Do not substitute a technical hospitalization id if the number is not assigned.
+// DMED referral record id: the referral and its hospitalization are one record (hospitalization.id), as in Forms 003 and 066.
 * identifier.system = "https://dhp.uz/fhir/core/sid/doc/uz/medical-record-number"
-* identifier.value = "MRN-027-2026-0001"
+* identifier.value = "20844"
 * status = #active
 * intent = #order
 * subject = Reference(urn:uuid:02700002-1111-2222-3333-444444444444)

@@ -4,7 +4,9 @@
 
 [Blood InventoryReport](StructureDefinition-blood-inventoryreport.html) описывает остатки и утилизацию крови; добавлены набор групп крови и примеры отчётов, а для видов продуктов используется набор UZ Core.
 
-[Dispensary Condition](StructureDefinition-dispensary-condition.html) фиксирует диагноз, по которому пациент взят на диспансерный учёт. Значение DMED `disease_nature` передаётся в расширении HL7 `condition-diseaseCourse` для острого и подострого заболевания или в новом расширении [Dispensary Disease Episodicity](StructureDefinition-dispensary-disease-episodicity.html) для впервые выявленного в жизни или в текущем году, кодами SNOMED CT, кроме локального `chr-0128-0005` для текущего года. [ConceptMap DMED](ConceptMap-dmed-dispensary-disease-nature-to-dhp.html) даёт код для каждого значения DMED.
+[Dispensary Condition](StructureDefinition-dispensary-condition.html) фиксирует диагноз, по которому пациент взят на диспансерный учёт. Значение DMED `disease_nature` передаётся в расширении HL7 `condition-diseaseCourse` для острого и подострого заболевания или в новом расширении [Dispensary Disease Episodicity](StructureDefinition-dispensary-disease-episodicity.html) для впервые выявленного в жизни или в текущем году, кодами SNOMED CT, кроме локального `chr-0128-0005` для текущего года. [ConceptMap DMED](ConceptMap-dmed-dispensary-disease-nature-to-dhp.html) даёт код для каждого значения DMED. Примеры EpisodeOfCare Д-учёта, включая форму 027, используют отдельный тип Core `chr-0130-0001` («Диспансерное наблюдение»).
+
+[Procedure priority](ValueSet-procedure-priority-vs.html) отмечает операцию как основную или сопутствующую кодами `1` и `2` таблицы HL7 v2 0418, с русскими и узбекскими [переводами](CodeSystem-procedure-priority-cs.html). [Surgical procedure](StructureDefinition-form-066-surgical-procedure.html) передаёт его в необязательном срезе `category[priority]`, а [маппинг формы 066](form-066-mapping.html) заполняет его из DMED `ichi[].is_main`.
 
 Кодовые системы токенов DMED и [ConceptMap](form-003-mapping.html) для Формы 003 сопоставляют значения титульного листа (способ транспортировки, результат лечения, трудоспособность, причину госпитализации и обследование при поступлении) с кодами, которые передаёт документ, а группа крови, резус-фактор и тип диагноза переиспользуют карты Форм 111 и 027.
 
@@ -27,6 +29,8 @@
 #### Документация
 
 [Blood Donor Eligibility Flag](StructureDefinition-blood-donor-eligibility-flag.html): описано досрочное снятие отвода - флаг переводится в `inactive`, а Provenance записывает, кто снял отвод и почему ([пример](Provenance-example-blood-donor-deferral-lifted-provenance.html)).
+
+Страницы сопоставления [Формы 003](form-003-mapping.html) и [Формы 027](form-027-mapping.html) передают в `https://dhp.uz/fhir/core/sid/doc/uz/medical-record-number` идентификатор госпитализации, присвоенный информационной системой (DMED `hospitalization.id`), как в формах 066, 096 и 097, а не номер стационарной карты. Номер карты остаётся в тексте раздела Формы 003.
 
 ### Версия 0.13.1
 
