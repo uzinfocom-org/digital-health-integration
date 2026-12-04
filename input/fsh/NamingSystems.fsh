@@ -121,24 +121,6 @@ Usage: #definition
 * uniqueId[0].value = "https://dhp.uz/fhir/core/sid/doc/uz/screening"
 * uniqueId[0].preferred = true
 
-// CORE-RELEASE #178: drop this NamingSystem once a UZ Core release has uzb-health-program (uzinfocom-org/digital-health-ig#344).
-Instance: screening-program-type-identifier-system
-InstanceOf: NamingSystem
-Description: "Identifier system distinguishing which screening program a resource belongs to"
-Usage: #definition
-* url = "https://terminology.dhp.uz/fhir/integrations/NamingSystem/screening-program-type-identifier-system"
-* name = "ScreeningProgramTypeIdentifierSystem"
-* status = #active
-* kind = #identifier
-* date = "2026-09-04"
-* publisher = "Uzinfocom"
-* responsible = "Uzinfocom"
-* usage = "Written on PlanDefinition, ActivityDefinition and clinical and workflow resources belonging to a screening program, in addition to the stable record identifier: Observation, DiagnosticReport, ServiceRequest, Condition, Consent, Specimen, and Questionnaire/QuestionnaireResponse when applicable; historical Composition records may retain it. Not used on shared Patient, Practitioner or PractitionerRole resources. Similar breast and cervical screenings in DMED and the HPV screening system are different programs. DMED uses mserv-0007-00007 for its breast questionnaire program and mserv-0007-00009 for its cervical questionnaire program; the HPV screening system retains 268547008 for breast and 171149006 for cervical screening. These values are not aliases and must not be used to select or complete each other's invitations. Other program values remain 300007000 cardiovascular screening, 171183004 diabetes screening, 171223006 ischemic heart disease screening, 171147008 intestinal helminthiasis screening, 762445000 hematological screening, 408961002 fertility assessment, and mserv-0007-00003 cerebrovascular screening. An HPV resource that cannot be attributed to either breast or cervical screening uses exactly one breast-cervical-unspecified identifier, as defined on the cervical and breast cancer screening page. The program identifies the applicable workflow and its implementing system under the integration contract; meta.source separately identifies the resource's actual origin. Plans omit meta.source; a Ministry invitation is recognized by instantiatesCanonical, while an independent MIS plan has none. This does not change source metadata on clinical evidence. Neither program identifiers nor meta.source replace the stable record identifier or identify an individual screening performance. The old sid/uz/screening-program-type namespace is deprecated for new writes; historical records require an explicit migration policy."
-* jurisdiction = urn:iso:std:iso:3166#UZ "Uzbekistan"
-* uniqueId[0].type = #uri
-* uniqueId[0].value = "https://dhp.uz/fhir/core/sid/prg/uz/program"
-* uniqueId[0].preferred = true
-
 Instance: screening-patient-identifier-system
 InstanceOf: NamingSystem
 Description: "Patient identifier system for the Cervical Cancer Screening Quality Assessment and Monitoring and Early Breast Cancer Detection Information System"

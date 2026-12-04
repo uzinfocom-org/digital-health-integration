@@ -65,7 +65,8 @@ A few fixes need more than the rule says:
 - The `UZCore[Resource]` / `uz-core-[resource]` profile naming is for UZ Core's
   own profiles. Profiles here have descriptive names (`BloodDonorEligibilityFlag`,
   `blood-donor-eligibility-flag`) and derive from the UZ Core profile where one
-  exists.
+  exists. The resource name in them stays one word (`blood-servicerequest`); see
+  *Profile names* in `AGENTS.md`.
 - For checklist rules 2.2, 2.3, 2.4 and 2.8, run `scripts/check-concepts.py`
   from this skill (stage 4) and fix every error it reports on a concept the
   branch adds or changes. Its warnings are often legitimate (a shared term, a

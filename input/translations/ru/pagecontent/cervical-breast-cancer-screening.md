@@ -18,9 +18,7 @@
 
 ### Идентификаторы программы и источника
 
-<!-- CORE-RELEASE #178 -->
-
-**Тип программы скрининга.** Помимо идентификатора записи, ресурс скрининга содержит второй `identifier`, который указывает, к какой программе скрининга он относится. Его система - `https://dhp.uz/fhir/core/sid/prg/uz/program`, значение - код программы из таблицы в следующем разделе.
+**Тип программы скрининга.** Помимо идентификатора записи, ресурс скрининга содержит второй `identifier`, который указывает, к какой программе скрининга он относится. Его система - система [программы здравоохранения](https://dhp.uz/fhir/core/ru/NamingSystem-uzb-health-program.html) UZ Core `https://dhp.uz/fhir/core/sid/prg/uz/program`, значение - идентификатор программы из таблицы в следующем разделе. Прежняя система `https://dhp.uz/fhir/core/sid/uz/screening-program-type` не используется для новых записей, а для исторических записей нужна явная политика миграции.
 
 - Указывается в Observation, DiagnosticReport, ServiceRequest, Condition, Consent и Specimen, а также в Questionnaire и QuestionnaireResponse, если опросник целиком относится к одной программе.
 - Не указывается в Patient, Practitioner и PractitionerRole: они общие для всех программ.
