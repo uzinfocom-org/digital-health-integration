@@ -16,7 +16,7 @@
 
 [027-shakl](StructureDefinition-form-027-medical-record-extract-composition.html) ambulator va statsionar kartadan ko'chirmalar uchun `emdoc-0010-0106` kodini ishlatadi, ularni `Encounter.class` (`AMB` yoki `IMP`) farqlaydi. Belgilangan `type` endi eski "Extract from inpatient medical record" nomini o'z ichiga olmaydi. 1-band - bemorning Med ID raqami, ambulator qabul tibbiy karta raqami tizimi o'rniga yangi [tibbiy holat raqami](NamingSystem-medical-case-number-system.html) tizimida aniqlanadi, fon va raqobat kasalliklari esa bosiladigan uchta rol bilan birga yuboriladi. Gospitalizatsiyaga yo'llanma statsionar tibbiy kartaning berilgan raqamini mavjud bo'lsa, qabul qiluvchi shifoxona va bo'limni `performer`da hamda davolash sharoitini buyurtma parametri sifatida uzatadi.
 
-[Blood Service Operations](CodeSystem-blood-component-processing-cs.html) (avvalgi nomi Blood component processing operations): qon mahsulotining sifat nazorati kodi qo'shildi.
+[Blood Service Operations](CodeSystem-blood-component-processing-cs.html) (avvalgi nomi Blood component processing operations): qon mahsulotining sifat nazorati va fraksiyalashga yo'naltirish kodlari qo'shildi.
 
 [Blood ServiceRequest](StructureDefinition-blood-servicerequest.html): active, completed va revoked holatlaridagi qon mahsuloti sifat nazorati misollari va ekspeditor PractitionerRole misoli qo'shildi.
 

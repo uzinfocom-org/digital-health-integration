@@ -15,3 +15,9 @@ Description: "Local codes representing blood service operations, including blood
   * ^designation[=].value = "Контроль качества продукта крови"
   * ^designation[+].language = #en
   * ^designation[=].value = "Blood product quality control"
+
+* #bcproc-0001-00005 "Fraksiyalashga yo‘naltirish"
+  * ^designation[0].language = #ru
+  * ^designation[=].value = "Направление на фракционирование"
+  * ^designation[+].language = #en
+  * ^designation[=].value = "Referral for fractionation"

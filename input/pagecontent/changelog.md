@@ -12,7 +12,7 @@ DMED source code systems and [ConceptMaps](form-027-mapping.html) for Form 027 m
 
 #### Changed
 
-[Blood Service Operations](CodeSystem-blood-component-processing-cs.html), formerly Blood component processing operations, adds a code for blood product quality control.
+[Blood Service Operations](CodeSystem-blood-component-processing-cs.html), formerly Blood component processing operations, adds codes for blood product quality control and referral for fractionation.
 
 [Blood ServiceRequest](StructureDefinition-blood-servicerequest.html) adds active, completed and revoked blood product quality control examples and an expeditor PractitionerRole example.
 
