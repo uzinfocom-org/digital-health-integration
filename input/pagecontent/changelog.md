@@ -24,6 +24,8 @@ DMED source code systems and [ConceptMaps](form-027-mapping.html) for Form 027 m
 
 [Surgical procedure](StructureDefinition-form-066-surgical-procedure.html), formerly Form 066 Surgical Procedure, is no longer specific to form 066 and also profiles the operations in [form 003](form-003-mapping.html). Its id and canonical URL are unchanged.
 
+The guide depends on [UZ Core 0.14.0](https://dhp.uz/fhir/core/changelog.html).
+
 The guide's pages use the look of the [DHP developer documentation](https://docs.dhp.uz/): Onest and JetBrains Mono fonts, DHP green colours and logo, and a restyled header, menu, tables, notes and code blocks, which now have a copy button. A theme menu in the header switches between light, dark and the system setting.
 
 #### Documentation
