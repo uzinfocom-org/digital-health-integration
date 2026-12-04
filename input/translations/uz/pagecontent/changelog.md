@@ -26,6 +26,8 @@ Qo'llanma sahifalari [DHP dasturchilar hujjatlari](https://docs.dhp.uz/uz/) uslu
 
 Qo'llanma [UZ Core 0.14.0](https://dhp.uz/fhir/core/changelog.html) ga bog'liq.
 
+[ServiceRequest treatment bases](CodeSystem-orders-service-request-basis-cs.html) taqdim etilgan DHP ro'yxati asosida yangilandi; unda mavjud bo'lmagan 48 ta kod olib tashlandi. Yangi [DMED manba kodlari](CodeSystem-dmed-orders-service-request-basis-cs.html) va [ConceptMap](ConceptMap-dmed-orders-service-request-basis-to-dhp.html) DMED davolash asoslarini DHP kodlariga moslashtiradi.
+
 [Surgical procedure](StructureDefinition-form-066-surgical-procedure.html) (avvalgi nomi Form 066 Surgical Procedure) endi faqat 066-shaklga tegishli emas va [003-shakl](form-003-mapping.html)dagi operatsiyalarni ham profillaydi. Profilning id va kanonik URL manzili o'zgarmagan.
 
 #### Hujjatlashtirish

@@ -22,6 +22,8 @@ DMED source code systems and [ConceptMaps](form-027-mapping.html) for Form 027 m
 
 [Form 027](StructureDefinition-form-027-medical-record-extract-composition.html) uses `emdoc-0010-0106` for both outpatient and inpatient extracts, and `Encounter.class` (`AMB` or `IMP`) tells them apart. The fixed `type` no longer carries the old display "Extract from inpatient medical record". Item 1 is the patient's Med ID, the outpatient visit is identified in the new [medical case number](NamingSystem-medical-case-number-system.html) system instead of the medical record number system, and background and competing diagnoses are sent alongside the three printed roles. The hospitalization request carries the assigned inpatient medical record number when available, the receiving hospital and department in `performer` and the treatment setting as an order detail.
 
+[ServiceRequest treatment bases](CodeSystem-orders-service-request-basis-cs.html) are updated from the supplied DHP list; 48 codes absent from it are removed. The new [DMED source codes](CodeSystem-dmed-orders-service-request-basis-cs.html) and [ConceptMap](ConceptMap-dmed-orders-service-request-basis-to-dhp.html) map DMED treatment bases to DHP codes.
+
 [Surgical procedure](StructureDefinition-form-066-surgical-procedure.html), formerly Form 066 Surgical Procedure, is no longer specific to form 066 and also profiles the operations in [form 003](form-003-mapping.html). Its id and canonical URL are unchanged.
 
 The guide depends on [UZ Core 0.14.0](https://dhp.uz/fhir/core/changelog.html).
