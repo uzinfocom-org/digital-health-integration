@@ -29,6 +29,8 @@ Composition'ning 8 ta bo'limining har biri o'z `section.code`iga ega va shaklnin
 
 ### Maydonlarni moslashtirish
 
+Xuddi shu moslashtirishni [shakllar ko'rgichida](form-explorer.html?form=027) umumiy ko'rinish, ma'lumotlar jadvali, xarita va shakl ko'rinishida ham ko'rish mumkin.
+
 ### 027-shakl Tibbiy kartadan koʻchirma - FHIR bilan moslashtirish
 
 ---
