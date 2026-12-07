@@ -2,6 +2,10 @@
 
 #### Changed
 
+[Blood Service Operations](CodeSystem-blood-component-processing-cs.html) adds a code for referral of plasma for fractionation.
+
+[Blood ServiceRequest](StructureDefinition-blood-servicerequest.html) adds a [plasma fractionation example](ServiceRequest-example-blood-plasma-fractionation-order.html) with a fresh frozen plasma unit and the fractionation plant as performer.
+
 [ServiceRequest treatment bases](CodeSystem-orders-service-request-basis-cs.html) are updated from the supplied DHP list, and the 48 codes absent from it are retired, so new data can no longer use them. The new [DMED source codes](CodeSystem-dmed-orders-service-request-basis-cs.html), their [value set](ValueSet-dmed-orders-service-request-basis-vs.html) and [ConceptMap](ConceptMap-dmed-orders-service-request-basis-to-dhp.html) map DMED treatment bases to DHP codes.
 
 ### Version 0.14.0

@@ -2,6 +2,10 @@
 
 #### O'zgartirildi
 
+[Blood Service Operations](CodeSystem-blood-component-processing-cs.html): plazmani fraksiyalashga yo'naltirish kodi qo'shildi.
+
+[Blood ServiceRequest](StructureDefinition-blood-servicerequest.html): yangi muzlatilgan plazma birligi va ijrochi sifatida fraksiyalash korxonasi ko'rsatilgan [fraksiyalashga yo'naltirish misoli](ServiceRequest-example-blood-plasma-fractionation-order.html) qo'shildi.
+
 [ServiceRequest treatment bases](CodeSystem-orders-service-request-basis-cs.html) taqdim etilgan DHP ro'yxati asosida yangilandi, unda mavjud bo'lmagan 48 ta kod foydalanishdan chiqarildi, shuning uchun ular yangi ma'lumotlarda ishlatilmaydi. Yangi [DMED manba kodlari](CodeSystem-dmed-orders-service-request-basis-cs.html), ularning [qiymatlar to'plami](ValueSet-dmed-orders-service-request-basis-vs.html) va [ConceptMap](ConceptMap-dmed-orders-service-request-basis-to-dhp.html) DMED davolash asoslarini DHP kodlariga moslashtiradi.
 
 ### Versiya 0.14.0

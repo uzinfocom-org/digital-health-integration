@@ -307,6 +307,9 @@ Alias: $orders-service-request-basis-cs = https://terminology.dhp.uz/fhir/integr
 
 Alias: $blood-service-request-number = https://dhp.uz/fhir/core/sid/doc/uz/blood-service-request
 Alias: $blood-donation-number = https://dhp.uz/fhir/core/sid/prd/uz/blood/donation
+Alias: $blood-unit-number = https://dhp.uz/fhir/core/sid/prd/uz/blood/unit
+Alias: $product-category = http://hl7.org/fhir/product-category
+Alias: $biologicallyderived-product-status = http://hl7.org/fhir/biologicallyderived-product-status
 Alias: $blood-donor-eligibility-cs = https://terminology.dhp.uz/fhir/core/CodeSystem/blood-donor-eligibility-cs
 Alias: $flag-category = http://terminology.hl7.org/CodeSystem/flag-category
 Alias: $workflow-reason = http://hl7.org/fhir/StructureDefinition/workflow-reason

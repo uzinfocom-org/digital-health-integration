@@ -2,6 +2,10 @@
 
 #### Изменено
 
+[Blood Service Operations](CodeSystem-blood-component-processing-cs.html): добавлен код направления плазмы на фракционирование.
+
+[Blood ServiceRequest](StructureDefinition-blood-servicerequest.html): добавлен [пример направления на фракционирование](ServiceRequest-example-blood-plasma-fractionation-order.html) с единицей свежезамороженной плазмы и предприятием по фракционированию в качестве исполнителя.
+
 [ServiceRequest treatment bases](CodeSystem-orders-service-request-basis-cs.html) обновлены по предоставленному списку DHP, а 48 кодов, которых в нём нет, выведены из употребления, поэтому в новых данных их использовать нельзя. Новые [исходные коды DMED](CodeSystem-dmed-orders-service-request-basis-cs.html), их [набор значений](ValueSet-dmed-orders-service-request-basis-vs.html) и [ConceptMap](ConceptMap-dmed-orders-service-request-basis-to-dhp.html) сопоставляют основания лечения DMED с кодами DHP.
 
 ### Версия 0.14.0
