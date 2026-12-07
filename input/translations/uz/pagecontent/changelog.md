@@ -2,7 +2,7 @@
 
 #### O'zgartirildi
 
-[ServiceRequest treatment bases](CodeSystem-orders-service-request-basis-cs.html) taqdim etilgan DHP ro'yxati asosida yangilandi, unda mavjud bo'lmagan 48 ta kod eskirgan deb belgilandi. Yangi [DMED manba kodlari](CodeSystem-dmed-orders-service-request-basis-cs.html), ularning [qiymatlar to'plami](ValueSet-dmed-orders-service-request-basis-vs.html) va [ConceptMap](ConceptMap-dmed-orders-service-request-basis-to-dhp.html) DMED davolash asoslarini DHP kodlariga moslashtiradi.
+[ServiceRequest treatment bases](CodeSystem-orders-service-request-basis-cs.html) taqdim etilgan DHP ro'yxati asosida yangilandi, unda mavjud bo'lmagan 48 ta kod foydalanishdan chiqarildi, shuning uchun ular yangi ma'lumotlarda ishlatilmaydi. Yangi [DMED manba kodlari](CodeSystem-dmed-orders-service-request-basis-cs.html), ularning [qiymatlar to'plami](ValueSet-dmed-orders-service-request-basis-vs.html) va [ConceptMap](ConceptMap-dmed-orders-service-request-basis-to-dhp.html) DMED davolash asoslarini DHP kodlariga moslashtiradi.
 
 ### Versiya 0.14.0
 

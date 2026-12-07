@@ -25,7 +25,7 @@ Description: "Service requests and referrals for the Orders integration, includi
 * orderDetail.parameter[basis].code MS
 * orderDetail.parameter[basis].value[x] only CodeableConcept
 * orderDetail.parameter[basis].value[x] MS
-* orderDetail.parameter[basis].valueCodeableConcept from OrdersServiceRequestBasisVS (extensible)
+* orderDetail.parameter[basis].valueCodeableConcept from $orders-service-request-basis-vs (extensible)
 * performer MS
 * performer only Reference(UZCorePractitioner or UZCorePractitionerRole or UZCoreOrganization or CareTeam or UZCoreHealthcareService or UZCorePatient or Device or UZCoreRelatedPerson)
 * reason contains sbdl 0..1 MS

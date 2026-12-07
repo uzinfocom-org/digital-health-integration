@@ -9,7 +9,7 @@ Description: "Maps DMED ServiceRequest treatment basis codes to DHP treatment ba
 * experimental = true
 * publisher = "Uzinfocom"
 * sourceScopeCanonical = Canonical(DMEDOrdersServiceRequestBasisVS)
-* targetScopeCanonical = Canonical(OrdersServiceRequestBasisVS)
+* targetScopeCanonical = $orders-service-request-basis-vs
 
 * group[+].source = "https://terminology.dhp.uz/fhir/integrations/CodeSystem/dmed-orders-service-request-basis-cs"
 * group[=].target = "https://terminology.dhp.uz/fhir/integrations/CodeSystem/orders-service-request-basis-cs"

@@ -6,8 +6,11 @@ Description: "ServiceRequest basis codes in Uzbekistan"
 * ^property[0].code = #status
 * ^property[=].uri = "http://hl7.org/fhir/concept-properties#status"
 * ^property[=].type = #code
-* ^property[+].code = #deprecationDate
-* ^property[=].uri = "http://hl7.org/fhir/concept-properties#deprecationDate"
+* ^property[+].code = #inactive
+* ^property[=].uri = "http://hl7.org/fhir/concept-properties#inactive"
+* ^property[=].type = #boolean
+* ^property[+].code = #retirementDate
+* ^property[=].uri = "http://hl7.org/fhir/concept-properties#retirementDate"
 * ^property[=].type = #dateTime
 
 * #basis-0001-00001 "Buyrakning yagona toshi (asoratsiz kechishi)"
@@ -17067,8 +17070,10 @@ Description: "ServiceRequest basis codes in Uzbekistan"
   * ^designation[=].value = "Non-insulin-dependent diabetes mellitus (with complications of type 2 diabetes)"
 * #basis-0001-03412 "O‘tkir atopik kon’yunktivit o‘rta og‘ir kechishi. Konservativ, simptomatik davo, reabilitatsiya muolajalari"
   * ^property[0].code = #status
-  * ^property[=].valueCode = #deprecated
-  * ^property[+].code = #deprecationDate
+  * ^property[=].valueCode = #retired
+  * ^property[+].code = #inactive
+  * ^property[=].valueBoolean = true
+  * ^property[+].code = #retirementDate
   * ^property[=].valueDateTime = "2026-12-07"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Умеренный острый атопический конъюнктивит. Консервативное, симптоматическое лечение, реабилитационные процедуры."
@@ -17076,8 +17081,10 @@ Description: "ServiceRequest basis codes in Uzbekistan"
   * ^designation[=].value = "Moderate acute atopic conjunctivitis. Conservative, symptomatic treatment, rehabilitation procedures."
 * #basis-0001-03413 "O‘tkir atopik kon’yunktivit og‘ir kechishi. Molekulyar allergologik tekshiruv, konservativ, simptomatik davo, target terapiya, allergen maxsus immunterapiya, reabilitatsiya muolajalari uchun"
   * ^property[0].code = #status
-  * ^property[=].valueCode = #deprecated
-  * ^property[+].code = #deprecationDate
+  * ^property[=].valueCode = #retired
+  * ^property[+].code = #inactive
+  * ^property[=].valueBoolean = true
+  * ^property[+].code = #retirementDate
   * ^property[=].valueDateTime = "2026-12-07"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Тяжелое течение острого атопического конъюнктивита. Для молекулярно-аллергологического обследования, консервативного, симптоматического лечения, таргетной терапии, аллерген-специфической иммунотерапии, реабилитационных процедур."
@@ -17085,8 +17092,10 @@ Description: "ServiceRequest basis codes in Uzbekistan"
   * ^designation[=].value = "Severe acute atopic conjunctivitis. For molecular allergy testing, conservative, symptomatic treatment, targeted therapy, allergen-specific immunotherapy, rehabilitation procedures."
 * #basis-0001-03414 "Yengil va o‘rta darajasida xirurgik davo uchun"
   * ^property[0].code = #status
-  * ^property[=].valueCode = #deprecated
-  * ^property[+].code = #deprecationDate
+  * ^property[=].valueCode = #retired
+  * ^property[+].code = #inactive
+  * ^property[=].valueBoolean = true
+  * ^property[+].code = #retirementDate
   * ^property[=].valueDateTime = "2026-12-07"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Для хирургического лечения легкой и средней степени тяжести."
@@ -17094,8 +17103,10 @@ Description: "ServiceRequest basis codes in Uzbekistan"
   * ^designation[=].value = "For surgical treatment of mild and moderate disease."
 * #basis-0001-03415 "Aniqlanmagan og‘ir oqsil energetik yetishmovchiligi konservativ davo uchun (birlamchi bo‘g‘inda davolash samarasiz bo‘lganda)"
   * ^property[0].code = #status
-  * ^property[=].valueCode = #deprecated
-  * ^property[+].code = #deprecationDate
+  * ^property[=].valueCode = #retired
+  * ^property[+].code = #inactive
+  * ^property[=].valueBoolean = true
+  * ^property[+].code = #retirementDate
   * ^property[=].valueDateTime = "2026-12-07"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Неуточненный тяжелый белково-энергетический дефицит для консервативного лечения (когда первичное лечение неэффективно)"
@@ -17103,8 +17114,10 @@ Description: "ServiceRequest basis codes in Uzbekistan"
   * ^designation[=].value = "Unspecified severe protein-energy malnutrition, for conservative treatment (when primary treatment is ineffective)"
 * #basis-0001-03416 "Aniqlanmagan og‘ir oqsil energetik yetishmovchiligi Kasallikning og‘ir kechishi"
   * ^property[0].code = #status
-  * ^property[=].valueCode = #deprecated
-  * ^property[+].code = #deprecationDate
+  * ^property[=].valueCode = #retired
+  * ^property[+].code = #inactive
+  * ^property[=].valueBoolean = true
+  * ^property[+].code = #retirementDate
   * ^property[=].valueDateTime = "2026-12-07"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Тяжелый белково-энергетический дефицит неуточненный. Тяжелое течение заболевания."
@@ -17112,8 +17125,10 @@ Description: "ServiceRequest basis codes in Uzbekistan"
   * ^designation[=].value = "Unspecified severe protein-energy malnutrition. Severe course of disease."
 * #basis-0001-03417 "Kasallikning o‘rta og‘ir va og‘ir kechishi"
   * ^property[0].code = #status
-  * ^property[=].valueCode = #deprecated
-  * ^property[+].code = #deprecationDate
+  * ^property[=].valueCode = #retired
+  * ^property[+].code = #inactive
+  * ^property[=].valueBoolean = true
+  * ^property[+].code = #retirementDate
   * ^property[=].valueDateTime = "2026-12-07"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Течение заболевания от умеренного до тяжелого"
@@ -17121,8 +17136,10 @@ Description: "ServiceRequest basis codes in Uzbekistan"
   * ^designation[=].value = "Moderate to severe course of disease"
 * #basis-0001-03418 "Birlamchi sochsimon hujayrali leykoz, retsidiv hamda terminal va palliativ bosqichlarida"
   * ^property[0].code = #status
-  * ^property[=].valueCode = #deprecated
-  * ^property[+].code = #deprecationDate
+  * ^property[=].valueCode = #retired
+  * ^property[+].code = #inactive
+  * ^property[=].valueBoolean = true
+  * ^property[+].code = #retirementDate
   * ^property[=].valueDateTime = "2026-12-07"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Первичный волосатоклеточный лейкоз, рецидив, терминальная и паллиативная стадии."
@@ -17130,8 +17147,10 @@ Description: "ServiceRequest basis codes in Uzbekistan"
   * ^designation[=].value = "Primary hairy cell leukemia, relapse, terminal and palliative stages."
 * #basis-0001-03419 "Birlamchi sochsimon hujayrali leykoz davosi, retsidiv bosqichidagi davosi"
   * ^property[0].code = #status
-  * ^property[=].valueCode = #deprecated
-  * ^property[+].code = #deprecationDate
+  * ^property[=].valueCode = #retired
+  * ^property[+].code = #inactive
+  * ^property[=].valueBoolean = true
+  * ^property[+].code = #retirementDate
   * ^property[=].valueDateTime = "2026-12-07"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Лечение первичного волосатоклеточного лейкоза, лечение рецидивирующей стадии"
@@ -17139,8 +17158,10 @@ Description: "ServiceRequest basis codes in Uzbekistan"
   * ^designation[=].value = "Treatment of primary hairy cell leukemia, treatment of relapse stage"
 * #basis-0001-03420 "Asoratlanmagan shakllari, yengil kechishi"
   * ^property[0].code = #status
-  * ^property[=].valueCode = #deprecated
-  * ^property[+].code = #deprecationDate
+  * ^property[=].valueCode = #retired
+  * ^property[+].code = #inactive
+  * ^property[=].valueBoolean = true
+  * ^property[+].code = #retirementDate
   * ^property[=].valueDateTime = "2026-12-07"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Несложные формы, непринужденность"
@@ -17148,8 +17169,10 @@ Description: "ServiceRequest basis codes in Uzbekistan"
   * ^designation[=].value = "Uncomplicated forms"
 * #basis-0001-03421 "Sariqlik, shish, anemik turlari, og‘ir kechishi, bilirubin ensefalopatiya bilan asoratlangan"
   * ^property[0].code = #status
-  * ^property[=].valueCode = #deprecated
-  * ^property[+].code = #deprecationDate
+  * ^property[=].valueCode = #retired
+  * ^property[+].code = #inactive
+  * ^property[=].valueBoolean = true
+  * ^property[+].code = #retirementDate
   * ^property[=].valueDateTime = "2026-12-07"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Желтуха, отеки, анемический тип, тяжелое течение, осложненное билирубиновой энцефалопатией"
@@ -17157,8 +17180,10 @@ Description: "ServiceRequest basis codes in Uzbekistan"
   * ^designation[=].value = "Jaundice, edema, anemic type, severe course complicated by bilirubin encephalopathy"
 * #basis-0001-03422 "Og‘ir kechishi, poliorgan yetishmovchiligi bilan, o‘tkazilgan davoning samarasizligi"
   * ^property[0].code = #status
-  * ^property[=].valueCode = #deprecated
-  * ^property[+].code = #deprecationDate
+  * ^property[=].valueCode = #retired
+  * ^property[+].code = #inactive
+  * ^property[=].valueBoolean = true
+  * ^property[+].code = #retirementDate
   * ^property[=].valueDateTime = "2026-12-07"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Тяжелое течение, полиорганная недостаточность, неэффективность лечения."
@@ -17166,8 +17191,10 @@ Description: "ServiceRequest basis codes in Uzbekistan"
   * ^designation[=].value = "Severe course, multiple organ failure, ineffective treatment."
 * #basis-0001-03423 "Og‘ir darajasi, asoratlangan, o‘tkazilgan davoning samarasizligi"
   * ^property[0].code = #status
-  * ^property[=].valueCode = #deprecated
-  * ^property[+].code = #deprecationDate
+  * ^property[=].valueCode = #retired
+  * ^property[+].code = #inactive
+  * ^property[=].valueBoolean = true
+  * ^property[+].code = #retirementDate
   * ^property[=].valueDateTime = "2026-12-07"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Тяжесть, осложнения, неэффективность лечения"
@@ -17175,8 +17202,10 @@ Description: "ServiceRequest basis codes in Uzbekistan"
   * ^designation[=].value = "Severity, complications, ineffective treatment"
 * #basis-0001-03424 "Asoratsiz, o‘rta quloq bilan chegaralangan, eshitishni keskin pasayishi kuzatilmagan jarayon konservativ davo va jarrohlik amaliyoti uchun"
   * ^property[0].code = #status
-  * ^property[=].valueCode = #deprecated
-  * ^property[+].code = #deprecationDate
+  * ^property[=].valueCode = #retired
+  * ^property[+].code = #inactive
+  * ^property[=].valueBoolean = true
+  * ^property[+].code = #retirementDate
   * ^property[=].valueDateTime = "2026-12-07"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Неосложненный процесс, ограниченный средним ухом, без тяжелой потери слуха, требующий консервативного лечения и хирургического вмешательства."
@@ -17184,8 +17213,10 @@ Description: "ServiceRequest basis codes in Uzbekistan"
   * ^designation[=].value = "Uncomplicated process limited to the middle ear, without severe hearing loss, requiring conservative treatment and surgery."
 * #basis-0001-03425 "Chakka suyagi, ichki quloq va kalla ichiga asoratlangan, eshitishni keskin pasayishi bilan kechuvchi jarayon, yuqori texnologik, rekonstruktiv tiklash jarrohlik amaliyoti uchun"
   * ^property[0].code = #status
-  * ^property[=].valueCode = #deprecated
-  * ^property[+].code = #deprecationDate
+  * ^property[=].valueCode = #retired
+  * ^property[+].code = #inactive
+  * ^property[=].valueBoolean = true
+  * ^property[+].code = #retirementDate
   * ^property[=].valueDateTime = "2026-12-07"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Для сложных, высокотехнологичных, реконструктивно-восстановительных операций на височной кости, внутреннем ухе и черепе, при тяжелой тугоухости"
@@ -17193,8 +17224,10 @@ Description: "ServiceRequest basis codes in Uzbekistan"
   * ^designation[=].value = "For complex, high-tech, reconstructive surgery on the temporal bone, inner ear and skull with severe hearing loss"
 * #basis-0001-03426 "O‘rta va ichki quloq mikrooperatsiyasi lozim bo‘lgan holat"
   * ^property[0].code = #status
-  * ^property[=].valueCode = #deprecated
-  * ^property[+].code = #deprecationDate
+  * ^property[=].valueCode = #retired
+  * ^property[+].code = #inactive
+  * ^property[=].valueBoolean = true
+  * ^property[+].code = #retirementDate
   * ^property[=].valueDateTime = "2026-12-07"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Состояние, требующее микрохирургии среднего и внутреннего уха."
@@ -17202,8 +17235,10 @@ Description: "ServiceRequest basis codes in Uzbekistan"
   * ^designation[=].value = "Condition requiring microsurgery of the middle and inner ear."
 * #basis-0001-03427 "Asoratsiz, o‘rta quloq bilan chegaralangan, eshitishni keskin pasayishi kuzatilmagan jarayon"
   * ^property[0].code = #status
-  * ^property[=].valueCode = #deprecated
-  * ^property[+].code = #deprecationDate
+  * ^property[=].valueCode = #retired
+  * ^property[+].code = #inactive
+  * ^property[=].valueBoolean = true
+  * ^property[+].code = #retirementDate
   * ^property[=].valueDateTime = "2026-12-07"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Неосложненный процесс, ограниченный средним ухом, без выраженной тугоухости."
@@ -17211,8 +17246,10 @@ Description: "ServiceRequest basis codes in Uzbekistan"
   * ^designation[=].value = "Uncomplicated process limited to the middle ear, without marked hearing loss."
 * #basis-0001-03428 "Surunkali jarayon xolesteatoma bilan kechishi, kalla ichi asorati, kalla asosi asoratlarida operativ davo uchun"
   * ^property[0].code = #status
-  * ^property[=].valueCode = #deprecated
-  * ^property[+].code = #deprecationDate
+  * ^property[=].valueCode = #retired
+  * ^property[+].code = #inactive
+  * ^property[=].valueBoolean = true
+  * ^property[+].code = #retirementDate
   * ^property[=].valueDateTime = "2026-12-07"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Для оперативного лечения хронического процесса с холестеатомой, внутричерепными осложнениями, осложнениями основания черепа"
@@ -17220,8 +17257,10 @@ Description: "ServiceRequest basis codes in Uzbekistan"
   * ^designation[=].value = "For surgical treatment of chronic process with cholesteatoma, intracranial complications, skull base complications"
 * #basis-0001-03429 "Asoratlanmagan yuqori texnologiya jarrohlik amaliyoti"
   * ^property[0].code = #status
-  * ^property[=].valueCode = #deprecated
-  * ^property[+].code = #deprecationDate
+  * ^property[=].valueCode = #retired
+  * ^property[+].code = #inactive
+  * ^property[=].valueBoolean = true
+  * ^property[+].code = #retirementDate
   * ^property[=].valueDateTime = "2026-12-07"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Неосложненная высокотехнологичная хирургия"
@@ -17229,8 +17268,10 @@ Description: "ServiceRequest basis codes in Uzbekistan"
   * ^designation[=].value = "Uncomplicated high-tech surgery"
 * #basis-0001-03430 "Glaukomaga gumonsirash"
   * ^property[0].code = #status
-  * ^property[=].valueCode = #deprecated
-  * ^property[+].code = #deprecationDate
+  * ^property[=].valueCode = #retired
+  * ^property[+].code = #inactive
+  * ^property[=].valueBoolean = true
+  * ^property[+].code = #retirementDate
   * ^property[=].valueDateTime = "2026-12-07"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Подозрение на глаукому"
@@ -17238,8 +17279,10 @@ Description: "ServiceRequest basis codes in Uzbekistan"
   * ^designation[=].value = "Glaucoma suspect"
 * #basis-0001-03431 "Birlamchi ochiq burchakli glaukoma"
   * ^property[0].code = #status
-  * ^property[=].valueCode = #deprecated
-  * ^property[+].code = #deprecationDate
+  * ^property[=].valueCode = #retired
+  * ^property[+].code = #inactive
+  * ^property[=].valueBoolean = true
+  * ^property[+].code = #retirementDate
   * ^property[=].valueDateTime = "2026-12-07"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Первичная открытоугольная глаукома"
@@ -17247,8 +17290,10 @@ Description: "ServiceRequest basis codes in Uzbekistan"
   * ^designation[=].value = "Primary open-angle glaucoma"
 * #basis-0001-03432 "Birlamchi yopiq burchakli glaukomasi"
   * ^property[0].code = #status
-  * ^property[=].valueCode = #deprecated
-  * ^property[+].code = #deprecationDate
+  * ^property[=].valueCode = #retired
+  * ^property[+].code = #inactive
+  * ^property[=].valueBoolean = true
+  * ^property[+].code = #retirementDate
   * ^property[=].valueDateTime = "2026-12-07"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Первичная закрытоугольная глаукома"
@@ -17256,8 +17301,10 @@ Description: "ServiceRequest basis codes in Uzbekistan"
   * ^designation[=].value = "Primary angle-closure glaucoma"
 * #basis-0001-03433 "Travma oqibatida kelib chiqqan ikkilamchi glaukoma"
   * ^property[0].code = #status
-  * ^property[=].valueCode = #deprecated
-  * ^property[+].code = #deprecationDate
+  * ^property[=].valueCode = #retired
+  * ^property[+].code = #inactive
+  * ^property[=].valueBoolean = true
+  * ^property[+].code = #retirementDate
   * ^property[=].valueDateTime = "2026-12-07"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Глаукома вследствие травмы"
@@ -17265,8 +17312,10 @@ Description: "ServiceRequest basis codes in Uzbekistan"
   * ^designation[=].value = "Glaucoma secondary to eye trauma"
 * #basis-0001-03434 "Ko‘zning yallig‘lanish kasalligi oqibatida kelib chiqqan ikkilamchi glaukoma"
   * ^property[0].code = #status
-  * ^property[=].valueCode = #deprecated
-  * ^property[+].code = #deprecationDate
+  * ^property[=].valueCode = #retired
+  * ^property[+].code = #inactive
+  * ^property[=].valueBoolean = true
+  * ^property[+].code = #retirementDate
   * ^property[=].valueDateTime = "2026-12-07"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Глаукома, вторичная по отношению к воспалительному заболеванию глаз"
@@ -17274,8 +17323,10 @@ Description: "ServiceRequest basis codes in Uzbekistan"
   * ^designation[=].value = "Glaucoma secondary to eye inflammation"
 * #basis-0001-03435 "Ko‘zning boshqa ko‘z kasalliklari oqibatida kelib chiqqan ikkilamchi glaukoma"
   * ^property[0].code = #status
-  * ^property[=].valueCode = #deprecated
-  * ^property[+].code = #deprecationDate
+  * ^property[=].valueCode = #retired
+  * ^property[+].code = #inactive
+  * ^property[=].valueBoolean = true
+  * ^property[+].code = #retirementDate
   * ^property[=].valueDateTime = "2026-12-07"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Вторичная глаукома, вызванная другими заболеваниями глаз"
@@ -17283,8 +17334,10 @@ Description: "ServiceRequest basis codes in Uzbekistan"
   * ^designation[=].value = "Glaucoma secondary to other eye disorders"
 * #basis-0001-03436 "Dori vositalarini qabul qilish oqibatida kelib chiqqan ikkilamchi glaukoma"
   * ^property[0].code = #status
-  * ^property[=].valueCode = #deprecated
-  * ^property[+].code = #deprecationDate
+  * ^property[=].valueCode = #retired
+  * ^property[+].code = #inactive
+  * ^property[=].valueBoolean = true
+  * ^property[+].code = #retirementDate
   * ^property[=].valueDateTime = "2026-12-07"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Глаукома вследствие приема лекарств"
@@ -17292,8 +17345,10 @@ Description: "ServiceRequest basis codes in Uzbekistan"
   * ^designation[=].value = "Glaucoma secondary to drugs"
 * #basis-0001-03437 "Boshqa glaukoma"
   * ^property[0].code = #status
-  * ^property[=].valueCode = #deprecated
-  * ^property[+].code = #deprecationDate
+  * ^property[=].valueCode = #retired
+  * ^property[+].code = #inactive
+  * ^property[=].valueBoolean = true
+  * ^property[+].code = #retirementDate
   * ^property[=].valueDateTime = "2026-12-07"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Другая глаукома"
@@ -17301,8 +17356,10 @@ Description: "ServiceRequest basis codes in Uzbekistan"
   * ^designation[=].value = "Other glaucoma"
 * #basis-0001-03438 "Aniqlanmagan glaukoma"
   * ^property[0].code = #status
-  * ^property[=].valueCode = #deprecated
-  * ^property[+].code = #deprecationDate
+  * ^property[=].valueCode = #retired
+  * ^property[+].code = #inactive
+  * ^property[=].valueBoolean = true
+  * ^property[+].code = #retirementDate
   * ^property[=].valueDateTime = "2026-12-07"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Глаукома неуточненная"
@@ -17310,8 +17367,10 @@ Description: "ServiceRequest basis codes in Uzbekistan"
   * ^designation[=].value = "Glaucoma, unspecified"
 * #basis-0001-03439 "Tug‘uruq travmasi boshqa uzun suyaklar sinishi"
   * ^property[0].code = #status
-  * ^property[=].valueCode = #deprecated
-  * ^property[+].code = #deprecationDate
+  * ^property[=].valueCode = #retired
+  * ^property[+].code = #inactive
+  * ^property[=].valueBoolean = true
+  * ^property[+].code = #retirementDate
   * ^property[=].valueDateTime = "2026-12-07"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Родовая травма и другие переломы длинных костей."
@@ -17319,8 +17378,10 @@ Description: "ServiceRequest basis codes in Uzbekistan"
   * ^designation[=].value = "Birth injury, other fractures of long bones."
 * #basis-0001-03440 "Tug‘uruq travmasi o‘mrov suyagi sinishi"
   * ^property[0].code = #status
-  * ^property[=].valueCode = #deprecated
-  * ^property[+].code = #deprecationDate
+  * ^property[=].valueCode = #retired
+  * ^property[+].code = #inactive
+  * ^property[=].valueBoolean = true
+  * ^property[+].code = #retirementDate
   * ^property[=].valueDateTime = "2026-12-07"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Родовая травма, перелом позвоночника."
@@ -17328,8 +17389,10 @@ Description: "ServiceRequest basis codes in Uzbekistan"
   * ^designation[=].value = "Birth injury, fracture of spine."
 * #basis-0001-03441 "Tug‘uruq davridagi og‘ir asfiksiya"
   * ^property[0].code = #status
-  * ^property[=].valueCode = #deprecated
-  * ^property[+].code = #deprecationDate
+  * ^property[=].valueCode = #retired
+  * ^property[+].code = #inactive
+  * ^property[=].valueBoolean = true
+  * ^property[+].code = #retirementDate
   * ^property[=].valueDateTime = "2026-12-07"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Тяжелая асфиксия во время родов."
@@ -17337,8 +17400,10 @@ Description: "ServiceRequest basis codes in Uzbekistan"
   * ^designation[=].value = "Severe birth asphyxia."
 * #basis-0001-03442 "Chaqaloqda boshqa nafas buzilishi"
   * ^property[0].code = #status
-  * ^property[=].valueCode = #deprecated
-  * ^property[+].code = #deprecationDate
+  * ^property[=].valueCode = #retired
+  * ^property[+].code = #inactive
+  * ^property[=].valueBoolean = true
+  * ^property[+].code = #retirementDate
   * ^property[=].valueDateTime = "2026-12-07"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Другие респираторные заболевания у младенцев."
@@ -17346,8 +17411,10 @@ Description: "ServiceRequest basis codes in Uzbekistan"
   * ^designation[=].value = "Other respiratory conditions of newborn."
 * #basis-0001-03443 "Pseudomonas keltirib chiqargan tug‘ma pnevmoniya"
   * ^property[0].code = #status
-  * ^property[=].valueCode = #deprecated
-  * ^property[+].code = #deprecationDate
+  * ^property[=].valueCode = #retired
+  * ^property[+].code = #inactive
+  * ^property[=].valueBoolean = true
+  * ^property[+].code = #retirementDate
   * ^property[=].valueDateTime = "2026-12-07"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Врожденная пневмония, вызванная Pseudomonas."
@@ -17355,8 +17422,10 @@ Description: "ServiceRequest basis codes in Uzbekistan"
   * ^designation[=].value = "Congenital pneumonia due to Pseudomonas."
 * #basis-0001-03444 "Boshqa bakterial agentlar keltirib chiqargan tug‘ma pnevmoniya"
   * ^property[0].code = #status
-  * ^property[=].valueCode = #deprecated
-  * ^property[+].code = #deprecationDate
+  * ^property[=].valueCode = #retired
+  * ^property[+].code = #inactive
+  * ^property[=].valueBoolean = true
+  * ^property[+].code = #retirementDate
   * ^property[=].valueDateTime = "2026-12-07"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Врожденная пневмония, вызванная другими бактериальными агентами."
@@ -17364,8 +17433,10 @@ Description: "ServiceRequest basis codes in Uzbekistan"
   * ^designation[=].value = "Congenital pneumonia due to other bacterial agents."
 * #basis-0001-03445 "Aniqlanmagan tug‘ma pnevmoniya"
   * ^property[0].code = #status
-  * ^property[=].valueCode = #deprecated
-  * ^property[+].code = #deprecationDate
+  * ^property[=].valueCode = #retired
+  * ^property[+].code = #inactive
+  * ^property[=].valueBoolean = true
+  * ^property[+].code = #retirementDate
   * ^property[=].valueDateTime = "2026-12-07"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Врожденная пневмония неуточненная."
@@ -17373,8 +17444,10 @@ Description: "ServiceRequest basis codes in Uzbekistan"
   * ^designation[=].value = "Congenital pneumonia, unspecified."
 * #basis-0001-03446 "Mekoniy aspiratsiyasi"
   * ^property[0].code = #status
-  * ^property[=].valueCode = #deprecated
-  * ^property[+].code = #deprecationDate
+  * ^property[=].valueCode = #retired
+  * ^property[+].code = #inactive
+  * ^property[=].valueBoolean = true
+  * ^property[+].code = #retirementDate
   * ^property[=].valueDateTime = "2026-12-07"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Аспирация мекония"
@@ -17382,8 +17455,10 @@ Description: "ServiceRequest basis codes in Uzbekistan"
   * ^designation[=].value = "Meconium aspiration"
 * #basis-0001-03447 "Chaqaloqda birlamchi atelektaz"
   * ^property[0].code = #status
-  * ^property[=].valueCode = #deprecated
-  * ^property[+].code = #deprecationDate
+  * ^property[=].valueCode = #retired
+  * ^property[+].code = #inactive
+  * ^property[=].valueBoolean = true
+  * ^property[+].code = #retirementDate
   * ^property[=].valueDateTime = "2026-12-07"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Первичный ателектаз у младенца"
@@ -17391,8 +17466,10 @@ Description: "ServiceRequest basis codes in Uzbekistan"
   * ^designation[=].value = "Primary atelectasis of newborn"
 * #basis-0001-03448 "V guruhi streptokokklari tufayli kelib chiqqan yangi tug‘ilgan chaqaloqlarning sepsisi"
   * ^property[0].code = #status
-  * ^property[=].valueCode = #deprecated
-  * ^property[+].code = #deprecationDate
+  * ^property[=].valueCode = #retired
+  * ^property[+].code = #inactive
+  * ^property[=].valueBoolean = true
+  * ^property[+].code = #retirementDate
   * ^property[=].valueDateTime = "2026-12-07"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Сепсис новорожденных, вызванный стрептококками V группы."
@@ -17400,8 +17477,10 @@ Description: "ServiceRequest basis codes in Uzbekistan"
   * ^designation[=].value = "Sepsis of newborn due to group B streptococcus."
 * #basis-0001-03449 "Staphylococcus aureus tufayli kelib chiqqan yangi tug‘ilgan chaqaloqlarning sepsisi"
   * ^property[0].code = #status
-  * ^property[=].valueCode = #deprecated
-  * ^property[+].code = #deprecationDate
+  * ^property[=].valueCode = #retired
+  * ^property[+].code = #inactive
+  * ^property[=].valueBoolean = true
+  * ^property[+].code = #retirementDate
   * ^property[=].valueDateTime = "2026-12-07"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Неонатальный сепсис, вызванный Staphylococcus aureus."
@@ -17409,8 +17488,10 @@ Description: "ServiceRequest basis codes in Uzbekistan"
   * ^designation[=].value = "Neonatal sepsis due to Staphylococcus aureus."
 * #basis-0001-03450 "Boshqa va aniqlanmagan stafilokokklar tufayli kelib chiqqan yangi tug‘ilgan chaqaloqlar sepsisi"
   * ^property[0].code = #status
-  * ^property[=].valueCode = #deprecated
-  * ^property[+].code = #deprecationDate
+  * ^property[=].valueCode = #retired
+  * ^property[+].code = #inactive
+  * ^property[=].valueBoolean = true
+  * ^property[+].code = #retirementDate
   * ^property[=].valueDateTime = "2026-12-07"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Неонатальный сепсис, вызванный другими и неуточненными стафилококками."
@@ -17418,8 +17499,10 @@ Description: "ServiceRequest basis codes in Uzbekistan"
   * ^designation[=].value = "Neonatal sepsis due to other and unspecified staphylococci."
 * #basis-0001-03451 "Ichak tayoqchalari (Ye.coli) keltirib chiqargan yangi tug‘ilgan chaqaloqlar sepsisi"
   * ^property[0].code = #status
-  * ^property[=].valueCode = #deprecated
-  * ^property[+].code = #deprecationDate
+  * ^property[=].valueCode = #retired
+  * ^property[+].code = #inactive
+  * ^property[=].valueBoolean = true
+  * ^property[+].code = #retirementDate
   * ^property[=].valueDateTime = "2026-12-07"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Неонатальный сепсис, вызванный Escherichia coli (E.coli)."
@@ -17427,8 +17510,10 @@ Description: "ServiceRequest basis codes in Uzbekistan"
   * ^designation[=].value = "Neonatal sepsis due to Escherichia coli (E. coli)."
 * #basis-0001-03452 "Anaerob mikroorganizmlar keltirib chiqaradigan yangi tug‘ilgan chaqaloqlar sepsisi"
   * ^property[0].code = #status
-  * ^property[=].valueCode = #deprecated
-  * ^property[+].code = #deprecationDate
+  * ^property[=].valueCode = #retired
+  * ^property[+].code = #inactive
+  * ^property[=].valueBoolean = true
+  * ^property[+].code = #retirementDate
   * ^property[=].valueDateTime = "2026-12-07"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Неонатальный сепсис, вызванный анаэробными микроорганизмами."
@@ -17436,8 +17521,10 @@ Description: "ServiceRequest basis codes in Uzbekistan"
   * ^designation[=].value = "Neonatal sepsis due to anaerobes."
 * #basis-0001-03453 "Yangi tug‘ilgan chaqaloqlarda boshqa bakterial agentlar tufayli kelib chiqqan sepsis"
   * ^property[0].code = #status
-  * ^property[=].valueCode = #deprecated
-  * ^property[+].code = #deprecationDate
+  * ^property[=].valueCode = #retired
+  * ^property[+].code = #inactive
+  * ^property[=].valueBoolean = true
+  * ^property[+].code = #retirementDate
   * ^property[=].valueDateTime = "2026-12-07"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Неонатальный сепсис, вызванный другими бактериальными агентами"
@@ -17445,8 +17532,10 @@ Description: "ServiceRequest basis codes in Uzbekistan"
   * ^designation[=].value = "Neonatal sepsis due to other bacterial agents"
 * #basis-0001-03454 "Yangi tug‘ilgan chaqaloqning aniqlanmagan bakterial sepsisi"
   * ^property[0].code = #status
-  * ^property[=].valueCode = #deprecated
-  * ^property[+].code = #deprecationDate
+  * ^property[=].valueCode = #retired
+  * ^property[+].code = #inactive
+  * ^property[=].valueBoolean = true
+  * ^property[+].code = #retirementDate
   * ^property[=].valueDateTime = "2026-12-07"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Недиагностированный бактериальный сепсис новорожденных."
@@ -17454,8 +17543,10 @@ Description: "ServiceRequest basis codes in Uzbekistan"
   * ^designation[=].value = "Bacterial sepsis of newborn, unspecified."
 * #basis-0001-03455 "Perinatal davrga xos infeksiya, aniqlashtirilmagan"
   * ^property[0].code = #status
-  * ^property[=].valueCode = #deprecated
-  * ^property[+].code = #deprecationDate
+  * ^property[=].valueCode = #retired
+  * ^property[+].code = #inactive
+  * ^property[=].valueBoolean = true
+  * ^property[+].code = #retirementDate
   * ^property[=].valueDateTime = "2026-12-07"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Перинатальная инфекция неуточненная"
@@ -17463,8 +17554,10 @@ Description: "ServiceRequest basis codes in Uzbekistan"
   * ^designation[=].value = "Perinatal infection, unspecified"
 * #basis-0001-03456 "Muddatidan avval tug‘ilgan chaqaloqlar kamqonligi"
   * ^property[0].code = #status
-  * ^property[=].valueCode = #deprecated
-  * ^property[+].code = #deprecationDate
+  * ^property[=].valueCode = #retired
+  * ^property[+].code = #inactive
+  * ^property[=].valueBoolean = true
+  * ^property[+].code = #retirementDate
   * ^property[=].valueDateTime = "2026-12-07"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Анемия недоношенных детей"
@@ -17472,8 +17565,10 @@ Description: "ServiceRequest basis codes in Uzbekistan"
   * ^designation[=].value = "Anemia of prematurity"
 * #basis-0001-03457 "Infeksiya oqibatida kelib chiqqan neonatal sariqlik"
   * ^property[0].code = #status
-  * ^property[=].valueCode = #deprecated
-  * ^property[+].code = #deprecationDate
+  * ^property[=].valueCode = #retired
+  * ^property[+].code = #inactive
+  * ^property[=].valueBoolean = true
+  * ^property[+].code = #retirementDate
   * ^property[=].valueDateTime = "2026-12-07"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Неонатальная желтуха вследствие инфекции"
@@ -17481,8 +17576,10 @@ Description: "ServiceRequest basis codes in Uzbekistan"
   * ^designation[=].value = "Neonatal jaundice due to infection"
 * #basis-0001-03458 "Tug‘uruq davridagi asfiksiya noaniq etiologiyasi"
   * ^property[0].code = #status
-  * ^property[=].valueCode = #deprecated
-  * ^property[+].code = #deprecationDate
+  * ^property[=].valueCode = #retired
+  * ^property[+].code = #inactive
+  * ^property[=].valueBoolean = true
+  * ^property[+].code = #retirementDate
   * ^property[=].valueDateTime = "2026-12-07"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Асфиксия при рождении неясной этиологии"
@@ -17490,8 +17587,10 @@ Description: "ServiceRequest basis codes in Uzbekistan"
   * ^designation[=].value = "Birth asphyxia of unclear etiology"
 * #basis-0001-03459 "Tug‘uruq travmasidagi miya shishi"
   * ^property[0].code = #status
-  * ^property[=].valueCode = #deprecated
-  * ^property[+].code = #deprecationDate
+  * ^property[=].valueCode = #retired
+  * ^property[+].code = #inactive
+  * ^property[=].valueBoolean = true
+  * ^property[+].code = #retirementDate
   * ^property[=].valueDateTime = "2026-12-07"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Отёк головного мозга при родовой травме"

@@ -14,8 +14,13 @@
       "type": "code"
     },
     {
-      "code": "deprecationDate",
-      "uri": "http://hl7.org/fhir/concept-properties#deprecationDate",
+      "code": "inactive",
+      "uri": "http://hl7.org/fhir/concept-properties#inactive",
+      "type": "boolean"
+    },
+    {
+      "code": "retirementDate",
+      "uri": "http://hl7.org/fhir/concept-properties#retirementDate",
       "type": "dateTime"
     }
   ],
@@ -47790,10 +47795,14 @@
       "property": [
         {
           "code": "status",
-          "valueCode": "deprecated"
+          "valueCode": "retired"
         },
         {
-          "code": "deprecationDate",
+          "code": "inactive",
+          "valueBoolean": true
+        },
+        {
+          "code": "retirementDate",
           "valueDateTime": "2026-12-07"
         }
       ]
@@ -47814,10 +47823,14 @@
       "property": [
         {
           "code": "status",
-          "valueCode": "deprecated"
+          "valueCode": "retired"
         },
         {
-          "code": "deprecationDate",
+          "code": "inactive",
+          "valueBoolean": true
+        },
+        {
+          "code": "retirementDate",
           "valueDateTime": "2026-12-07"
         }
       ]
@@ -47838,10 +47851,14 @@
       "property": [
         {
           "code": "status",
-          "valueCode": "deprecated"
+          "valueCode": "retired"
         },
         {
-          "code": "deprecationDate",
+          "code": "inactive",
+          "valueBoolean": true
+        },
+        {
+          "code": "retirementDate",
           "valueDateTime": "2026-12-07"
         }
       ]
@@ -47862,10 +47879,14 @@
       "property": [
         {
           "code": "status",
-          "valueCode": "deprecated"
+          "valueCode": "retired"
         },
         {
-          "code": "deprecationDate",
+          "code": "inactive",
+          "valueBoolean": true
+        },
+        {
+          "code": "retirementDate",
           "valueDateTime": "2026-12-07"
         }
       ]
@@ -47886,10 +47907,14 @@
       "property": [
         {
           "code": "status",
-          "valueCode": "deprecated"
+          "valueCode": "retired"
         },
         {
-          "code": "deprecationDate",
+          "code": "inactive",
+          "valueBoolean": true
+        },
+        {
+          "code": "retirementDate",
           "valueDateTime": "2026-12-07"
         }
       ]
@@ -47910,10 +47935,14 @@
       "property": [
         {
           "code": "status",
-          "valueCode": "deprecated"
+          "valueCode": "retired"
         },
         {
-          "code": "deprecationDate",
+          "code": "inactive",
+          "valueBoolean": true
+        },
+        {
+          "code": "retirementDate",
           "valueDateTime": "2026-12-07"
         }
       ]
@@ -47934,10 +47963,14 @@
       "property": [
         {
           "code": "status",
-          "valueCode": "deprecated"
+          "valueCode": "retired"
         },
         {
-          "code": "deprecationDate",
+          "code": "inactive",
+          "valueBoolean": true
+        },
+        {
+          "code": "retirementDate",
           "valueDateTime": "2026-12-07"
         }
       ]
@@ -47958,10 +47991,14 @@
       "property": [
         {
           "code": "status",
-          "valueCode": "deprecated"
+          "valueCode": "retired"
         },
         {
-          "code": "deprecationDate",
+          "code": "inactive",
+          "valueBoolean": true
+        },
+        {
+          "code": "retirementDate",
           "valueDateTime": "2026-12-07"
         }
       ]
@@ -47982,10 +48019,14 @@
       "property": [
         {
           "code": "status",
-          "valueCode": "deprecated"
+          "valueCode": "retired"
         },
         {
-          "code": "deprecationDate",
+          "code": "inactive",
+          "valueBoolean": true
+        },
+        {
+          "code": "retirementDate",
           "valueDateTime": "2026-12-07"
         }
       ]
@@ -48006,10 +48047,14 @@
       "property": [
         {
           "code": "status",
-          "valueCode": "deprecated"
+          "valueCode": "retired"
         },
         {
-          "code": "deprecationDate",
+          "code": "inactive",
+          "valueBoolean": true
+        },
+        {
+          "code": "retirementDate",
           "valueDateTime": "2026-12-07"
         }
       ]
@@ -48030,10 +48075,14 @@
       "property": [
         {
           "code": "status",
-          "valueCode": "deprecated"
+          "valueCode": "retired"
         },
         {
-          "code": "deprecationDate",
+          "code": "inactive",
+          "valueBoolean": true
+        },
+        {
+          "code": "retirementDate",
           "valueDateTime": "2026-12-07"
         }
       ]
@@ -48054,10 +48103,14 @@
       "property": [
         {
           "code": "status",
-          "valueCode": "deprecated"
+          "valueCode": "retired"
         },
         {
-          "code": "deprecationDate",
+          "code": "inactive",
+          "valueBoolean": true
+        },
+        {
+          "code": "retirementDate",
           "valueDateTime": "2026-12-07"
         }
       ]
@@ -48078,10 +48131,14 @@
       "property": [
         {
           "code": "status",
-          "valueCode": "deprecated"
+          "valueCode": "retired"
         },
         {
-          "code": "deprecationDate",
+          "code": "inactive",
+          "valueBoolean": true
+        },
+        {
+          "code": "retirementDate",
           "valueDateTime": "2026-12-07"
         }
       ]
@@ -48102,10 +48159,14 @@
       "property": [
         {
           "code": "status",
-          "valueCode": "deprecated"
+          "valueCode": "retired"
         },
         {
-          "code": "deprecationDate",
+          "code": "inactive",
+          "valueBoolean": true
+        },
+        {
+          "code": "retirementDate",
           "valueDateTime": "2026-12-07"
         }
       ]
@@ -48126,10 +48187,14 @@
       "property": [
         {
           "code": "status",
-          "valueCode": "deprecated"
+          "valueCode": "retired"
         },
         {
-          "code": "deprecationDate",
+          "code": "inactive",
+          "valueBoolean": true
+        },
+        {
+          "code": "retirementDate",
           "valueDateTime": "2026-12-07"
         }
       ]
@@ -48150,10 +48215,14 @@
       "property": [
         {
           "code": "status",
-          "valueCode": "deprecated"
+          "valueCode": "retired"
         },
         {
-          "code": "deprecationDate",
+          "code": "inactive",
+          "valueBoolean": true
+        },
+        {
+          "code": "retirementDate",
           "valueDateTime": "2026-12-07"
         }
       ]
@@ -48174,10 +48243,14 @@
       "property": [
         {
           "code": "status",
-          "valueCode": "deprecated"
+          "valueCode": "retired"
         },
         {
-          "code": "deprecationDate",
+          "code": "inactive",
+          "valueBoolean": true
+        },
+        {
+          "code": "retirementDate",
           "valueDateTime": "2026-12-07"
         }
       ]
@@ -48198,10 +48271,14 @@
       "property": [
         {
           "code": "status",
-          "valueCode": "deprecated"
+          "valueCode": "retired"
         },
         {
-          "code": "deprecationDate",
+          "code": "inactive",
+          "valueBoolean": true
+        },
+        {
+          "code": "retirementDate",
           "valueDateTime": "2026-12-07"
         }
       ]
@@ -48222,10 +48299,14 @@
       "property": [
         {
           "code": "status",
-          "valueCode": "deprecated"
+          "valueCode": "retired"
         },
         {
-          "code": "deprecationDate",
+          "code": "inactive",
+          "valueBoolean": true
+        },
+        {
+          "code": "retirementDate",
           "valueDateTime": "2026-12-07"
         }
       ]
@@ -48246,10 +48327,14 @@
       "property": [
         {
           "code": "status",
-          "valueCode": "deprecated"
+          "valueCode": "retired"
         },
         {
-          "code": "deprecationDate",
+          "code": "inactive",
+          "valueBoolean": true
+        },
+        {
+          "code": "retirementDate",
           "valueDateTime": "2026-12-07"
         }
       ]
@@ -48270,10 +48355,14 @@
       "property": [
         {
           "code": "status",
-          "valueCode": "deprecated"
+          "valueCode": "retired"
         },
         {
-          "code": "deprecationDate",
+          "code": "inactive",
+          "valueBoolean": true
+        },
+        {
+          "code": "retirementDate",
           "valueDateTime": "2026-12-07"
         }
       ]
@@ -48294,10 +48383,14 @@
       "property": [
         {
           "code": "status",
-          "valueCode": "deprecated"
+          "valueCode": "retired"
         },
         {
-          "code": "deprecationDate",
+          "code": "inactive",
+          "valueBoolean": true
+        },
+        {
+          "code": "retirementDate",
           "valueDateTime": "2026-12-07"
         }
       ]
@@ -48318,10 +48411,14 @@
       "property": [
         {
           "code": "status",
-          "valueCode": "deprecated"
+          "valueCode": "retired"
         },
         {
-          "code": "deprecationDate",
+          "code": "inactive",
+          "valueBoolean": true
+        },
+        {
+          "code": "retirementDate",
           "valueDateTime": "2026-12-07"
         }
       ]
@@ -48342,10 +48439,14 @@
       "property": [
         {
           "code": "status",
-          "valueCode": "deprecated"
+          "valueCode": "retired"
         },
         {
-          "code": "deprecationDate",
+          "code": "inactive",
+          "valueBoolean": true
+        },
+        {
+          "code": "retirementDate",
           "valueDateTime": "2026-12-07"
         }
       ]
@@ -48366,10 +48467,14 @@
       "property": [
         {
           "code": "status",
-          "valueCode": "deprecated"
+          "valueCode": "retired"
         },
         {
-          "code": "deprecationDate",
+          "code": "inactive",
+          "valueBoolean": true
+        },
+        {
+          "code": "retirementDate",
           "valueDateTime": "2026-12-07"
         }
       ]
@@ -48390,10 +48495,14 @@
       "property": [
         {
           "code": "status",
-          "valueCode": "deprecated"
+          "valueCode": "retired"
         },
         {
-          "code": "deprecationDate",
+          "code": "inactive",
+          "valueBoolean": true
+        },
+        {
+          "code": "retirementDate",
           "valueDateTime": "2026-12-07"
         }
       ]
@@ -48414,10 +48523,14 @@
       "property": [
         {
           "code": "status",
-          "valueCode": "deprecated"
+          "valueCode": "retired"
         },
         {
-          "code": "deprecationDate",
+          "code": "inactive",
+          "valueBoolean": true
+        },
+        {
+          "code": "retirementDate",
           "valueDateTime": "2026-12-07"
         }
       ]
@@ -48438,10 +48551,14 @@
       "property": [
         {
           "code": "status",
-          "valueCode": "deprecated"
+          "valueCode": "retired"
         },
         {
-          "code": "deprecationDate",
+          "code": "inactive",
+          "valueBoolean": true
+        },
+        {
+          "code": "retirementDate",
           "valueDateTime": "2026-12-07"
         }
       ]
@@ -48462,10 +48579,14 @@
       "property": [
         {
           "code": "status",
-          "valueCode": "deprecated"
+          "valueCode": "retired"
         },
         {
-          "code": "deprecationDate",
+          "code": "inactive",
+          "valueBoolean": true
+        },
+        {
+          "code": "retirementDate",
           "valueDateTime": "2026-12-07"
         }
       ]
@@ -48486,10 +48607,14 @@
       "property": [
         {
           "code": "status",
-          "valueCode": "deprecated"
+          "valueCode": "retired"
         },
         {
-          "code": "deprecationDate",
+          "code": "inactive",
+          "valueBoolean": true
+        },
+        {
+          "code": "retirementDate",
           "valueDateTime": "2026-12-07"
         }
       ]
@@ -48510,10 +48635,14 @@
       "property": [
         {
           "code": "status",
-          "valueCode": "deprecated"
+          "valueCode": "retired"
         },
         {
-          "code": "deprecationDate",
+          "code": "inactive",
+          "valueBoolean": true
+        },
+        {
+          "code": "retirementDate",
           "valueDateTime": "2026-12-07"
         }
       ]
@@ -48534,10 +48663,14 @@
       "property": [
         {
           "code": "status",
-          "valueCode": "deprecated"
+          "valueCode": "retired"
         },
         {
-          "code": "deprecationDate",
+          "code": "inactive",
+          "valueBoolean": true
+        },
+        {
+          "code": "retirementDate",
           "valueDateTime": "2026-12-07"
         }
       ]
@@ -48558,10 +48691,14 @@
       "property": [
         {
           "code": "status",
-          "valueCode": "deprecated"
+          "valueCode": "retired"
         },
         {
-          "code": "deprecationDate",
+          "code": "inactive",
+          "valueBoolean": true
+        },
+        {
+          "code": "retirementDate",
           "valueDateTime": "2026-12-07"
         }
       ]
@@ -48582,10 +48719,14 @@
       "property": [
         {
           "code": "status",
-          "valueCode": "deprecated"
+          "valueCode": "retired"
         },
         {
-          "code": "deprecationDate",
+          "code": "inactive",
+          "valueBoolean": true
+        },
+        {
+          "code": "retirementDate",
           "valueDateTime": "2026-12-07"
         }
       ]
@@ -48606,10 +48747,14 @@
       "property": [
         {
           "code": "status",
-          "valueCode": "deprecated"
+          "valueCode": "retired"
         },
         {
-          "code": "deprecationDate",
+          "code": "inactive",
+          "valueBoolean": true
+        },
+        {
+          "code": "retirementDate",
           "valueDateTime": "2026-12-07"
         }
       ]
@@ -48630,10 +48775,14 @@
       "property": [
         {
           "code": "status",
-          "valueCode": "deprecated"
+          "valueCode": "retired"
         },
         {
-          "code": "deprecationDate",
+          "code": "inactive",
+          "valueBoolean": true
+        },
+        {
+          "code": "retirementDate",
           "valueDateTime": "2026-12-07"
         }
       ]
@@ -48654,10 +48803,14 @@
       "property": [
         {
           "code": "status",
-          "valueCode": "deprecated"
+          "valueCode": "retired"
         },
         {
-          "code": "deprecationDate",
+          "code": "inactive",
+          "valueBoolean": true
+        },
+        {
+          "code": "retirementDate",
           "valueDateTime": "2026-12-07"
         }
       ]
@@ -48678,10 +48831,14 @@
       "property": [
         {
           "code": "status",
-          "valueCode": "deprecated"
+          "valueCode": "retired"
         },
         {
-          "code": "deprecationDate",
+          "code": "inactive",
+          "valueBoolean": true
+        },
+        {
+          "code": "retirementDate",
           "valueDateTime": "2026-12-07"
         }
       ]
@@ -48702,10 +48859,14 @@
       "property": [
         {
           "code": "status",
-          "valueCode": "deprecated"
+          "valueCode": "retired"
         },
         {
-          "code": "deprecationDate",
+          "code": "inactive",
+          "valueBoolean": true
+        },
+        {
+          "code": "retirementDate",
           "valueDateTime": "2026-12-07"
         }
       ]
@@ -48726,10 +48887,14 @@
       "property": [
         {
           "code": "status",
-          "valueCode": "deprecated"
+          "valueCode": "retired"
         },
         {
-          "code": "deprecationDate",
+          "code": "inactive",
+          "valueBoolean": true
+        },
+        {
+          "code": "retirementDate",
           "valueDateTime": "2026-12-07"
         }
       ]
@@ -48750,10 +48915,14 @@
       "property": [
         {
           "code": "status",
-          "valueCode": "deprecated"
+          "valueCode": "retired"
         },
         {
-          "code": "deprecationDate",
+          "code": "inactive",
+          "valueBoolean": true
+        },
+        {
+          "code": "retirementDate",
           "valueDateTime": "2026-12-07"
         }
       ]
@@ -48774,10 +48943,14 @@
       "property": [
         {
           "code": "status",
-          "valueCode": "deprecated"
+          "valueCode": "retired"
         },
         {
-          "code": "deprecationDate",
+          "code": "inactive",
+          "valueBoolean": true
+        },
+        {
+          "code": "retirementDate",
           "valueDateTime": "2026-12-07"
         }
       ]
@@ -48798,10 +48971,14 @@
       "property": [
         {
           "code": "status",
-          "valueCode": "deprecated"
+          "valueCode": "retired"
         },
         {
-          "code": "deprecationDate",
+          "code": "inactive",
+          "valueBoolean": true
+        },
+        {
+          "code": "retirementDate",
           "valueDateTime": "2026-12-07"
         }
       ]
@@ -48822,10 +48999,14 @@
       "property": [
         {
           "code": "status",
-          "valueCode": "deprecated"
+          "valueCode": "retired"
         },
         {
-          "code": "deprecationDate",
+          "code": "inactive",
+          "valueBoolean": true
+        },
+        {
+          "code": "retirementDate",
           "valueDateTime": "2026-12-07"
         }
       ]
@@ -48846,10 +49027,14 @@
       "property": [
         {
           "code": "status",
-          "valueCode": "deprecated"
+          "valueCode": "retired"
         },
         {
-          "code": "deprecationDate",
+          "code": "inactive",
+          "valueBoolean": true
+        },
+        {
+          "code": "retirementDate",
           "valueDateTime": "2026-12-07"
         }
       ]
@@ -48870,10 +49055,14 @@
       "property": [
         {
           "code": "status",
-          "valueCode": "deprecated"
+          "valueCode": "retired"
         },
         {
-          "code": "deprecationDate",
+          "code": "inactive",
+          "valueBoolean": true
+        },
+        {
+          "code": "retirementDate",
           "valueDateTime": "2026-12-07"
         }
       ]
@@ -48894,10 +49083,14 @@
       "property": [
         {
           "code": "status",
-          "valueCode": "deprecated"
+          "valueCode": "retired"
         },
         {
-          "code": "deprecationDate",
+          "code": "inactive",
+          "valueBoolean": true
+        },
+        {
+          "code": "retirementDate",
           "valueDateTime": "2026-12-07"
         }
       ]
@@ -48918,10 +49111,14 @@
       "property": [
         {
           "code": "status",
-          "valueCode": "deprecated"
+          "valueCode": "retired"
         },
         {
-          "code": "deprecationDate",
+          "code": "inactive",
+          "valueBoolean": true
+        },
+        {
+          "code": "retirementDate",
           "valueDateTime": "2026-12-07"
         }
       ]
