@@ -304,7 +304,6 @@ Alias: $blood-rh-vs = https://terminology.dhp.uz/fhir/core/ValueSet/blood-rh-vs
 
 Alias: $orders-sbdl-cs = https://terminology.dhp.uz/fhir/integrations/CodeSystem/orders-sbdl-cs
 Alias: $orders-service-request-basis-cs = https://terminology.dhp.uz/fhir/integrations/CodeSystem/orders-service-request-basis-cs
-Alias: $orders-service-request-basis-vs = https://terminology.dhp.uz/fhir/integrations/ValueSet/orders-service-request-basis-vs
 
 Alias: $blood-service-request-number = https://dhp.uz/fhir/core/sid/doc/uz/blood-service-request
 Alias: $blood-donation-number = https://dhp.uz/fhir/core/sid/prd/uz/blood/donation
