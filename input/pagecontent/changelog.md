@@ -1,5 +1,9 @@
 ### In development
 
+#### Changed
+
+[ServiceRequest treatment bases](CodeSystem-orders-service-request-basis-cs.html) are updated from the supplied DHP list, and the 48 codes absent from it are deprecated. The new [DMED source codes](CodeSystem-dmed-orders-service-request-basis-cs.html), their [value set](ValueSet-dmed-orders-service-request-basis-vs.html) and [ConceptMap](ConceptMap-dmed-orders-service-request-basis-to-dhp.html) map DMED treatment bases to DHP codes.
+
 #### Documentation
 
 [Orders](orders.html) is rewritten in the same layout as the other integration pages: a resource diagram and one mapping table per resource, covering the referral, each approval step, the benefit and the discharge summary. The benefit example is now a UZ Core Socioeconomic Observation, as the page describes, the specialist role is held by a urologist with the urologist code, and the national commission step is owned by a national commission organization.

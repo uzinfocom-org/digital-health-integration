@@ -36,7 +36,7 @@ Example: [example-orders-hospitalization-referral](ServiceRequest-example-orders
 | Priority | [RequestPriorityVS](https://dhp.uz/fhir/core/ValueSet-request-priority-vs.html) | `routine` | `priority` |
 | Diagnosis (ICD-10) | [ConditionCodeVS](https://dhp.uz/fhir/core/ValueSet-condition-code-vs.html) | `ICD-10#N20.0` | `reason[icd10]` |
 | SBDL criterion | [OrdersSBDLVS](ValueSet-orders-sbdl-vs.html) | `orders-sbdl-cs#SBDL-000001-0` (Solitary kidney stone (uncomplicated course)) | `reason[sbdl]` |
-| Treatment basis | [OrdersServiceRequestBasisVS](ValueSet-orders-service-request-basis-vs.html) | `orders-service-request-basis-cs#basis-0001-00001` (Solitary kidney stone (uncomplicated course)) | `orderDetail.parameter[basis].valueCodeableConcept`, with `code` fixed to `LOINC#86947-9` |
+| Treatment basis | [OrdersServiceRequestBasisVS](ValueSet-orders-service-request-basis-vs.html) | `orders-service-request-basis-cs#basis-0001-00001` (Single kidney stone (uncomplicated course)) | `orderDetail.parameter[basis].valueCodeableConcept`, with `code` fixed to `LOINC#86947-9` |
 | Payment type | [PaymentTypeVS](https://dhp.uz/fhir/core/ValueSet-payment-type-vs.html) | `payment-type-cs#paytype-0001-0004` (State tariff) | `extension[paymentType]` |
 | Funding resolution | [OrdersFundingResolutionVS](ValueSet-orders-funding-resolution-vs.html) | `orders-funding-resolution-cs#paytype-0001-0006` (Resolution No. 5199) | `extension[fundingResolution]` |
 | Requested period | - | `2026-03-10` to `2026-03-31` | `occurrencePeriod` |
