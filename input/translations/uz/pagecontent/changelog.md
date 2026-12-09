@@ -10,6 +10,8 @@
 
 #### Hujjatlashtirish
 
+Integrations menyusidagi integratsiyalar alifbo tartibida joylashtirildi.
+
 [Orders](orders.html) sahifasi boshqa integratsiya sahifalari shaklida qayta yozildi: resurslar diagrammasi va har bir resurs uchun bitta moslik jadvali - yo'llanma, har bir tasdiqlash bosqichi, imtiyoz va chiqish epikrizi. Imtiyoz misoli endi sahifada tavsiflanganidek UZ Core ijtimoiy-iqtisodiy kuzatuvi hisoblanadi, mutaxassis rolini urolog kodi bilan urolog egallaydi, respublika komissiyasi bosqichi esa respublika komissiyasi tashkilotiga tegishli.
 
 ### Versiya 0.14.0

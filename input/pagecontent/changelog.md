@@ -12,6 +12,8 @@
 
 [Orders](orders.html) is rewritten in the same layout as the other integration pages: a resource diagram and one mapping table per resource, covering the referral, each approval step, the benefit and the discharge summary. The benefit example is now a UZ Core Socioeconomic Observation, as the page describes, the specialist role is held by a urologist with the urologist code, and the national commission step is owned by a national commission organization.
 
+The Integrations menu lists the integrations in alphabetical order.
+
 ### Version 0.14.0
 
 #### Added
