@@ -136,6 +136,8 @@ pages:
     title: Blood Service
   orders.md:
     title: Orders
+  sanitary-laboratory.md:
+    title: Sanitary Laboratory
   forms.md:
     title: Questionnaires
   forms-overview.md:
