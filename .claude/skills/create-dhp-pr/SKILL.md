@@ -108,6 +108,25 @@ Open `output/qa.html` and fix the new errors and warnings rather than adding
 lines to `input/ignoreWarnings.txt`. If a fix changes the build result, build
 again.
 
+A strict yes/no answer on an Observation is `valueBoolean`, not yes/no codes
+(`docs/new-form.ru.md`, step 6). Find yes/no codes from HL7 v2-0532 and v2-0136,
+LOINC `LL361-7` and SNOMED CT set as `valueCodeableConcept` in examples and
+mapping rows:
+
+```bash
+grep -rnE 'valueCodeableConcept[^=]*=[[:space:]]*(\$v2-0(532|136)#|http://terminology\.hl7\.org/CodeSystem/v2-0(532|136)#|\$loinc#LA3(3-6|2-8)|http://loinc\.org#LA3(3-6|2-8)|\$sct#37306(6001|7005)|http://snomed\.info/sct#37306(6001|7005))' input/fsh/examples/
+grep -nE 'valueCodeableConcept.*(v2-0532|v2-0136|LL361-7|LA33-6|LA32-8|373066001|373067005)' input/pagecontent/form-*-mapping.md input/translations/*/pagecontent/form-*-mapping.md
+```
+
+Questionnaires and QuestionnaireResponses do not match: they bind yes/no
+answers through `answerValueSet` and answer with `valueCoding`, which is
+correct. For a hit on a field the branch adds, switch the example, the mapping
+row and its translations to `valueBoolean`, unless the field has a third option
+such as "unknown", which keeps `valueCodeableConcept`. Form 097 already
+released 12 such values (pupillary reaction, physiological and joint reflexes,
+left-sided asymmetry, breastfeeding, diarrhea): changing a released value type
+is a judgement item, so list hits in released forms rather than converting them.
+
 ## Stage 5 - Open the PR
 
 Commit the fixes with a short message, push with tracking, and open the PR
