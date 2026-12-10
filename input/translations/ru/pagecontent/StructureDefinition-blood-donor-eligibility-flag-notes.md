@@ -56,7 +56,7 @@ If-Match: W/"2"   # the ETag from your last read; 412 if it changed since
 }
 ```
 
-Кто снял отвод и почему, записывается в [Provenance](https://hl7.org/fhir/R5/provenance.html): `target` - флаг, `agent.who` - врач, `activity` - `UPDATE`, обоснование - в `authorization.concept.text` ([пример](Provenance-example-blood-donor-deferral-lifted-provenance.html)). UZ Core Provenance предназначен для подписи документов, поэтому здесь используется базовый Provenance.
+Обоснование записывается в расширение флага [workflow-statusReason](https://hl7.org/fhir/extensions/StructureDefinition-workflow-statusReason.html) как `valueCodeableConcept.text`, а кто и когда снял отвод - в [Provenance](https://hl7.org/fhir/R5/provenance.html): `target` - флаг, `agent.who` - врач, `activity` - `amend` ([пример](Provenance-example-blood-donor-deferral-lifted-provenance.html)). UZ Core 0.14.0 не допускает Flag в `target` UZ Core Provenance, поэтому здесь используется базовый Provenance.
 
 Полный список поддерживаемых параметров поиска приведён в [CapabilityStatement](https://dhp.uz/fhir/core/ru/CapabilityStatement-DHPCapabilityStatement.html#Flag1-42).
 
