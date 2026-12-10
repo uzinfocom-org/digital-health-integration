@@ -10,6 +10,8 @@
 
 #### Documentation
 
+[Blood Donor Eligibility Flag](StructureDefinition-blood-donor-eligibility-flag.html) puts the justification for lifting a deferral early in the [workflow-statusReason](https://hl7.org/fhir/extensions/StructureDefinition-workflow-statusReason.html) extension on the flag, and its [Provenance example](Provenance-example-blood-donor-deferral-lifted-provenance.html) uses `activity` `amend`, matching how UZ Core records a lifted deferral.
+
 [Orders](orders.html) is rewritten in the same layout as the other integration pages: a resource diagram and one mapping table per resource, covering the referral, each approval step, the benefit and the discharge summary. The benefit example is now a UZ Core Socioeconomic Observation, as the page describes, the specialist role is held by a urologist with the urologist code, and the national commission step is owned by a national commission organization.
 
 ### Version 0.14.0

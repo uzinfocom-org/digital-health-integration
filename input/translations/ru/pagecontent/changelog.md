@@ -10,6 +10,8 @@
 
 #### Документация
 
+[Blood Donor Eligibility Flag](StructureDefinition-blood-donor-eligibility-flag.html): обоснование досрочного снятия отвода записывается в расширение флага [workflow-statusReason](https://hl7.org/fhir/extensions/StructureDefinition-workflow-statusReason.html), а [пример Provenance](Provenance-example-blood-donor-deferral-lifted-provenance.html) использует `activity` `amend`, как UZ Core записывает снятие отвода.
+
 Страница [Orders](orders.html) переписана в формате остальных страниц интеграций: схема ресурсов и по одной таблице соответствия на каждый ресурс - направление, каждый этап согласования, льготу и выписной эпикриз. Пример льготы теперь является социально-экономическим наблюдением UZ Core, как и описано на странице, роль специалиста занимает уролог с кодом уролога, а этап республиканской комиссии принадлежит организации республиканской комиссии.
 
 ### Версия 0.14.0
