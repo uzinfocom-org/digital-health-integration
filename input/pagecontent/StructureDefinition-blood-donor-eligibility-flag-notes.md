@@ -54,6 +54,7 @@ If-Match: W/"2"   # the ETag from your last read; 412 if it changed since
 }
 ```
 
+<!-- CORE-RELEASE #206 -->
 Put the justification in the flag's [workflow-statusReason](https://hl7.org/fhir/extensions/StructureDefinition-workflow-statusReason.html) extension as `valueCodeableConcept.text`, and record who lifted the deferral and when in a [Provenance](https://hl7.org/fhir/R5/provenance.html): `target` is the flag, `agent.who` the clinician and `activity` `amend` ([example](Provenance-example-blood-donor-deferral-lifted-provenance.html)). UZ Core 0.14.0 does not accept a Flag as a Provenance target, so this is a base Provenance.
 
 Flag is listed in the [CapabilityStatement](https://dhp.uz/fhir/core/en/CapabilityStatement-DHPCapabilityStatement.html#Flag1-42); see it for the full list of supported search parameters.

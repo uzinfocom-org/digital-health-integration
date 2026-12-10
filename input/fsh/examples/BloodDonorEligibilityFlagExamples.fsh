@@ -93,7 +93,7 @@ Usage: #example
 * extension[=].valueCodeableConcept.text = "Takroriy tekshiruvda OIVga test manfiy natija berdi, chetlatish bekor qilindi."
 
 Instance: example-blood-donor-deferral-lifted-provenance
-InstanceOf: Provenance
+InstanceOf: Provenance // CORE-RELEASE #206
 Title: "Example Provenance - Deferral Lifted Early"
 Description: "Records who lifted the temporary deferral early and when; the justification is on the Flag in its workflow-statusReason extension. UZ Core 0.14.0 does not accept a Flag as a Provenance target, so this is a base Provenance."
 Usage: #example
