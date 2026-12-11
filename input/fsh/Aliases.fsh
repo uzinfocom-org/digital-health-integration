@@ -313,3 +313,9 @@ Alias: $biologicallyderived-product-status = http://hl7.org/fhir/biologicallyder
 Alias: $blood-donor-eligibility-cs = https://terminology.dhp.uz/fhir/core/CodeSystem/blood-donor-eligibility-cs
 Alias: $flag-category = http://terminology.hl7.org/CodeSystem/flag-category
 Alias: $workflow-reason = http://hl7.org/fhir/StructureDefinition/workflow-reason
+
+// Ambulance
+Alias: $ambulance-call-card-number = https://dhp.uz/fhir/core/sid/doc/uz/ambulance-call-card
+Alias: $encounter-reason-use-ambulance-cs = https://terminology.dhp.uz/fhir/core/CodeSystem/encounter-reason-use-ambulance-cs
+Alias: $encounter-subject-status-cs = https://terminology.dhp.uz/fhir/core/CodeSystem/encounter-subject-status-cs
+Alias: $encounter-type-ambulance-cs = https://terminology.dhp.uz/fhir/core/CodeSystem/encounter-type-ambulance-cs
