@@ -245,7 +245,7 @@
         "identifier": [
           {
             "system": "https://dhp.uz/fhir/core/sid/doc/uz/medical-record-number",
-            "value": "SYNTHETIC-infant-antepartum"
+            "value": "20932"
           }
         ],
         "subject": {

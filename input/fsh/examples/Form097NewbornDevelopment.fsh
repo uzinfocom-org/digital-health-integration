@@ -615,7 +615,7 @@ Usage: #inline
 * language = #en
 * status = #completed
 * identifier[0].system = "https://dhp.uz/fhir/core/sid/doc/uz/medical-record-number"
-* identifier[=].value = "MRN-097-2026-0001"
+* identifier[=].value = "20677" // Hospitalization identifier
 * class = $v3-ActCode#IMP "inpatient encounter"
 * type[nationalType] = $encounter-type-cs#mserv-0001-00004 "Treatment services"
 * subject = Reference(urn:uuid:09700002-1111-2222-3333-444444444444)
@@ -2534,7 +2534,7 @@ InstanceOf: UZCoreEncounter
 Usage: #inline
 * language = #en
 * identifier.system = "https://dhp.uz/fhir/core/sid/doc/uz/medical-record-number"
-* identifier.value = "SYNTHETIC-MATERNAL-CASE-097"
+* identifier.value = "20921"
 * status = #in-progress
 * class = $v3-ActCode#IMP "inpatient encounter"
 * type[0].coding[0] = https://terminology.dhp.uz/fhir/core/CodeSystem/encounter-type-cs#mserv-0001-00004 "Treatment services"

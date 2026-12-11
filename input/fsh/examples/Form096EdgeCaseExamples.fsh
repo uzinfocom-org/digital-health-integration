@@ -48,7 +48,7 @@ Usage: #inline
 * language = #en
 * status = #completed
 * identifier.system = "https://dhp.uz/fhir/core/sid/doc/uz/medical-record-number"
-* identifier.value = "SYNTHETIC-096-minimal"
+* identifier.value = "20911"
 * class = $v3-ActCode#IMP
 * type = $encounter-type-cs#mserv-0001-00004
 * subject = Reference(urn:uuid:09600002-1111-2222-3333-444444444444)
@@ -98,7 +98,7 @@ Usage: #inline
 * language = #en
 * status = #completed
 * identifier.system = "https://dhp.uz/fhir/core/sid/doc/uz/medical-record-number"
-* identifier.value = "SYNTHETIC-096-author-without-role"
+* identifier.value = "20912"
 * class = $v3-ActCode#IMP
 * type = $encounter-type-cs#mserv-0001-00004
 * subject = Reference(urn:uuid:09600002-1111-2222-3333-444444444444)
@@ -158,7 +158,7 @@ Usage: #inline
 * language = #en
 * status = #completed
 * identifier.system = "https://dhp.uz/fhir/core/sid/doc/uz/medical-record-number"
-* identifier.value = "SYNTHETIC-096-antepartum-stillbirth"
+* identifier.value = "20913"
 * class = $v3-ActCode#IMP
 * type = $encounter-type-cs#mserv-0001-00004
 * subject = Reference(urn:uuid:09600002-1111-2222-3333-444444444444)
@@ -244,7 +244,7 @@ Usage: #inline
 * language = #en
 * status = #completed
 * identifier.system = "https://dhp.uz/fhir/core/sid/doc/uz/medical-record-number"
-* identifier.value = "SYNTHETIC-096-intrapartum-stillbirth"
+* identifier.value = "20914"
 * class = $v3-ActCode#IMP
 * type = $encounter-type-cs#mserv-0001-00004
 * subject = Reference(urn:uuid:09600002-1111-2222-3333-444444444444)

@@ -2,6 +2,8 @@
 
 #### Добавлено
 
+[Procedure priority](ValueSet-procedure-priority-vs.html) отмечает операцию как основную или сопутствующую кодами `1` и `2` таблицы HL7 v2 0418, с русскими и узбекскими [переводами](CodeSystem-procedure-priority-cs.html). [Surgical procedure](StructureDefinition-form-066-surgical-procedure.html) передаёт его в необязательном срезе `category[priority]`, а [маппинг формы 066](form-066-mapping.html) заполняет его для основной и сопутствующих операций.
+
 <!-- CORE-RELEASE #200 -->
 
 Кодовые системы токенов DMED и [ConceptMap](form-066-mapping.html) для Формы 066 сопоставляют форму медицинской помощи, срок доставки, тип койки, состояние при выписке, тип оплаты, социальный статус, категорию льготы и устойчивость к противотуберкулёзным препаратам с кодами, которые передаёт документ. Результат лечения и тип диагноза используют карты Форм 003 и 027. DMED `insurance_17_decree` сопоставляется с одним общим кодом финансирования по УП-17 `covtp-0001-00015`; конкретный фонд не выводится из этого значения.
@@ -14,7 +16,11 @@
 
 [ServiceRequest treatment bases](CodeSystem-orders-service-request-basis-cs.html) обновлены по предоставленному списку DHP, а 48 кодов, которых в нём нет, выведены из употребления, поэтому в новых данных их использовать нельзя. Новые [исходные коды DMED](CodeSystem-dmed-orders-service-request-basis-cs.html), их [набор значений](ValueSet-dmed-orders-service-request-basis-vs.html) и [ConceptMap](ConceptMap-dmed-orders-service-request-basis-to-dhp.html) сопоставляют основания лечения DMED с кодами DHP.
 
+Примеры EpisodeOfCare Д-учёта, включая форму 027, и эпизоды учёта [Наркологии](narcology.html), [Психиатрии](psychiatry.html) и [Гепатита](hepatitis.html) используют отдельный тип Core `chr-0130-0001` («Диспансерное наблюдение») вместо `mserv-0001-00004` («Лечебные услуги») или `mserv-0001-00001`.
+
 [Причины отвода доноров](CodeSystem-donor-deferral-reason-cs.html) пополнены кодом `donrsn-0001-00042` «Отказ в приёмке пробирки».
+
+[Форма 003](form-003-mapping.html) и [Форма 027](form-027-mapping.html) передают в `https://dhp.uz/fhir/core/sid/doc/uz/medical-record-number` идентификатор госпитализации, присвоенный информационной системой, а не номер стационарной карты, который остаётся в тексте раздела Формы 003. Страницы сопоставления и примеры [Формы 066](form-066-mapping.html), [Формы 066-1](form-066-1-mapping.html), [Формы 096](form-096-mapping.html) и [Формы 097](form-097-mapping.html), которые уже передавали этот идентификатор, теперь описывают его так же, а NamingSystem [medical record number](NamingSystem-medical-record-number-system.html) определяет систему как идентификатор госпитализации.
 
 #### Документация
 

@@ -6,11 +6,17 @@
 
 066-shakl uchun DMED tokenlari kod tizimlari va [ConceptMap'lar](form-066-mapping.html) tibbiy yordam shakli, yetkazish muddati, o'rin turi, chiqarishdagi holat, to'lov turi, ijtimoiy holat, imtiyoz toifasi va silga qarshi dorilarga chidamlilikni hujjat yuboradigan kodlarga moslaydi. Davolash natijasi va tashxis turi 003 va 027-shakllar xaritalaridan foydalanadi. DMED `insurance_17_decree` yagona umumiy PF-17 moliyalashtirish kodi `covtp-0001-00015` ga moslashtiriladi; aniq jamg'arma manbadan taxmin qilinmaydi.
 
+[Procedure priority](ValueSet-procedure-priority-vs.html) operatsiyani HL7 v2 0418 jadvalining `1` va `2` kodlari bilan asosiy yoki yondosh deb belgilaydi, rus va o'zbek tillaridagi [tarjimalari](CodeSystem-procedure-priority-cs.html) bilan. [Surgical procedure](StructureDefinition-form-066-surgical-procedure.html) uni ixtiyoriy `category[priority]` kesimida uzatadi, [066-shakl](form-066-mapping.html) moslashtirishi esa uni asosiy va yondosh operatsiyalar uchun to'ldiradi.
+
 #### O'zgartirildi
+
+[003-shakl](form-003-mapping.html) va [027-shakl](form-027-mapping.html) `https://dhp.uz/fhir/core/sid/doc/uz/medical-record-number` da statsionar karta raqami o'rniga axborot tizimi bergan gospitalizatsiya identifikatorini uzatadi, karta raqami esa 003-shakl bo'limi matnida qoladi. Bu identifikatorni avvaldan uzatib kelgan [066-shakl](form-066-mapping.html), [066-1-shakl](form-066-1-mapping.html), [096-shakl](form-096-mapping.html) va [097-shakl](form-097-mapping.html) moslashtirish sahifalari va misollari endi uni xuddi shunday tavsiflaydi, [medical record number](NamingSystem-medical-record-number-system.html) NamingSystem esa tizimni gospitalizatsiya identifikatori sifatida belgilaydi.
 
 [Blood Service Operations](CodeSystem-blood-component-processing-cs.html): plazmani fraksiyalashga yo'naltirish kodi qo'shildi.
 
 [Blood ServiceRequest](StructureDefinition-blood-servicerequest.html): yangi muzlatilgan plazma birligi va ijrochi sifatida fraksiyalash korxonasi ko'rsatilgan [fraksiyalashga yo'naltirish misoli](ServiceRequest-example-blood-plasma-fractionation-order.html) qo'shildi.
+
+Dispanser hisobi EpisodeOfCare misollari, jumladan 027-shakl, hamda [Narkologiya](narcology.html), [Psixiatriya](psychiatry.html) va [Gepatit](hepatitis.html) hisob epizodlari `mserv-0001-00004` (Davolash xizmatlari) yoki `mserv-0001-00001` o'rniga alohida Core `chr-0130-0001` (Dispanser kuzatuvi) turidan foydalanadi.
 
 [Donorni chetlatish sabablari](CodeSystem-donor-deferral-reason-cs.html) ro'yxatiga `donrsn-0001-00042` «Probirkani qabul qilishdan rad etish» kodi qo'shildi.
 
