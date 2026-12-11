@@ -2,6 +2,14 @@
 
 #### Добавлено
 
+[Интеграция рецептов](prescription.html) описывает, как DMED передаёт в DHP электронные рецепты, отпуск и введение препаратов, с пятью профилями Prescription. ConceptMap переводят тип и статус рецепта DMED, МНН, лекарственную форму, путь введения, режим приёма, период кратности и причину отмены в коды UZ Core и международные коды. Публикуются только бесспорные соответствия, поэтому значение DMED без соответствия отклоняется, пока его не проверят. Введение ссылается на позицию склада поста DMED, из которой введён препарат: это одна партия с серией и сроком годности, её идентификатор - в новой системе идентификаторов [позиции склада курса лечения DMED](NamingSystem-dmed-treatment-item-identifier-system.html). Введение ссылается на Encounter приёма, в котором создан курс, и на CarePlan курса, если они есть в DHP, и всегда передаёт id курса и назначения курса в новых системах идентификаторов [курса лечения DMED](NamingSystem-dmed-treatment-course-identifier-system.html) и [назначения курса лечения DMED](NamingSystem-dmed-treatment-course-order-identifier-system.html). Рецепт так же может ссылаться на Encounter приёма, на котором он выписан. Отпуск передаёт GTIN и коды Асл белгиси отдельными идентификаторами, ключ выдачи - только ID DMED, а отказ в отпуске передаётся со статусом `declined` и причиной. Provenance подписи может ссылаться и на UZ Core DeviceRequest - для рецепта на внутриматочную систему.
+
+[Карта действующих веществ реестра Фармкомитета](ConceptMap-pharmcom-registry-substance-to-inn-cm.html) сопоставляет 1 426 из 1 802 [действующих веществ реестра](CodeSystem-pharmcom-registry-substance-cs.html) в препаратах с кодами МНН, включая соли и гидраты, с кодами МНН UZ Core для `Medication.ingredient`.
+
+[Карта кодов АТХ реестра Фармкомитета](ConceptMap-pharmcom-registry-atc-to-who-atc-cm.html) сопоставляет 76 [устаревших кодов АТХ реестра](CodeSystem-pharmcom-registry-atc-cs.html), которых нет в WHO ATC 2026, с текущими кодами WHO ATC.
+
+[Карта лекарственных форм реестра Фармкомитета](ConceptMap-pharmcom-registry-dose-form-to-medication-doseform-cm.html) сопоставляет 650 форм реестра с формами UZ Core.
+
 <!-- CORE-RELEASE #200 -->
 
 Кодовые системы токенов DMED и [ConceptMap](form-066-mapping.html) для Формы 066 сопоставляют форму медицинской помощи, срок доставки, тип койки, состояние при выписке, тип оплаты, социальный статус, категорию льготы и устойчивость к противотуберкулёзным препаратам с кодами, которые передаёт документ. Результат лечения и тип диагноза используют карты Форм 003 и 027. DMED `insurance_17_decree` сопоставляется с одним общим кодом финансирования по УП-17 `covtp-0001-00015`; конкретный фонд не выводится из этого значения.
@@ -11,6 +19,8 @@
 [Blood Service Operations](CodeSystem-blood-component-processing-cs.html): добавлен код направления плазмы на фракционирование.
 
 [Blood ServiceRequest](StructureDefinition-blood-servicerequest.html): добавлен [пример направления на фракционирование](ServiceRequest-example-blood-plasma-fractionation-order.html) с единицей свежезамороженной плазмы и предприятием по фракционированию в качестве исполнителя.
+
+CI и релизные сборки резервируют не менее 8 ГиБ swap для совместного пика памяти Publisher и Jekyll и записывают память машины и RSS процессов в лог сборки и диагностический артефакт.
 
 [ServiceRequest treatment bases](CodeSystem-orders-service-request-basis-cs.html) обновлены по предоставленному списку DHP, а 48 кодов, которых в нём нет, выведены из употребления, поэтому в новых данных их использовать нельзя. Новые [исходные коды DMED](CodeSystem-dmed-orders-service-request-basis-cs.html), их [набор значений](ValueSet-dmed-orders-service-request-basis-vs.html) и [ConceptMap](ConceptMap-dmed-orders-service-request-basis-to-dhp.html) сопоставляют основания лечения DMED с кодами DHP.
 

@@ -6,11 +6,21 @@
 
 DMED source code systems and [ConceptMaps](form-066-mapping.html) for Form 066 map medical care form, delay to admission, bed type, health state at discharge, payment type, social status, benefit category and tuberculosis drug resistance to the codes the document sends. Treatment result and diagnosis type reuse the Form 003 and Form 027 maps. DMED `insurance_17_decree` maps to the single general PF-17 coverage code `covtp-0001-00015`; no specific fund is inferred.
 
+The [Pharmaceutical Committee registry ATC map](ConceptMap-pharmcom-registry-atc-to-who-atc-cm.html) maps the 76 [outdated registry ATC codes](CodeSystem-pharmcom-registry-atc-cs.html), which are not in WHO ATC 2026, to current WHO ATC codes.
+
+The [Pharmaceutical Committee registry dose form map](ConceptMap-pharmcom-registry-dose-form-to-medication-doseform-cm.html) maps the 650 registry dose forms to UZ Core dose forms.
+
+The [Pharmaceutical Committee registry substance map](ConceptMap-pharmcom-registry-substance-to-inn-cm.html) maps 1,426 of the 1,802 [registry active substances](CodeSystem-pharmcom-registry-substance-cs.html) of products that have INN codes, including salts and hydrates, to UZ Core INN codes for `Medication.ingredient`.
+
+The [Prescription integration](prescription.html) describes how DMED sends electronic prescriptions, dispenses and administrations to DHP, with five Prescription profiles. ConceptMaps translate the DMED prescription type, status, INN, dose form, route, intake timing, frequency period and cancellation reason to UZ Core and international codes. Only mappings without doubt are published, so a DMED value without one is rejected until it is reviewed. An administration points to the DMED ward stock item it was given from, one batch with its lot number and expiry date, identified in the new [DMED treatment course stock item](NamingSystem-dmed-treatment-item-identifier-system.html) identifier system. An administration refers to the appointment Encounter the course was created in and to the course CarePlan when DHP has them, and always carries the course and course order ids in the new [DMED treatment course](NamingSystem-dmed-treatment-course-identifier-system.html) and [DMED treatment course order](NamingSystem-dmed-treatment-course-order-identifier-system.html) identifier systems. A prescription may likewise refer to the appointment Encounter it was written in. A dispense carries the source-reported GTIN and Asl Belgisi package codes as separate identifiers, only the DMED dispense identifier is the event key, and a refusal to dispense is sent with status `declined` and a reason. A signature Provenance can also target a UZ Core DeviceRequest, for a prescription of an intrauterine system.
+
 #### Changed
 
 [Blood Service Operations](CodeSystem-blood-component-processing-cs.html) adds a code for referral of plasma for fractionation.
 
 [Blood ServiceRequest](StructureDefinition-blood-servicerequest.html) adds a [plasma fractionation example](ServiceRequest-example-blood-plasma-fractionation-order.html) with a fresh frozen plasma unit and the fractionation plant as performer.
+
+CI and release builds reserve at least 8 GiB of swap for the combined Publisher and Jekyll memory peak and stream machine memory and process RSS into the build log and a diagnostic artifact.
 
 [Donor deferral reasons](CodeSystem-donor-deferral-reason-cs.html) include code `donrsn-0001-00042` for a sample tube rejected at reception.
 

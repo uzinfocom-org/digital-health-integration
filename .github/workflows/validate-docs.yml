@@ -52,7 +52,7 @@ jobs:
           # scripts/_genonce.sh uses the same broken `curl -sSf tx.fhir.org` check and falls
           # back to `-tx n/a`, which disables terminology validation and floods QA
           # with spurious errors/warnings.
-          java -jar input-cache/publisher.jar -ig . -tx https://tx.fhir.org
+          bash scripts/ci-publisher.sh -ig . -tx https://tx.fhir.org
           echo "✅ IG built successfully"
 
       - name: Check QA report
@@ -109,6 +109,15 @@ jobs:
           fi
 
           echo "✅ QA check passed: $ERRORS errors (≤$MAX_ALLOWED_ERRORS) and $WARNINGS warnings (≤$MAX_ALLOWED_WARNINGS)"
+
+      - name: Upload build resource diagnostics
+        if: always()
+        uses: actions/upload-artifact@v7
+        with:
+          name: ig-build-resources-${{ github.run_id }}-${{ github.run_attempt }}
+          path: ${{ runner.temp }}/ig-build-resources.log
+          retention-days: 7
+          if-no-files-found: ignore
 
       - name: Upload QA report
         if: always() && hashFiles('output/qa.json') != ''

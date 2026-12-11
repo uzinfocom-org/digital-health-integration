@@ -6,11 +6,21 @@
 
 066-shakl uchun DMED tokenlari kod tizimlari va [ConceptMap'lar](form-066-mapping.html) tibbiy yordam shakli, yetkazish muddati, o'rin turi, chiqarishdagi holat, to'lov turi, ijtimoiy holat, imtiyoz toifasi va silga qarshi dorilarga chidamlilikni hujjat yuboradigan kodlarga moslaydi. Davolash natijasi va tashxis turi 003 va 027-shakllar xaritalaridan foydalanadi. DMED `insurance_17_decree` yagona umumiy PF-17 moliyalashtirish kodi `covtp-0001-00015` ga moslashtiriladi; aniq jamg'arma manbadan taxmin qilinmaydi.
 
+[Farmatsevtika qo'mitasi reyestri ATX kodlari xaritasi](ConceptMap-pharmcom-registry-atc-to-who-atc-cm.html) WHO ATC 2026 da yo'q 76 ta [eskirgan reyestr ATX kodini](CodeSystem-pharmcom-registry-atc-cs.html) joriy WHO ATC kodlari bilan bog'laydi.
+
+[Farmatsevtika qo'mitasi reyestri dori shakllari xaritasi](ConceptMap-pharmcom-registry-dose-form-to-medication-doseform-cm.html) reyestrning 650 ta dori shaklini UZ Core dori shakllari bilan bog'laydi.
+
+[Farmatsevtika qo'mitasi reyestri faol moddalar xaritasi](ConceptMap-pharmcom-registry-substance-to-inn-cm.html) INN kodlari bor preparatlardagi 1 802 ta [reyestr faol moddasidan](CodeSystem-pharmcom-registry-substance-cs.html) 1 426 tasini, tuzlar va gidratlar bilan birga, `Medication.ingredient` uchun UZ Core INN kodlari bilan bog'laydi.
+
+[Retseptlar integratsiyasi](prescription.html) DMED elektron retseptlar, tasdiqlash, dori berish va dori yuborish ma'lumotlarini DHP ga qanday yuborishini beshta Prescription profili bilan tavsiflaydi. ConceptMap lar DMED retsept turi va holati, INN, dori shakli, yuborish yo'li, qabul qilish vaqti, chastota davri va bekor qilish sababini UZ Core va xalqaro kodlarga o'tkazadi. Faqat shubhasiz moslik e'lon qilinadi, shuning uchun mosligi yo'q DMED qiymati tekshirilguncha rad etiladi. Dori yuborish DMED post omboridagi dori yuborilgan pozitsiyaga havola qiladi: bu seriya raqami va yaroqlilik muddati bo'lgan bitta partiya, uning identifikatori yangi [DMED davolash kursi ombor pozitsiyasi](NamingSystem-dmed-treatment-item-identifier-system.html) identifikator tizimida. Dori yuborish, agar DHP da mavjud bo'lsa, kurs yaratilgan qabul Encounter iga va kursning CarePlan iga havola qiladi va kurs hamda kurs tayinlovi id larini doim yangi [DMED davolash kursi](NamingSystem-dmed-treatment-course-identifier-system.html) va [DMED davolash kursi tayinlovi](NamingSystem-dmed-treatment-course-order-identifier-system.html) identifikator tizimlarida yuboradi. Retsept ham u yozilgan qabul Encounter iga havola qilishi mumkin. Dori berish GTIN va Asl Belgisi kodlarini alohida identifikatorlarda uzatadi, berish hodisasining kaliti faqat DMED identifikatoridir, berishdan bosh tortish esa `declined` holati va sabab bilan uzatiladi. Imzo Provenance i UZ Core DeviceRequest ga ham havola qila oladi - bachadon ichi tizimiga retsept uchun.
+
 #### O'zgartirildi
 
 [Blood Service Operations](CodeSystem-blood-component-processing-cs.html): plazmani fraksiyalashga yo'naltirish kodi qo'shildi.
 
 [Blood ServiceRequest](StructureDefinition-blood-servicerequest.html): yangi muzlatilgan plazma birligi va ijrochi sifatida fraksiyalash korxonasi ko'rsatilgan [fraksiyalashga yo'naltirish misoli](ServiceRequest-example-blood-plasma-fractionation-order.html) qo'shildi.
+
+CI va reliz yig'ishlari Publisher va Jekyll xotirasining birgalikdagi eng yuqori sarfi uchun kamida 8 GiB swap ajratadi; mashina xotirasi va jarayonlarning RSS ko'rsatkichlari yig'ish jurnaliga va diagnostika artefaktiga yoziladi.
 
 [Donorni chetlatish sabablari](CodeSystem-donor-deferral-reason-cs.html) ro'yxatiga `donrsn-0001-00042` «Probirkani qabul qilishdan rad etish» kodi qo'shildi.
 

@@ -34,6 +34,7 @@ Alias: $episode-of-care-status = http://hl7.org/fhir/episode-of-care-status
 Alias: $extra-security-role-type = http://terminology.hl7.org/CodeSystem/extra-security-role-type
 Alias: $fhir-types = http://hl7.org/fhir/fhir-types
 Alias: $general-condition = https://dhp.uz/fhir/core/StructureDefinition/uz-core-condition
+Alias: $globalTradeItemID = https://mobile-api.aslbelgisi.uz/gtin
 Alias: $healthcard = https://gov.uz/ssv/identifier/healthcard
 Alias: $http-interaction = http://hl7.org/fhir/restful-interaction
 Alias: $icd-10 = http://hl7.org/fhir/sid/icd-10
@@ -53,6 +54,7 @@ Alias: $location-kinds-cs = https://terminology.dhp.uz/fhir/core/CodeSystem/loca
 Alias: $location-status = http://hl7.org/fhir/location-status
 Alias: $location-unit = https://dhp.uz/fhir/core/NamingSystem/location-unit
 Alias: $mfa = https://gov.uz/ru/mfa
+Alias: $markingID = https://mobile-api.aslbelgisi.uz/marking
 Alias: $militaryID = https://gov.uz/mudofaa/identifier/militaryID
 Alias: $mudofaa = https://gov.uz/ru/mudofaa
 Alias: $name-use = http://hl7.org/fhir/name-use
@@ -174,7 +176,6 @@ Alias: $signature-type-cs = https://terminology.dhp.uz/fhir/core/CodeSystem/sign
 
 Alias: $signature-type = urn:iso-astm:E1762-95:2013
 Alias: $condition-category = http://terminology.hl7.org/CodeSystem/condition-category
-Alias: $observation-category = http://terminology.hl7.org/CodeSystem/observation-category
 Alias: $form111-cs = https://terminology.dhp.uz/fhir/integrations/CodeSystem/form111-cs
 Alias: $form111-document-type-cs = https://terminology.dhp.uz/fhir/integrations/CodeSystem/form111-document-type-cs
 Alias: $position-profession-cs = https://terminology.dhp.uz/fhir/core/CodeSystem/position-and-profession-cs
@@ -200,7 +201,6 @@ Alias: $form111-general-obs-cs = https://terminology.dhp.uz/fhir/integrations/Co
 Alias: $form111-contraception-type-cs = https://terminology.dhp.uz/fhir/integrations/CodeSystem/form111-contraception-type-cs
 Alias: $form111-contraception-obs-cs = https://terminology.dhp.uz/fhir/integrations/CodeSystem/form111-contraception-observation-code-cs
 Alias: $form111-pregnancy-outcome-cs = https://terminology.dhp.uz/fhir/integrations/CodeSystem/form111-pregnancy-outcome-cs
-Alias: $encounter-type-cs = https://terminology.dhp.uz/fhir/core/CodeSystem/encounter-type-cs
 Alias: $flag-status-cs = http://hl7.org/fhir/flag-status
 Alias: $profession-specialization-cs = https://terminology.dhp.uz/fhir/core/CodeSystem/profession-specialization-cs
 
@@ -247,7 +247,6 @@ Alias: $breastfeeding-initiation-time-cs = https://terminology.dhp.uz/fhir/integ
 Alias: $amniotic-fluid-appearance-cs = https://terminology.dhp.uz/fhir/integrations/CodeSystem/amniotic-fluid-appearance-cs
 Alias: $newborn-signs-of-life-cs = https://terminology.dhp.uz/fhir/integrations/CodeSystem/newborn-signs-of-life-cs
 
-Alias: $condition-category = http://terminology.hl7.org/CodeSystem/condition-category
 Alias: $diagnosis-type-cs = https://terminology.dhp.uz/fhir/core/CodeSystem/diagnosis-type-cs
 Alias: $iccc-3 = http://terminology.hl7.org/CodeSystem/iccc-3
 Alias: $iccc-3-vs = https://terminology.dhp.uz/fhir/core/ValueSet/iccc-3-vs
@@ -296,6 +295,37 @@ Alias: $form096-placenta-delivery-method-cs = https://terminology.dhp.uz/fhir/in
 Alias: $composition-type-cs = https://terminology.dhp.uz/fhir/core/CodeSystem/composition-type-cs
 Alias: $composition-category-cs = https://terminology.dhp.uz/fhir/core/CodeSystem/composition-category-cs
 Alias: $form-044-observation-code-cs = https://terminology.dhp.uz/fhir/integrations/CodeSystem/form-044-observation-code-cs
+
+// ===================== PRESCRIPTION =====================
+Alias: $atc = http://www.whocc.no/atc
+Alias: $dmed-administration-id = https://dhp.uz/fhir/core/sid/doc/uz/dmed-administration
+Alias: $dmed-administration-method-cs = https://terminology.dhp.uz/fhir/integrations/CodeSystem/dmed-administration-method-cs
+Alias: $dmed-dispense-id = https://dhp.uz/fhir/core/sid/doc/uz/dmed-dispense
+Alias: $dmed-medication-id = https://dhp.uz/fhir/core/sid/prd/uz/dmed-medication
+Alias: $dmed-prescription-id = https://dhp.uz/fhir/core/sid/doc/uz/dmed-prescription
+Alias: $dmed-prescription-route-cs = https://terminology.dhp.uz/fhir/integrations/CodeSystem/dmed-prescription-route-cs
+Alias: $dmed-prescription-source = https://dhp.uz/fhir/source/dmed
+Alias: $dmed-prescription-status-cs = https://terminology.dhp.uz/fhir/integrations/CodeSystem/dmed-prescription-status-cs
+Alias: $dmed-prescription-type-cs = https://terminology.dhp.uz/fhir/integrations/CodeSystem/dmed-prescription-type-cs
+Alias: $dmed-prescription-uuid = https://dhp.uz/fhir/core/sid/doc/uz/dmed-prescription-uuid
+Alias: $dmed-route-code-cs = https://terminology.dhp.uz/fhir/core/CodeSystem/dmed-route-code-cs
+Alias: $dmed-treatment-course-id = https://dhp.uz/fhir/core/sid/doc/uz/dmed-treatment-course
+Alias: $dmed-treatment-course-order-id = https://dhp.uz/fhir/core/sid/doc/uz/dmed-treatment-course-order
+Alias: $dmed-treatment-item-id = https://dhp.uz/fhir/core/sid/prd/uz/dmed-treatment-item
+Alias: $inn-medication-name-cs = https://terminology.dhp.uz/fhir/core/CodeSystem/inn-medication-name-cs
+Alias: $medication-doseform-cs = https://terminology.dhp.uz/fhir/core/CodeSystem/medication-doseform-cs
+Alias: $medication-request-order-type-cs = https://terminology.dhp.uz/fhir/core/CodeSystem/medication-request-order-type-cs
+Alias: $medication-total-volume-local-units-cs = https://terminology.dhp.uz/fhir/core/CodeSystem/medication-total-volume-local-units-cs
+Alias: $medicationdispense-admin-location = http://hl7.org/fhir/medicationdispense-admin-location
+Alias: $medicationdispense-status-reason = http://hl7.org/fhir/CodeSystem/medicationdispense-status-reason
+Alias: $medicationrequest-admin-location = http://terminology.hl7.org/CodeSystem/medicationrequest-admin-location
+Alias: $medicationrequest-admin-location-vs = https://terminology.dhp.uz/fhir/core/ValueSet/medicationrequest-admin-location-vs
+Alias: $medicationrequest-status = http://hl7.org/fhir/CodeSystem/medicationrequest-status
+Alias: $prescription-error-cs = https://terminology.dhp.uz/fhir/integrations/CodeSystem/prescription-error-cs
+Alias: $provenance-activity-types-vs = https://terminology.dhp.uz/fhir/core/ValueSet/provenance-activity-types-vs
+Alias: $route-code-vs = https://terminology.dhp.uz/fhir/core/ValueSet/route-code-vs
+Alias: $route-codes-cs = https://terminology.dhp.uz/fhir/core/CodeSystem/route-codes-cs
+Alias: $task-status = http://hl7.org/fhir/task-status
 
 // Blood donor observations
 Alias: $blood-group-vs = https://terminology.dhp.uz/fhir/core/ValueSet/blood-group-vs
