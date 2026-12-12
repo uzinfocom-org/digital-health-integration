@@ -27,6 +27,8 @@ Form 027 is sent either for a referral from an outpatient visit, where the Encou
 
 ### Field Mapping
 
+The same mapping can also be browsed as an overview, a data table, a mind map and a form preview in the [form explorer](form-explorer.html?form=027).
+
 ### Form 027 Medical Record Extract - FHIR Mapping
 
 ---

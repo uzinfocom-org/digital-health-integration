@@ -81,6 +81,9 @@ jobs:
           # theme's scripts and event handlers.
           java -jar input-cache/publisher.jar -ig . -tx https://tx.fhir.org -publish https://dhp.uz/fhir/integrations -publish-allow-active-content
 
+      - name: Check form explorer data is current
+        run: python3 .github/scripts/build_form_explorer.py --check
+
       - name: Verify built package
         run: |
           test -f output/package.tgz || { echo "::error::output/package.tgz was not produced"; exit 1; }
