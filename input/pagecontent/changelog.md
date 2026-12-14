@@ -1,8 +1,6 @@
-### In development
+### Version 0.15.0
 
 #### Added
-
-<!-- CORE-RELEASE #200 -->
 
 [Ambulance Encounter](StructureDefinition-ambulance-encounter.html), based on [UZ Core Encounter](https://dhp.uz/fhir/core/en/StructureDefinition-uz-core-encounter.html), records an emergency medical service (ambulance) call: the call card number, patient, responsible ambulance organization, participants, reason for the call, actual period, diagnoses, discharge disposition and destination, and the call location, with an [example](Encounter-example-ambulance-call-encounter.html). The [Ambulance](ambulance.html) page maps the call card fields onto it. The call card number uses the new [ambulance call card number](NamingSystem-ambulance-call-card-number-system.html) identifier system `https://dhp.uz/fhir/core/sid/doc/uz/ambulance-call-card`.
 
@@ -45,6 +43,8 @@ Dispensary EpisodeOfCare examples and the [Form 027](form-027-mapping.html), [Na
 [ServiceRequest treatment bases](CodeSystem-orders-service-request-basis-cs.html) retire the 48 codes not on the DHP list, so new data can no longer use them.
 
 #### Documentation
+
+[Blood Donor Eligibility Flag](StructureDefinition-blood-donor-eligibility-flag.html) puts the justification for lifting a deferral early in the flag's [workflow-statusReason](https://hl7.org/fhir/extensions/StructureDefinition-workflow-statusReason.html) extension, and its [Provenance example](Provenance-example-blood-donor-deferral-lifted-provenance.html) is now a UZ Core Provenance with `activity` `amend`, since UZ Core 0.15.0 accepts a Flag as a Provenance target.
 
 [Orders](orders.html) is rewritten in the same layout as the other integration pages: a resource diagram and one mapping table per resource, covering the referral, each approval step, the benefit and the discharge summary. The benefit example is now a UZ Core Socioeconomic Observation, as the page describes.
 

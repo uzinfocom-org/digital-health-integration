@@ -1,8 +1,6 @@
-### Ishlab chiqilmoqda
+### Versiya 0.15.0
 
 #### Qo'shildi
-
-<!-- CORE-RELEASE #200 -->
 
 [066-shakl](form-066-mapping.html) uchun DMED manba kod tizimlari va ConceptMap'lar qo'shildi, ular tibbiy yordam shakli, yetkazish muddati, o'rin turi, chiqarishdagi holat, to'lov turi, ijtimoiy holat, imtiyoz toifasi va silga qarshi dorilarga chidamlilikni shakl yuboradigan kodlarga moslaydi.
 
@@ -45,6 +43,8 @@ Dispanser hisobi EpisodeOfCare misollari hamda [027-shakl](form-027-mapping.html
 [ServiceRequest treatment bases](CodeSystem-orders-service-request-basis-cs.html) DHP ro'yxatida yo'q 48 ta kodni foydalanishdan chiqardi, shuning uchun ularni yangi ma'lumotlarda ishlatib bo'lmaydi.
 
 #### Hujjatlashtirish
+
+[Blood Donor Eligibility Flag](StructureDefinition-blood-donor-eligibility-flag.html): chetlatishni muddatidan oldin olib tashlash asosi flagning [workflow-statusReason](https://hl7.org/fhir/extensions/StructureDefinition-workflow-statusReason.html) kengaytmasiga yoziladi, [Provenance misoli](Provenance-example-blood-donor-deferral-lifted-provenance.html) esa endi `activity` `amend` bilan UZ Core Provenance, chunki UZ Core 0.15.0 Provenance `target` ida Flag ga ruxsat beradi.
 
 Documents menyusida shakllar sarlavhasi bilan nomlanadi, masalan Form 096 Mapping o'rniga Form 096 Maternity Medical Record.
 

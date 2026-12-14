@@ -1,10 +1,8 @@
-### В разработке
+### Версия 0.15.0
 
 #### Добавлено
 
 [Ambulance Encounter](StructureDefinition-ambulance-encounter.html) на основе [UZ Core Encounter](https://dhp.uz/fhir/core/ru/StructureDefinition-uz-core-encounter.html) фиксирует вызов скорой медицинской помощи: номер карты вызова, пациента, ответственную организацию СМП, участников, повод вызова, фактический период, диагнозы, исход и место направления пациента, а также место вызова, с [примером](Encounter-example-ambulance-call-encounter.html). Страница [Ambulance](ambulance.html) сопоставляет с ним поля карты вызова. Номер карты вызова использует новую систему идентификаторов [номеров карт вызова СМП](NamingSystem-ambulance-call-card-number-system.html) `https://dhp.uz/fhir/core/sid/doc/uz/ambulance-call-card`.
-
-<!-- CORE-RELEASE #200 -->
 
 [Procedure priority](ValueSet-procedure-priority-vs.html) - новый набор значений: он отмечает основную операцию кодом `1` (основное вмешательство), а сопутствующие - кодом `2` (сопутствующее вмешательство) таблицы HL7 v2 0418, с русскими и узбекскими названиями в [дополнении](CodeSystem-procedure-priority-cs.html). В [Surgical procedure](StructureDefinition-form-066-surgical-procedure.html) для него добавлен необязательный срез `category[priority]`, который заполняет маппинг [Формы 066](form-066-mapping.html).
 
@@ -45,6 +43,8 @@
 [Форма 096](form-096-mapping.html) идентифицирует Patient каждого новорождённого так же, как форма 097: по ПИНФЛ вместо номера медкарты DMED, а мертворождённого или умершего до получения ПИНФЛ - по идентификатору `MRT` (Temporary Medical Record Number). Форма отправляется, когда у каждого живорождённого есть ПИНФЛ. У каждого новорождённого есть панель Observation `chr-0035-00013` («Ребёнок родился живым/мёртвым») на Patient ребёнка, в `hasMember` которой перечислены наблюдения ребёнка, например порядок рождения, пол и вид родов. Профилактика гонобленнореи теперь одно из этих наблюдений вместо Procedure. Опросники `form-096-history` и `form-096-current-pregnancy` удалены, и разделы анамнеза и текущей беременности принимают Observation вместо QuestionnaireResponse. Начало родовой деятельности (LOINC `56866-7` Onset of painful contractions) передаётся датой, а не текстом, а смерть матери - исходом госпитализации `exp` (Expired) вместо `Patient.deceased[x]`.
 
 #### Документация
+
+[Blood Donor Eligibility Flag](StructureDefinition-blood-donor-eligibility-flag.html): обоснование досрочного снятия отвода записывается в расширение флага [workflow-statusReason](https://hl7.org/fhir/extensions/StructureDefinition-workflow-statusReason.html), а [пример Provenance](Provenance-example-blood-donor-deferral-lifted-provenance.html) теперь является UZ Core Provenance с `activity` `amend`, поскольку UZ Core 0.15.0 допускает Flag в `target` Provenance.
 
 В меню Documents формы названы по их заголовку, например Form 096 Maternity Medical Record вместо Form 096 Mapping.
 
