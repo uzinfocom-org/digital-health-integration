@@ -18,12 +18,14 @@ GET [base]/MedicationDispense?identifier=https://dhp.uz/fhir/core/sid/doc/uz/dme
 GET [base]/MedicationDispense?prescription=MedicationRequest/[id]
 GET [base]/MedicationDispense?patient=Patient/[id]&status=completed
 GET [base]/MedicationDispense?performer=PractitionerRole/[id]&whenhandedover=ge2026-09-01
-GET [base]/Medication?identifier=https://mobile-api.aslbelgisi.uz/gtin%7C[gtin]&_elements=id
-GET [base]/MedicationDispense?medication=Medication/[id1],Medication/[id2]
 GET [base]/MedicationDispense?identifier=https://mobile-api.aslbelgisi.uz/marking%7C[code]
+# Mahsulotning barcha dori berishlari: avval GTIN bo'yicha uning partiya Medication lari...
+GET [base]/Medication?identifier=https://mobile-api.aslbelgisi.uz/gtin%7C[gtin]&_elements=id
+# ...so'ng shu partiyalardan istalganining dori berishlari
+GET [base]/MedicationDispense?medication=Medication/[id1],Medication/[id2]
 ```
 
-GTIN bo'yicha qidiruv ikki bosqichda bajariladi, chunki GTIN partiya Medication ida ko'rsatilgan: avval shu GTIN li Medication larni, so'ng ulardan biriga havola qiladigan dori berishlarni toping. GTIN va markirovka kodi bo'yicha qidiruv mahsulot yoki qadoqni dori berishlargacha kuzatish imkonini beradi; u dori berishni aniqlamaydi.
+Bitta GTIN ning har bir partiya uchun bittadan bir nechta Medication i bo'lishi mumkin, shuning uchun birinchi qidiruv qaytargan barcha id larni sanab o'ting. GTIN va markirovka kodi bo'yicha qidiruv mahsulot yoki qadoqni dori berishlargacha kuzatish imkonini beradi; u dori berishni aniqlamaydi.
 
 **Dori berishni yaratish**
 

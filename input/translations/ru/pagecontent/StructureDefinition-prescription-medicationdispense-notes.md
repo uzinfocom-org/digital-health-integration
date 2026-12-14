@@ -18,12 +18,14 @@ GET [base]/MedicationDispense?identifier=https://dhp.uz/fhir/core/sid/doc/uz/dme
 GET [base]/MedicationDispense?prescription=MedicationRequest/[id]
 GET [base]/MedicationDispense?patient=Patient/[id]&status=completed
 GET [base]/MedicationDispense?performer=PractitionerRole/[id]&whenhandedover=ge2026-09-01
-GET [base]/Medication?identifier=https://mobile-api.aslbelgisi.uz/gtin%7C[gtin]&_elements=id
-GET [base]/MedicationDispense?medication=Medication/[id1],Medication/[id2]
 GET [base]/MedicationDispense?identifier=https://mobile-api.aslbelgisi.uz/marking%7C[code]
+# Все отпуски препарата: сначала Medication его партий по GTIN...
+GET [base]/Medication?identifier=https://mobile-api.aslbelgisi.uz/gtin%7C[gtin]&_elements=id
+# ...затем отпуски любой из этих партий
+GET [base]/MedicationDispense?medication=Medication/[id1],Medication/[id2]
 ```
 
-Поиск по GTIN выполняется в два шага, поскольку GTIN указан в Medication партии: сначала найдите Medication с этим GTIN, затем отпуски, которые ссылаются на любой из них. Поиск по GTIN и коду маркировки позволяет проследить препарат или упаковку до отпусков; он не идентифицирует отпуск.
+У одного GTIN может быть несколько Medication, по одному на партию, поэтому перечислите все id, которые вернул первый поиск. Поиск по GTIN и коду маркировки позволяет проследить препарат или упаковку до отпусков; он не идентифицирует отпуск.
 
 **Создание отпуска**
 
