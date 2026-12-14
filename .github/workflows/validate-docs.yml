@@ -35,11 +35,16 @@ jobs:
         env:
           # Pinned: newer releases are much slower to build this IG
           IG_PUBLISHER_VERSION: 3.0.5
+          # fhir2.base.template 1.1.0+ requires IG Publisher 3.0.10+, so pin
+          # the last template release that works with the publisher above
+          IG_TEMPLATE: fhir2.base.template#1.0.0
         run: |
           mkdir -p input-cache
           curl -fsSL --retry 3 \
             "https://github.com/HL7/fhir-ig-publisher/releases/download/${IG_PUBLISHER_VERSION}/publisher.jar" \
             -o input-cache/publisher.jar
+          sed -i "s|^template = .*|template = ${IG_TEMPLATE}|" ig.ini
+          grep '^template' ig.ini
           echo "Using IG Publisher ${IG_PUBLISHER_VERSION}"
 
       - name: Check that the IG builds successfully
