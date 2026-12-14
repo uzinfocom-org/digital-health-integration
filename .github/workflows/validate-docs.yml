@@ -31,8 +31,11 @@ jobs:
       - name: Install Sushi
         run: sudo npm install -g fsh-sushi
 
-      # Validate with official IG Publisher 3.0.5: later releases build this IG much more
-      # slowly. release.yml still publishes with the latest release.
+      # Validate with official IG Publisher 3.0.5: since 3.0.6, rendering this IG's ICD-10 value
+      # sets sends one $validate-code per code (~47,000 calls), so a build takes 80+ minutes.
+      # Go back to the latest release once it includes the fix,
+      # https://github.com/hapifhir/org.hl7.fhir.core/pull/2913 (80+ minutes -> 11).
+      # release.yml still publishes with the latest release.
       # (The optimised 3.0.0 build could not match UZ Core 0.13.0's Encounter.type slice.)
       - name: Install IG publisher
         env:
