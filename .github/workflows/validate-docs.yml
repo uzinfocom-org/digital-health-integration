@@ -52,6 +52,19 @@ jobs:
           sed -i "s|^template = .*|template = ${IG_TEMPLATE}|" ig.ini
           echo "IG Publisher ${IG_PUBLISHER_VERSION}, $(grep '^template' ig.ini)"
 
+      # Template 1.0.0 leaves .plantuml rendering to the publisher (path-image-source),
+      # which 3.0.5 can't do, so render them into _includes the way the latest publisher
+      # does: same PlantUML version, Smetana layout (no Graphviz needed).
+      - name: Render PlantUML diagrams
+        env:
+          PLANTUML_VERSION: 1.2026.1
+        run: |
+          curl -fL --retry 4 --retry-delay 10 -o "$RUNNER_TEMP/plantuml.jar" \
+            "https://github.com/plantuml/plantuml/releases/download/v${PLANTUML_VERSION}/plantuml-mit-${PLANTUML_VERSION}.jar"
+          java -Djava.awt.headless=true -jar "$RUNNER_TEMP/plantuml.jar" -tsvg -charset UTF-8 \
+            -Playout=smetana -failfast2 -o "$PWD/input/includes" input/images-source/*.plantuml
+          echo "Rendered $(ls input/images-source/*.plantuml | wc -l) diagrams"
+
       - name: Check that the IG builds successfully
         env:
           JAVA_TOOL_OPTIONS: "-Xmx8g -Dfile.encoding=UTF-8"
