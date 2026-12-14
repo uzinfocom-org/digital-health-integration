@@ -31,9 +31,15 @@ jobs:
       - name: Install Sushi
         run: sudo npm install -g fsh-sushi
 
-      # Validate with the same official publisher that release.yml publishes with:
-      # the optimised 3.0.0 build could not match UZ Core 0.13.0's Encounter.type slice.
+      # Validate with official IG Publisher 3.0.5: later releases build this IG much more
+      # slowly. release.yml still publishes with the latest release.
+      # (The optimised 3.0.0 build could not match UZ Core 0.13.0's Encounter.type slice.)
       - name: Install IG publisher
+        env:
+          IG_PUBLISHER_VERSION: 3.0.5
+          # fhir2.base.template 1.1.0+ requires IG Publisher 3.0.10+: use the last
+          # template release that works with the publisher above
+          IG_TEMPLATE: fhir2.base.template#1.0.0
         run: |
           # Download the IG Publisher directly rather than via scripts/_updatePublisher.sh.
           # That script gates on `curl -sSf tx.fhir.org`, but tx.fhir.org's http
@@ -41,8 +47,10 @@ jobs:
           # the whole build. Fetching the jar directly avoids the broken check.
           mkdir -p input-cache
           curl -fL --retry 4 --retry-delay 10 -o input-cache/publisher.jar \
-            https://github.com/HL7/fhir-ig-publisher/releases/latest/download/publisher.jar
+            "https://github.com/HL7/fhir-ig-publisher/releases/download/${IG_PUBLISHER_VERSION}/publisher.jar"
           file input-cache/publisher.jar | grep -q "Java archive" || { echo "::error::publisher.jar download invalid"; exit 1; }
+          sed -i "s|^template = .*|template = ${IG_TEMPLATE}|" ig.ini
+          echo "IG Publisher ${IG_PUBLISHER_VERSION}, $(grep '^template' ig.ini)"
 
       - name: Check that the IG builds successfully
         env:
