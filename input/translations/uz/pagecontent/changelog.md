@@ -4,7 +4,7 @@
 
 <!-- CORE-RELEASE #200 -->
 
-[066-shakl](form-066-mapping.html) uchun DMED manba kod tizimlari va ConceptMap'lar tibbiy yordam shakli, yetkazish muddati, o'rin turi, chiqarishdagi holat, to'lov turi, ijtimoiy holat, imtiyoz toifasi va silga qarshi dorilarga chidamlilikni shakl yuboradigan kodlarga moslaydi, davolash natijasi va tashxis turi uchun esa 003 va 027-shakllar xaritalaridan foydalaniladi. DMED `insurance_17_decree` umumiy PF-17 moliyalashtirish kodi `covtp-0001-00015` (PF-17-son Farmon bo'yicha davlat tibbiy sug'urtasi) ga moslashtiriladi, u aniq jamg'armani ko'rsatmaydi.
+[066-shakl](form-066-mapping.html) uchun DMED manba kod tizimlari va ConceptMap'lar qo'shildi, ular tibbiy yordam shakli, yetkazish muddati, o'rin turi, chiqarishdagi holat, to'lov turi, ijtimoiy holat, imtiyoz toifasi va silga qarshi dorilarga chidamlilikni shakl yuboradigan kodlarga moslaydi, davolash natijasi va tashxis turi uchun esa 003 va 027-shakllar xaritalaridan foydalaniladi. DMED `insurance_17_decree` umumiy PF-17 moliyalashtirish kodi `covtp-0001-00015` (PF-17-son Farmon bo'yicha davlat tibbiy sug'urtasi) ga moslashtiriladi, u aniq jamg'armani ko'rsatmaydi.
 
 [Procedure priority](ValueSet-procedure-priority-vs.html) asosiy operatsiyani HL7 v2 0418 jadvalining `1` (asosiy aralashuv) kodi, yondosh operatsiyalarni esa `2` (yondosh aralashuv) kodi bilan belgilaydi, ularning rus va o'zbek tillaridagi nomlari [qo'shimchada](CodeSystem-procedure-priority-cs.html) berilgan. [Surgical procedure](StructureDefinition-form-066-surgical-procedure.html) uni ixtiyoriy `category[priority]` kesimida uzatadi, bu kesimni [066-shakl](form-066-mapping.html) moslashtirishi to'ldiradi.
 

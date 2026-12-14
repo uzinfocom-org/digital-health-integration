@@ -4,7 +4,7 @@
 
 <!-- CORE-RELEASE #200 -->
 
-[Form 066](form-066-mapping.html) has DMED source code systems and ConceptMaps that map medical care form, delay to admission, bed type, health state at discharge, payment type, social status, benefit category and tuberculosis drug resistance to the codes the form sends, and reuses the Form 003 and Form 027 maps for treatment result and diagnosis type. DMED `insurance_17_decree` maps to the general PF-17 coverage code `covtp-0001-00015` (State Health Insurance under Decree No. PF-17), which does not identify a specific fund.
+[Form 066](form-066-mapping.html) adds DMED source code systems and ConceptMaps that map medical care form, delay to admission, bed type, health state at discharge, payment type, social status, benefit category and tuberculosis drug resistance to the codes the form sends, and reuses the Form 003 and Form 027 maps for treatment result and diagnosis type. DMED `insurance_17_decree` maps to the general PF-17 coverage code `covtp-0001-00015` (State Health Insurance under Decree No. PF-17), which does not identify a specific fund.
 
 [Procedure priority](ValueSet-procedure-priority-vs.html) marks the main operation with HL7 v2 table 0418 code `1` (the primary procedure) and concomitant ones with `2` (for ranked secondary procedures), with Russian and Uzbek [translations](CodeSystem-procedure-priority-cs.html). [Surgical procedure](StructureDefinition-form-066-surgical-procedure.html) carries it in the optional `category[priority]` slice, which the [Form 066](form-066-mapping.html) mapping fills.
 
