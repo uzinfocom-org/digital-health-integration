@@ -20,6 +20,8 @@ DMED source code systems and [ConceptMaps](form-066-mapping.html) for Form 066 m
 
 [Orders](orders.html) is rewritten in the same layout as the other integration pages: a resource diagram and one mapping table per resource, covering the referral, each approval step, the benefit and the discharge summary. The benefit example is now a UZ Core Socioeconomic Observation, as the page describes, the specialist role is held by a urologist with the urologist code, and the national commission step is owned by a national commission organization.
 
+The Documents menu names each form by its title, such as Form 096 Maternity Medical Record instead of Form 096 Mapping.
+
 The Integrations menu lists the integrations in alphabetical order.
 
 ### Version 0.14.0

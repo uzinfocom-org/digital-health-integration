@@ -103,25 +103,25 @@ pages:
   document-statuses.md:
     title: Document Statuses
   form-003-mapping.md:
-    title: Form 003 Mapping
+    title: Form 003 Inpatient Medical Record Card
   form-011-mapping.md:
-    title: Form 011 Mapping
+    title: Form 011 Hemodialysis Session Protocol
   form-027-mapping.md:
-    title: Form 027 Mapping
+    title: Form 027 Medical Record Extract
   form-044-mapping.md:
-    title: Form 044 Mapping
+    title: Form 044 Medical Certificate for Travelers Abroad
   form-066-mapping.md:
-    title: Form 066 Mapping
+    title: Form 066 Hospital Discharge Statistical Card
   form-066-1-mapping.md:
-    title: Form 066 1 Mapping
+    title: Form 066-1 Psychiatric/Narcological Hospital Discharge Statistical Card
   form-096-mapping.md:
-    title: Form 096 Mapping
+    title: Form 096 Maternity Medical Record
   form-097-mapping.md:
-    title: Form 097 Mapping
+    title: Form 097 Newborn Development Medical Record
   form-130-mapping.md:
-    title: Form 130 Mapping
+    title: Form 130 Laboratory Test Results
   form-111-mapping.md:
-    title: Form 111 Mapping
+    title: Form 111 Individual Card of a Pregnant and Postpartum Woman
   cervical-breast-cancer-screening.md:
     title: Cervical and Breast Cancer Screening
   sick-leave.md:
