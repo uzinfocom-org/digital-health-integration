@@ -2,6 +2,8 @@
 
 #### Добавлено
 
+[Ambulance Encounter](StructureDefinition-ambulance-encounter.html) на основе [UZ Core Encounter](https://dhp.uz/fhir/core/ru/StructureDefinition-uz-core-encounter.html) фиксирует вызов скорой медицинской помощи: номер карты вызова, пациента, ответственную организацию СМП, участников, повод вызова, фактический период, диагнозы, исход и место направления пациента, а также место вызова, с [примером](Encounter-example-ambulance-call-encounter.html). Страница [Ambulance](ambulance.html) сопоставляет с ним поля карты вызова. Номер карты вызова использует новую систему идентификаторов [номеров карт вызова СМП](NamingSystem-ambulance-call-card-number-system.html) `https://dhp.uz/fhir/core/sid/doc/uz/ambulance-call-card`.
+
 <!-- CORE-RELEASE #200 -->
 
 [Procedure priority](ValueSet-procedure-priority-vs.html) - новый набор значений: он отмечает основную операцию кодом `1` (основное вмешательство), а сопутствующие - кодом `2` (сопутствующее вмешательство) таблицы HL7 v2 0418, с русскими и узбекскими названиями в [дополнении](CodeSystem-procedure-priority-cs.html). В [Surgical procedure](StructureDefinition-form-066-surgical-procedure.html) для него добавлен необязательный срез `category[priority]`, который заполняет маппинг [Формы 066](form-066-mapping.html).
@@ -29,6 +31,8 @@
 Примеры EpisodeOfCare диспансерного учёта и страницы [Форма 027](form-027-mapping.html), [Наркология](narcology.html), [Психиатрия](psychiatry.html) и [Гепатит](hepatitis.html) используют тип Core `chr-0130-0001` («Диспансерное наблюдение») вместо `mserv-0001-00004` («Лечебные услуги») или `mserv-0001-00001` («Профилактические услуги»).
 
 [Причины отвода доноров](CodeSystem-donor-deferral-reason-cs.html) дополнены кодом `donrsn-0001-00042` («Отказ в приёмке пробирки»).
+
+[Форма 003](form-003-mapping.html), [Форма 011](form-011-mapping.html) и [Форма 096](form-096-mapping.html) в примерах кодируют лекарственные средства кодами INN вместо кодов веществ SNOMED CT, как теперь рекомендует UZ Core MedicationRequest.
 
 [Форма 096](form-096-mapping.html) и [Форма 097](form-097-mapping.html) теперь отправляются со статусом `final` после закрытия записи и `amended` при последующих редакциях, а не `preliminary` во время пребывания в стационаре. Форма 097 отправляется, когда у живорождённого ребёнка появился ПИНФЛ или он умер, а для мертворождённого - сразу после родов. Ребёнок без ПИНФЛ идентифицируется по идентификатору `MRT` (Temporary Medical Record Number). Обе формы также получили коды для интеграции с DMED: новые предлежания плода, десять анализов LOINC при поступлении, коды для полей, которые передавались без кода, и роль диагноза `discharge` («Диагноз при выписке»).
 
