@@ -1860,7 +1860,7 @@ Usage: #inline
 
 
 // Newborn one: a panel (code chr-0035-00013) whose hasMember lists this child's facts.
-// The child has a PINFL, so the panel and every member have the child's Patient as subject.
+// The panel and every member have the child's Patient, identified by the PINFL, as subject.
 Instance: observation-096-newborn-one-birth-status
 InstanceOf: UZCoreObservation
 Usage: #inline
