@@ -53,6 +53,8 @@ jobs:
             "https://github.com/HL7/fhir-ig-publisher/releases/download/${IG_PUBLISHER_VERSION}/publisher.jar"
           file input-cache/publisher.jar | grep -q "Java archive" || { echo "::error::publisher.jar download invalid"; exit 1; }
           sed -i "s|^template = .*|template = ${IG_TEMPLATE}|" ig.ini
+          # uz.dhp.template needs 3.0.10+ too, so its include for the forms pages isn't there
+          echo > input/includes/questionnaire-anchors.html
           echo "IG Publisher ${IG_PUBLISHER_VERSION}, $(grep '^template' ig.ini)"
 
       # Template 1.0.0 leaves .plantuml rendering to the publisher (path-image-source),
