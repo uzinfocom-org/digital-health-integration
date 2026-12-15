@@ -20,7 +20,9 @@ Publishing a release is automated by [`.github/workflows/release.yml`](.github/w
    [`needs-core-release`](https://github.com/uzinfocom-org/digital-health-integration/issues?q=is%3Aopen+label%3Aneeds-core-release)
    issues the new core release unblocks (see
    [Changes waiting on a UZ Core release](#changes-waiting-on-a-uz-core-release)).
-   The `versions` check fails a PR that bumps `version:` while any is left.
+   Undo them in this same PR, with `Fixes #<issue>` for each in its
+   description. The `versions` check fails a PR that bumps `version:` while
+   any is left that the description doesn't close.
 
    Merge it once CI is green.
 
@@ -102,14 +104,18 @@ release that can undo it does:
    file's own syntax: `// CORE-RELEASE #161` in FSH, `# CORE-RELEASE #161` in
    `input/ignoreWarnings.txt`, `<!-- CORE-RELEASE #161 -->` in Markdown.
 3. **Undo it and remove the markers** in the PR that bumps `uz.dhp.core` to a
-   release that has it, with `Fixes #<issue>` in the PR description.
+   release that has it, with `Fixes #<issue>` in the PR description. Give
+   each issue its own keyword (`Fixes #1, fixes #2`): GitHub closes only the
+   first issue of `Fixes #1, #2`, and so does the check.
 
 [`check_core_release_markers.py`](.github/scripts/check_core_release_markers.py)
 runs in the `versions` check on every PR. It fails when a marker names a missing,
 closed or unlabelled issue, warns when an open labelled issue has no marker
 left, and lists the remaining markers in the job summary. On a PR that bumps
 `version:`, and in the Release workflow, it fails while any marker or open
-`needs-core-release` issue remains.
+`needs-core-release` issue remains, except an issue the PR description closes
+once its last marker is gone, so the prepare-release PR can bump core and undo
+the stopgaps too.
 
 ## Registration
 
