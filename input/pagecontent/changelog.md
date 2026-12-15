@@ -50,6 +50,8 @@ The Documents menu names each form by its title, such as Form 096 Maternity Medi
 
 The Integrations menu lists the integrations in alphabetical order.
 
+The [Questionnaires](forms.html) page no longer fails with HTTP 404 for `../null/...` when a form or language is picked before the first form has finished loading.
+
 ### Version 0.14.0
 
 #### Added
