@@ -12,9 +12,10 @@ Publishing a release is automated by [`.github/workflows/release.yml`](.github/w
      section (en/ru/uz), resetting *In development* to `(No changes yet)`.
 
    A new core version only resolves once UZ Core has released it and its package
-   feed PR is merged, because CI installs `uz.dhp.core` from packages.fhir.org.
-   Check <https://packages.fhir.org/uz.dhp.core> lists the version before
-   pushing the bump, or `ig-publisher` fails on an unresolvable dependency.
+   feed PR is merged, because CI installs `uz.dhp.core` from the FHIR package
+   registry. Check <https://packages2.fhir.org/packages/uz.dhp.core> lists the
+   version before pushing the bump, or `ig-publisher` fails on an unresolvable
+   dependency. packages2 is enough: packages.fhir.org can lag hours behind it.
 
    Before bumping core, work through the open
    [`needs-core-release`](https://github.com/uzinfocom-org/digital-health-integration/issues?q=is%3Aopen+label%3Aneeds-core-release)
