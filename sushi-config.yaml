@@ -74,6 +74,8 @@ parameters:
   apply-version: false # don't override the version in the knowledge resourcesi
   default-version: true
 
+  version-comparison: "{last}" # compare with the previous release listed in package-list.json at the canonical
+
   show-inherited-invariants: false # hide invariants inherited from the base resource in profile tables
 
   produce-jekyll-data: true # resources in _data feed search-index.json for search.html
