@@ -1,3 +1,9 @@
+### Ishlab chiqilmoqda
+
+#### Qo'shildi
+
+[DMED InventoryItem](StructureDefinition-dmed-inventory-item.html), [InventoryReport](StructureDefinition-dmed-inventory-report.html), [SupplyRequest](StructureDefinition-dmed-supply-request.html) va [SupplyDelivery](StructureDefinition-dmed-supply-delivery.html) DMED Sklad ombor ma'lumotlarini uzatadi: ombori va moliyalashtirish manbasi ko'rsatilgan partiyalar, har bir operatsiyadan keyingi qoldiq snapshotlari, bo'lim talabnomalari qatorlari hamda omborlar o'rtasidagi ko'chirish va qaytarishlar. Partiyalar DHP'ga allaqachon yuklangan Farmqo'mita reyestridagi dori vositalariga havola qiladi. Miqdorlar DMED [qadoq birliklari](ValueSet-unit-of-package-vs.html)da beriladi. Har bir qoldiq hisoboti yangi [qoldiq hisoboti raqamlari](NamingSystem-uzb-inventory-report-number.html) nomlar tizimida DMED tranzaksiyasi bilan identifikatsiya qilinadi.
+
 ### Versiya 0.15.0
 
 #### Qo'shildi
