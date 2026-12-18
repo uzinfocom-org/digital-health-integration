@@ -1,3 +1,9 @@
+### Ishlab chiqilmoqda
+
+#### Qo'shildi
+
+[UZ Core Device](https://dhp.uz/fhir/core/uz/StructureDefinition-uz-core-device.html) asosidagi [JihozMed Device](StructureDefinition-jihozmed-device.html) tibbiy uskunalar kartalarini JihozMed tizimidan Supplies komponentiga uzatadi, [videokolonoskop namunasi](Device-example-jihozmed-device-colonoscope.html) va u o'rnatilgan bo'lim bilan. [JihozMed](jihozmed.html) sahifasi karta maydonlarini unga moslaydi. Uskuna `Device.type` da uch darajali 673 ta koddan iborat lokal [tibbiy uskunalar tasnifi](CodeSystem-device-classification-cs.html) kod tizimi bo'yicha tasniflanadi ([ValueSet](ValueSet-device-classification-vs.html)). JihozMed va UzASBO inventar raqamlari yangi [JihozMed](NamingSystem-jihozmed-inventory-number-system.html) va [UzASBO](NamingSystem-uzasbo-inventory-number-system.html) identifikator tizimlaridan foydalanadi: `https://dhp.uz/fhir/core/sid/prd/uz/device/jihozmed` va `https://dhp.uz/fhir/core/sid/prd/uz/device/uzasbo`. Ishlab chiqaruvchi mamlakati UZ Core `manufacturerCountry` xususiyatida uzatiladi. Device kengaytmalari fotosurat, ishlab chiqarilgan mamlakat, o'rnatilgan va kafolat tugash sanalari, shartnoma, hisob-faktura, UZS'dagi narx va karta yaratilgan sanani uzatadi; [moliyalashtirish manbasi](StructureDefinition-funding-source.html) kengaytmasi kodlarni lokal [moliyalashtirish manbalari](CodeSystem-funding-source-cs.html) kod tizimidan va UZ Core moliyalashtirish manbalari kodlaridan oladi ([ValueSet](ValueSet-funding-source-vs.html)).
+
 ### Versiya 0.15.0
 
 #### Qo'shildi

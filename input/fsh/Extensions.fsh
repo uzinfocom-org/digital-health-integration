@@ -1,3 +1,112 @@
+// ===================== Device (JihozMed integration) =====================
+
+Extension: DeviceCountryOfOrigin
+Id: device-country-of-origin
+Title: "Device Country of Origin"
+Description: "Country where the device was manufactured. The country of the manufacturer company goes in the UZ Core Device property manufacturerCountry and can differ from it."
+Context: Device
+* ^status = #draft
+* ^experimental = true
+* value[x] 1..1
+* value[x] only CodeableConcept
+* valueCodeableConcept from $iso-3166-2-vs (required)
+
+Extension: DeviceInstallationDate
+Id: device-installation-date
+Title: "Device Installation Date"
+Description: "Date the device was installed and put into operation at the facility."
+Context: Device
+* ^status = #draft
+* ^experimental = true
+* value[x] 1..1
+* value[x] only dateTime
+
+Extension: DeviceWarrantyDate
+Id: device-warranty-date
+Title: "Device Warranty Date"
+Description: "Date the device warranty ends."
+Context: Device
+* ^status = #draft
+* ^experimental = true
+* value[x] 1..1
+* value[x] only dateTime
+
+Extension: DeviceCreationDate
+Id: device-creation-date
+Title: "Device Creation Date"
+Description: "Date and time the device record was created in the source system."
+Context: Device
+* ^status = #draft
+* ^experimental = true
+* value[x] 1..1
+* value[x] only dateTime
+
+Extension: DevicePhoto
+Id: device-photo
+Title: "Device Photo"
+Description: "Photo of the device."
+Context: Device
+* ^status = #draft
+* ^experimental = true
+* value[x] 1..1
+* value[x] only Attachment
+
+Extension: DeviceContract
+Id: device-contract
+Title: "Device Contract"
+Description: "Purchase contract of the device: contract number and the attached contract file."
+Context: Device
+* ^status = #draft
+* ^experimental = true
+* extension contains
+    number 1..1 MS and
+    document 0..1
+* extension[number] ^short = "Contract number"
+* extension[number].value[x] only string
+* extension[document] ^short = "Contract file (PDF or Word)"
+* extension[document].value[x] only Attachment
+
+Extension: DeviceInvoice
+Id: device-invoice
+Title: "Device Invoice"
+Description: "Invoice for the device: invoice number and the attached electronic invoice file."
+Context: Device
+* ^status = #draft
+* ^experimental = true
+* extension contains
+    number 1..1 MS and
+    document 0..1
+* extension[number] ^short = "Invoice number"
+* extension[number].value[x] only string
+* extension[document] ^short = "Electronic invoice file"
+* extension[document].value[x] only Attachment
+
+Extension: DevicePrice
+Id: device-price
+Title: "Device Price"
+Description: "Purchase price of the device in Uzbek soum. Zero is allowed."
+Context: Device
+* ^status = #draft
+* ^experimental = true
+* value[x] 1..1
+* value[x] only Money
+* valueMoney.value 1..1
+* valueMoney.currency 1..1
+* valueMoney.currency = #UZS
+
+// Shared with the DMED warehouse integration (PR #214), which uses it on InventoryItem and SupplyRequest:
+// keep this one definition and remove the copy from that branch.
+Extension: FundingSourceExtension
+Id: funding-source
+Title: "Funding Source Extension"
+Description: "Financial source category for inventory stocks, supply requisitions and devices."
+Context: InventoryItem, SupplyRequest, Device
+* ^status = #draft
+* ^experimental = true
+* value[x] 1..1 MS
+* value[x] only CodeableConcept
+* valueCodeableConcept from FundingSourceVS (required)
+
 Extension: AdmissionOrigin
 Id: admission-origin
 Title: "Admission Origin"

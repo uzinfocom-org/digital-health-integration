@@ -1,0 +1,16 @@
+@startuml jihozmed-model-en
+hide circle
+hide empty members
+title How a JihozMed equipment card fits together
+
+class Organization [[https://dhp.uz/fhir/core/StructureDefinition-uz-core-organization.html{Open the UZ Core Organization profile}]]
+class JihozMedDevice [[StructureDefinition-jihozmed-device.html{Open the JihozMedDevice profile}]] #E8F0FE
+class Location [[https://dhp.uz/fhir/core/StructureDefinition-uz-core-location.html{Open the UZ Core Location profile}]]
+
+Organization "1" <-- "0..*" JihozMedDevice : « owner »
+JihozMedDevice "0..*" --> "0..1" Location : « location »
+Organization "0..1" <-- "0..*" Location : « managingOrganization »
+
+caption \nThe organization is shown because it holds the device on its balance;\nthe card references no practitioners or patients.
+
+@enduml

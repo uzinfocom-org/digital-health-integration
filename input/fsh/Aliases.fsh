@@ -352,3 +352,11 @@ Alias: $ambulance-call-card-number = https://dhp.uz/fhir/core/sid/doc/uz/ambulan
 Alias: $encounter-reason-use-ambulance-cs = https://terminology.dhp.uz/fhir/core/CodeSystem/encounter-reason-use-ambulance-cs
 Alias: $encounter-subject-status-cs = https://terminology.dhp.uz/fhir/core/CodeSystem/encounter-subject-status-cs
 Alias: $encounter-type-ambulance-cs = https://terminology.dhp.uz/fhir/core/CodeSystem/encounter-type-ambulance-cs
+
+// JihozMed
+Alias: $device-availability-status = http://hl7.org/fhir/device-availability-status
+Alias: $device-classification-cs = https://terminology.dhp.uz/fhir/integrations/CodeSystem/device-classification-cs
+Alias: $financing-source-cs = https://terminology.dhp.uz/fhir/core/CodeSystem/financing-source-cs
+Alias: $iso-3166-2-vs = https://terminology.dhp.uz/fhir/core/ValueSet/iso-3166-2-vs
+Alias: $jihozmed-inventory-number = https://dhp.uz/fhir/core/sid/prd/uz/device/jihozmed
+Alias: $uzasbo-inventory-number = https://dhp.uz/fhir/core/sid/prd/uz/device/uzasbo

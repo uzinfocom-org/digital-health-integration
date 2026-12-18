@@ -1,0 +1,16 @@
+@startuml jihozmed-model-uz
+hide circle
+hide empty members
+title JihozMed uskuna kartasi qanday tuzilgan
+
+class Organization [[https://dhp.uz/fhir/core/StructureDefinition-uz-core-organization.html{UZ Core Organization profilini ochish}]]
+class JihozMedDevice [[StructureDefinition-jihozmed-device.html{JihozMedDevice profilini ochish}]] #E8F0FE
+class Location [[https://dhp.uz/fhir/core/StructureDefinition-uz-core-location.html{UZ Core Location profilini ochish}]]
+
+Organization "1" <-- "0..*" JihozMedDevice : « owner »
+JihozMedDevice "0..*" --> "0..1" Location : « location »
+Organization "0..1" <-- "0..*" Location : « managingOrganization »
+
+caption \nTashkilot ko'rsatilgan, chunki uskuna uning balansida turadi;\nkarta tibbiyot xodimlari va bemorlarga havola qilmaydi.
+
+@enduml

@@ -1,3 +1,9 @@
+### В разработке
+
+#### Добавлено
+
+[JihozMed Device](StructureDefinition-jihozmed-device.html) на основе [UZ Core Device](https://dhp.uz/fhir/core/ru/StructureDefinition-uz-core-device.html) передаёт карточки медицинского оборудования из системы JihozMed в компонент Supplies, с [примером видеоколоноскопа](Device-example-jihozmed-device-colonoscope.html) и отделения, в котором он установлен. Страница [JihozMed](jihozmed.html) сопоставляет с ним поля карточки. Оборудование классифицируется в `Device.type` по локальной кодовой системе [классификации медицинского оборудования](CodeSystem-device-classification-cs.html) из 673 кодов на трёх уровнях ([ValueSet](ValueSet-device-classification-vs.html)). Инвентарные номера JihozMed и UzASBO используют новые системы идентификаторов [JihozMed](NamingSystem-jihozmed-inventory-number-system.html) и [UzASBO](NamingSystem-uzasbo-inventory-number-system.html) `https://dhp.uz/fhir/core/sid/prd/uz/device/jihozmed` и `https://dhp.uz/fhir/core/sid/prd/uz/device/uzasbo`. Страна производителя передаётся в свойстве UZ Core `manufacturerCountry`. Расширения Device передают фото, страну производства, даты установки и окончания гарантии, договор, счёт-фактуру, цену в UZS и дату создания карточки; расширение [источника финансирования](StructureDefinition-funding-source.html) берёт коды из локальной кодовой системы [источников финансирования](CodeSystem-funding-source-cs.html) и из кодов источников финансирования UZ Core ([ValueSet](ValueSet-funding-source-vs.html)).
+
 ### Версия 0.15.0
 
 #### Добавлено
