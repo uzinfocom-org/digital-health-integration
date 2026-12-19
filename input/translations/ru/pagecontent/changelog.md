@@ -1,3 +1,9 @@
+### В разработке
+
+#### Добавлено
+
+Новое расширение [Eligibility Part Revision](StructureDefinition-eligibility-part-revision.html). Сервис eligibility ставит его на каждый ресурс, который пишет в DHP, по одной метке на каждую часть DMED, из которой собран ресурс, со значением `{part}:{hash}`. По меткам dhp-integration узнаёт, какую ревизию каждой части держит DHP, прежде чем собрать документ формы 066. [Пример формы 066](Bundle-example-form-066-hospital-discharge.html) показывает метку на Composition.
+
 ### Версия 0.15.0
 
 #### Добавлено
