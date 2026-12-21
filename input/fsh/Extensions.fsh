@@ -185,11 +185,11 @@ Context: Condition
 * value[x] only CodeableConcept
 * valueCodeableConcept from DispensaryDiseaseEpisodicityVS (required)
 
-// eligibility: revision of the DMED parts a resource is built from
+// eligibility: revision of the source data parts a resource is built from
 Extension: EligibilityPartRevision
 Id: eligibility-part-revision
 Title: "Eligibility Part Revision"
-Description: "Revision of one DMED part from which the eligibility service built this resource. The value is `{part}:{hash}`. `{part}` is `order`, `form066`, `surgeries` or `treatment-courses`. `{hash}` is the hash of the part envelope, as eligibility got it from DMED. On every resource that it writes or rewrites, eligibility adds one mark for each part the resource is built from. A resource can have several marks, and a Composition has up to three. The mark is in the resource body because DHP merges `meta.tag` on update but replaces the body. The dhp-integration service reads the marks to find which revision of each part DHP holds before it builds the Form 066 document."
+Description: "Internal synchronization mark written by the DHP preferential hospitalization (eligibility) service. Other systems should not set it and can ignore it. The service builds DHP resources from source data that arrives in separate parts, and marks each resource with the revision of every part it was built from, one repetition per part, as `{part}:{hash}`. `{part}` is `order` (the state-funded referral), `form066` (the discharge card), `surgeries` or `treatment-courses`, and `{hash}` is the hash of that part as received. Before the Form 066 document is assembled, these marks are compared with the latest part revisions, so the document is built only from up-to-date resources."
 Context: DomainResource
 * ^status = #draft
 * ^experimental = true

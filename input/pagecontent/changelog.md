@@ -2,7 +2,7 @@
 
 #### Added
 
-[Eligibility Part Revision](StructureDefinition-eligibility-part-revision.html) is a new extension. The eligibility service adds it to each resource that it writes to DHP, one mark for each DMED part the resource is built from, with the value `{part}:{hash}`. The dhp-integration service reads the marks to find which revision of each part DHP holds before it builds the Form 066 document. The [Form 066 example](Bundle-example-form-066-hospital-discharge.html) shows a mark on its Composition.
+[Eligibility Part Revision](StructureDefinition-eligibility-part-revision.html) is a new internal extension that the DHP preferential hospitalization service writes on the resources it builds, one mark per source data part, so that the Form 066 document is built only from up-to-date resources. Other systems should not set it and can ignore it.
 
 ### Version 0.15.0
 

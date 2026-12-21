@@ -2,7 +2,7 @@
 
 #### Qo'shildi
 
-Yangi [Eligibility Part Revision](StructureDefinition-eligibility-part-revision.html) kengaytmasi qo'shildi. Uni eligibility servisi DHP'ga yozadigan har bir resursga qo'yadi: resurs yig'ilgan har bir DMED qismi uchun bitta belgi, qiymati `{part}:{hash}`. dhp-integration 066-shakl hujjatini yig'ishdan oldin belgilar orqali DHP har bir qismning qaysi reviziyasini saqlayotganini aniqlaydi. [066-shakl misoli](Bundle-example-form-066-hospital-discharge.html) Composition'dagi belgini ko'rsatadi.
+Yangi ichki [Eligibility Part Revision](StructureDefinition-eligibility-part-revision.html) kengaytmasi qo'shildi: DHP imtiyozli gospitalizatsiya servisi uni o'zi yig'gan resurslarga har bir manba ma'lumotlar qismi uchun bitta belgi sifatida qo'yadi, shunda 066-shakl hujjati faqat dolzarb resurslardan yig'iladi. Boshqa tizimlar uni qo'ymasligi kerak va uni e'tiborsiz qoldirishi mumkin.
 
 ### Versiya 0.15.0
 
