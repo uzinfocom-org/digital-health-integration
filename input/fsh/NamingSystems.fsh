@@ -5,7 +5,6 @@ Usage: #definition
 * name = "UzbekistanDocumentFormNumber"
 * status = #active
 * kind = #identifier
-* publisher = "Uzinfocom"
 * responsible = "Ministry of Health of the Republic of Uzbekistan"
 * date = "2026-02-03"
 * description = "Form numbers for standardized clinical documents (e.g., 053, 086, 094, 095, 138)"
@@ -22,7 +21,6 @@ Usage: #definition
 * name = "UzbekistanDocumentTemplateNumber"
 * status = #active
 * kind = #identifier
-* publisher = "Uzinfocom"
 * responsible = "Ministry of Health of the Republic of Uzbekistan"
 * date = "2026-02-03"
 * description = "Template numbers for clinical document templates (distinct from form numbers)"
@@ -44,7 +42,6 @@ Usage: #definition
 * status = #retired
 * kind = #identifier
 * date = "2026-10-28"
-* publisher = "UZINFOCOM"
 * responsible = "UZINFOCOM"
 * description = "Retired local identifier system for organization codes. Identify an organization by its Soliq tax ID instead, in the [UZ Core Organization](https://dhp.uz/fhir/core/StructureDefinition-uz-core-organization.html) `taxId` slice (`https://dhp.uz/fhir/core/sid/org/uz/soliq`)."
 * uniqueId[0].type = #uri
@@ -61,7 +58,6 @@ Usage: #definition
 * status = #active
 * kind = #identifier
 * date = "2026-05-07"
-* publisher = "Uzinfocom"
 * responsible = "UZINFOCOM"
 * description = "NamingSystem for Uzbekistan department codes"
 * uniqueId[0].type = #uri
@@ -78,7 +74,6 @@ Usage: #definition
 * status = #active
 * kind = #identifier
 * date = "2026-12-08"
-* publisher = "Uzinfocom"
 * responsible = "Uzinfocom"
 * description = "This system identifies an inpatient stay. The DMED mapping uses the value of hospitalization.id. Each value must identify a single stay across the DHP, including across sending systems and organizations. Inpatient Forms 003, 027, 066, 066-1, 096 and 097 send it in Encounter.identifier, and Form 027 also in the hospitalization ServiceRequest.identifier, so documents about one stay carry the same value. The printed card number can be shared by different stays and is excluded from this system."
 * jurisdiction = urn:iso:std:iso:3166#UZ "Uzbekistan"
@@ -94,7 +89,6 @@ Usage: #definition
 * name = "UzbekistanMedicalCaseNumberSystem"
 * status = #active
 * kind = #identifier
-* publisher = "Uzinfocom"
 * responsible = "Uzinfocom"
 * date = "2026-11-23"
 * description = "Number of a medical case: the episode of outpatient visits a medical information system (DMED `medical_case_id`) opens for a patient. Medical case numbers and hospitalization identifiers come from different number sequences, so a medical case is never identified in the medical record number system."
@@ -113,7 +107,6 @@ Usage: #definition
 * status = #active
 * kind = #identifier
 * date = "2026-06-03"
-* publisher = "Uzinfocom"
 * responsible = "Uzinfocom"
 * usage = "Business-identifier system for clinical and administrative records within the Cervical Cancer Screening Quality Assessment and Monitoring and Early Breast Cancer Detection Information System (e.g. Observation, DiagnosticReport, ServiceRequest, Condition, QuestionnaireResponse, PractitionerRole). Person identities use the pid/pro systems instead."
 * jurisdiction = urn:iso:std:iso:3166#UZ "Uzbekistan"
@@ -130,7 +123,6 @@ Usage: #definition
 * status = #active
 * kind = #identifier
 * date = "2026-06-24"
-* publisher = "Uzinfocom"
 * responsible = "Uzinfocom"
 * usage = "Identifier assigned to patients by the screening information system. Follows the dhp.uz patient identifier namespace (sid/pid)."
 * jurisdiction = urn:iso:std:iso:3166#UZ "Uzbekistan"
@@ -147,7 +139,6 @@ Usage: #definition
 * status = #active
 * kind = #identifier
 * date = "2026-06-24"
-* publisher = "Uzinfocom"
 * responsible = "Uzinfocom"
 * usage = "Identifier assigned to healthcare professionals by the screening information system. Follows the dhp.uz practitioner identifier namespace (sid/pro)."
 * jurisdiction = urn:iso:std:iso:3166#UZ "Uzbekistan"
@@ -163,7 +154,6 @@ Usage: #definition
 * name = "UzbekistanAntenatalCardNumber"
 * status = #active
 * kind = #identifier
-* publisher = "Uzinfocom"
 * responsible = "Ministry of Health of the Republic of Uzbekistan"
 * date = "2026-08-18"
 * description = "Registration number of the individual card of a pregnant and postpartum woman (Form 111), assigned by the women's consultation (ayollar maslahatxonasi)."
@@ -181,7 +171,6 @@ Usage: #definition
 * name = "UzbekistanMedicalCertificateNumber"
 * status = #active
 * kind = #identifier
-* publisher = "Uzinfocom"
 * responsible = "Ministry of Health of the Republic of Uzbekistan"
 * date = "2026-10-29"
 * description = "Number printed on a medical certificate (tibbiy ma'lumotnoma, MA'LUMOTNOMA №), assigned by the issuing organization. The value starts with the form number (e.g., 044-2026-001), so certificates of different forms share this system without colliding."
@@ -199,7 +188,6 @@ Usage: #definition
 * name = "UzbekistanSickLeaveNumber"
 * status = #active
 * kind = #identifier
-* publisher = "Uzinfocom"
 * responsible = "Ministry of Health of the Republic of Uzbekistan"
 * date = "2026-07-20"
 * description = "Certificate series and number of a sick leave document (Номер ЛН), assigned when the листок нетрудоспособности is issued."
@@ -218,7 +206,6 @@ Usage: #definition
 * name = "UzbekistanNARKOIdentifier"
 * status = #active
 * kind = #identifier
-* publisher = "Uzinfocom"
 * responsible = "Ministry of Health of the Republic of Uzbekistan"
 * date = "2026-02-03"
 * description = "Identifier namespace used for NARKO registration identifiers in Uzbekistan"
@@ -237,7 +224,6 @@ Usage: #definition
 * name = "UzbekistanPsychiatryIdentifier"
 * status = #active
 * kind = #identifier
-* publisher = "Uzinfocom"
 * responsible = "Ministry of Health of the Republic of Uzbekistan"
 * date = "2026-02-03"
 * description = "Identifier namespace used for Psychiatry registration identifiers in Uzbekistan"
@@ -256,7 +242,6 @@ Usage: #definition
 * name = "UzbekistanCancerIdentifier"
 * status = #active
 * kind = #identifier
-* publisher = "Uzinfocom"
 * responsible = "Ministry of Health of the Republic of Uzbekistan"
 * date = "2026-08-14"
 * description = "Identifier system for identifying cancer-related records and patients within the Uzbekistan cancer registry."
@@ -274,7 +259,6 @@ Usage: #definition
 * name = "UzbekistanHepatitisIdentifier"
 * status = #active
 * kind = #identifier
-* publisher = "Uzinfocom"
 * responsible = "Ministry of Health of the Republic of Uzbekistan"
 * date = "2026-08-27"
 * description = "Identifier system used for hepatitis-related records in the Digital Health Platform of Uzbekistan"
@@ -292,7 +276,6 @@ Description: "Business identifier assigned to an electronic prescription by DMED
 * status = #active
 * kind = #identifier
 * date = "2026-09-17"
-* publisher = "Uzinfocom"
 * responsible = "DMED"
 * jurisdiction = urn:iso:std:iso:3166#UZ "Uzbekistan"
 * usage = "Used in PrescriptionMedicationRequest.identifier for the number field shown by DMED. Prescription type is exchanged separately and consumers must not infer it from an undocumented number format."
@@ -310,7 +293,6 @@ Description: "Technical UUID assigned to a prescription by the DMED Prescription
 * status = #active
 * kind = #identifier
 * date = "2026-09-17"
-* publisher = "Uzinfocom"
 * responsible = "DMED"
 * jurisdiction = urn:iso:std:iso:3166#UZ "Uzbekistan"
 * usage = "Used as an additional MedicationRequest.identifier for the uuid field returned by the DMED Prescription API."
@@ -328,7 +310,6 @@ Description: "Identifier assigned to a medication dictionary entry used by DMED 
 * status = #active
 * kind = #identifier
 * date = "2026-09-17"
-* publisher = "Uzinfocom"
 * responsible = "DMED"
 * jurisdiction = urn:iso:std:iso:3166#UZ "Uzbekistan"
 * usage = "Used in PrescriptionMedication.identifier in addition to national pharmaceutical identifiers carried by UZCoreMedication."
@@ -346,7 +327,6 @@ Description: "Identifier assigned to a medication dispense event received from D
 * status = #active
 * kind = #identifier
 * date = "2026-09-17"
-* publisher = "Uzinfocom"
 * responsible = "DMED"
 * jurisdiction = urn:iso:std:iso:3166#UZ "Uzbekistan"
 * uniqueId[0].type = #uri
@@ -363,7 +343,6 @@ Description: "Identifier assigned to a medication administration event performed
 * status = #active
 * kind = #identifier
 * date = "2026-09-17"
-* publisher = "Uzinfocom"
 * responsible = "DMED"
 * jurisdiction = urn:iso:std:iso:3166#UZ "Uzbekistan"
 * uniqueId[0].type = #uri
@@ -380,7 +359,6 @@ Description: "Identifier of a DMED ward stock item administered in a treatment c
 * status = #active
 * kind = #identifier
 * date = "2026-12-01"
-* publisher = "Uzinfocom"
 * responsible = "DMED"
 * description = "DMED ward stock item identifier. The value is the DMED ID of the stock item, which represents one batch of a medicine."
 * jurisdiction = urn:iso:std:iso:3166#UZ "Uzbekistan"
@@ -396,7 +374,6 @@ Usage: #definition
 * name = "UzbekistanBloodRegistrationNumber"
 * status = #active
 * kind = #identifier
-* publisher = "Uzinfocom"
 * responsible = "Ministry of Health of the Republic of Uzbekistan"
 * date = "2026-11-12"
 * description = "Number assigned by a blood service when it registers a person as a blood donor or a recipient."
@@ -414,7 +391,6 @@ Usage: #definition
 * name = "UzbekistanBloodServiceRequestNumber"
 * status = #active
 * kind = #identifier
-* publisher = "Uzinfocom"
 * responsible = "Ministry of Health of the Republic of Uzbekistan"
 * date = "2026-11-16"
 * description = "Number assigned by a blood service to an individual laboratory or blood component processing request."
@@ -432,7 +408,6 @@ Usage: #definition
 * name = "UzbekistanAmbulanceCallCardNumber"
 * status = #active
 * kind = #identifier
-* publisher = "Uzinfocom"
 * responsible = "Ministry of Health of the Republic of Uzbekistan"
 * date = "2026-11-25"
 * description = "Call card number assigned to an emergency medical service (ambulance) call in the ambulance MIS. The number has three parts, as in `01.CM5742/26`: the region code before the dot, which is the region's vehicle registration code (for example `01` Tashkent, `30` Samarkand, `95` Republic of Karakalpakstan); a sequential number after the dot, which starts from `AA0000` and restarts every year; and the last two digits of the year after the slash (`26` for 2026). Because the region code and the year are part of the number, it is unique across Uzbekistan: send the whole number as `value`, exactly as the ambulance MIS issues it."
@@ -452,7 +427,6 @@ Description: "Identifier of a DMED treatment course. A medication administration
 * status = #active
 * kind = #identifier
 * date = "2026-12-01"
-* publisher = "Uzinfocom"
 * responsible = "DMED"
 * jurisdiction = urn:iso:std:iso:3166#UZ "Uzbekistan"
 * uniqueId[0].type = #uri
@@ -469,7 +443,6 @@ Description: "Identifier of a medication order within a DMED treatment course. E
 * status = #active
 * kind = #identifier
 * date = "2026-12-01"
-* publisher = "Uzinfocom"
 * responsible = "DMED"
 * jurisdiction = urn:iso:std:iso:3166#UZ "Uzbekistan"
 * uniqueId[0].type = #uri
