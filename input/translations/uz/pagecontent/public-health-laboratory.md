@@ -49,6 +49,7 @@ Namunalarni oladigan SEX xodimi SEX laboratoriyasiga yo'naltirilgan namuna olish
 | Dalolatnoma shabloni | [Public health sampling act templates](ValueSet-public-health-sampling-act-template-vs.html) | `public-health-sampling-act-template-cs#sanact-0001-00001` (suvdan namuna olish dalolatnomasi) | `code` |
 | Laboratoriya bo'limi | [Public health laboratory departments](ValueSet-public-health-lab-department-vs.html) | `public-health-lab-department-cs#sanlab-0001-00001` (sanitariya-gigiyena laboratoriyasi) | `performerType` |
 | To'lov turi | UZ Core to'lov turi | `payment-type-cs#paytype-0001-0001` (bepul) | `extension[paymentType]` |
+| Namuna olish obyekti | - | "Toshkent shahar, Chilonzor tumani, 9-mavze, 12-uy" | `subject.display` |
 | Namunalar olingan vaqt | - | `2026-12-01T09:30:00+05:00` | `occurrenceDateTime` |
 | Kim olgan | - | sanitariya vrachi yordamchisi | `requester` |
 | Laboratoriya va laborant | - | SEX laboratoriyasi, keyin qabul qilishda tayinlangan laborant | `performer` |
@@ -58,27 +59,88 @@ Misol: [ichimlik suvidan namuna olish dalolatnomasi](ServiceRequest-example-publ
 
 ### Namunalarni olish va qabul qilish {#samples}
 
-Har bir namuna - dalolatnomaning `specimen` elementida ko'rsatilgan va `request` da unga havola qiluvchi [Public Health Laboratory Specimen](StructureDefinition-public-health-lab-specimen.html). Namuna raqami - idishdagi QR kod, [namuna raqami](NamingSystem-sanitary-sample-number-system.html) tizimida. `type` dagi namuna nomi [Substance names](ValueSet-substance-names-vs.html) dan olinadi: mos kelsa SNOMED CT moddasi, aks holda milliy [Substance name](CodeSystem-substance-names-cs.html) kodi, SEX LIS dagi nomi `type.text` da. Namunani qabul qilganda laboratoriya `accessionIdentifier` ga [laboratoriyada ro'yxatga olish raqami](NamingSystem-sanitary-lab-accession-number-system.html) tizimida o'z raqamini va `receivedTime` ga qabul qilingan vaqtni qo'shadi.
+Har bir namuna - dalolatnomaning `specimen` elementida ko'rsatilgan va `request` da unga havola qiluvchi [Public Health Laboratory Specimen](StructureDefinition-public-health-lab-specimen.html). Namunani qabul qilganda laboratoriya o'z ro'yxatga olish raqamini va qabul qilingan vaqtni qo'shadi.
+
+| Qayd etiladigan ma'lumot | Qiymatlar to'plami yoki tizim | Misol | Element |
+| :--- | :--- | :--- | :--- |
+| Namuna raqami (QR kod) | [NamingSystem](NamingSystem-sanitary-sample-number-system.html) | `247-1` | `identifier` |
+| Holat | [SpecimenStatusVS](https://dhp.uz/fhir/core/ValueSet-specimen-status-vs.html) | `available` | `status` |
+| Namuna nomi | [Substance names](ValueSet-substance-names-vs.html) | `substance-names-cs#sbnam-0031-00001` (Suv ta'minoti tarmog'i (iste'molchi krani)) | `type`, SEX LIS dagi nomi `type.text` da |
+| Namuna olish obyekti | - | "Toshkent shahar, Chilonzor tumani, 9-mavze, 12-uy" | `subject.display` |
+| Namuna olish dalolatnomasi | - | [namuna olish dalolatnomasi](#sampling-act) ga havola | `request` |
+| Namunani kim olgan | - | sanitariya vrachi yordamchisi | `collection.collector` |
+| Qachon olingan | - | `2026-12-01T09:30:00+05:00` | `collection.collectedDateTime` |
+| Miqdori | - | `1 L` | `collection.quantity` |
+| Laboratoriyada ro'yxatga olish raqami | [NamingSystem](NamingSystem-sanitary-lab-accession-number-system.html) | `26` | `accessionIdentifier` |
+| Laboratoriya qachon qabul qilgan | - | `2026-12-01T11:10:00+05:00` | `receivedTime` |
+| Yetkazish va saqlash sharoitlari | matn | "Steril shisha idishda, +4 °C da saqlangan holda yetkazildi." | `note` |
+
+Namuna nomi mos kelsa SNOMED CT moddasi, aks holda milliy [Substance name](CodeSystem-substance-names-cs.html) kodi bo'ladi.
 
 Misol: [ichimlik suvi namunasi](Specimen-example-public-health-lab-specimen.html).
 
 ### Namuna natijasini qayd etish {#results}
 
-Bitta namunaning natijasi - [Public Health Laboratory Result Observation](StructureDefinition-public-health-lab-result-observation.html), namunada o'lchangan har bir ko'rsatkich esa uning `component` laridan biri. `component.code` dagi ko'rsatkich o'zbek, rus va ingliz tillaridagi 3 027 ta SEX LIS ko'rsatkichini o'z ichiga olgan [Public health laboratory indicator](CodeSystem-public-health-lab-indicator-cs.html) kod tizimidan olinadi. Ikkinchi kategoriya [Public health research types](ValueSet-public-health-research-type-vs.html) dan tadqiqot turini beradi: oziq-ovqat, havo, tuproq yoki suv. Ko'rsatkich natijasi Quantity yoki hid, rang kabi organoleptik natijalar uchun satr bo'ladi; natija yo'q yoki yaroqsiz bo'lsa, `component.dataAbsentReason` `not-performed` bo'ladi. Me'yor `component.referenceRange` da, SEX LIS normativining standarti ("Standartlar") `component.referenceRange.text` da uzatiladi: FHIR R5 da component da `method` yo'q.
+Bitta namunaning natijasi - [Public Health Laboratory Result Observation](StructureDefinition-public-health-lab-result-observation.html), namunada o'lchangan har bir ko'rsatkich esa uning `component` laridan biri.
 
-Har bir ko'rsatkichning SEX LIS moslik holati [moslik holati ConceptMap](ConceptMap-public-health-lab-compliance-status-to-interpretation.html) bo'yicha `component.interpretation` da uzatiladi: `COMPLIANT` → `N`, `BELOW` → `L`, `ABOVE` → `H`, `NON_COMPLIANT` → `A`, `UNCERTAIN` → `IND`; `UNKNOWN` va `NOT_APPLICABLE` uchun interpretatsiya yuborilmaydi.
+| Qayd etiladigan ma'lumot | Qiymatlar to'plami yoki tizim | Misol | Element |
+| :--- | :--- | :--- | :--- |
+| Natija ID si | [NamingSystem](NamingSystem-sanitary-lab-result-number-system.html) | `R-2026-000247-1` | `identifier` |
+| Holat | [ObservationStatusVS](https://dhp.uz/fhir/core/ValueSet-observation-status-vs.html) | `final` | `status` |
+| Laboratoriya kategoriyasi | [ObservationCategoryVS](https://dhp.uz/fhir/core/ValueSet-observation-category-vs.html) | `observation-category#laboratory` (belgilangan) | `category[dhpCategory]` |
+| Tadqiqot turi | [Public health research types](ValueSet-public-health-research-type-vs.html) | `SNOMED CT#11713004` (Water) | `category[researchType]` |
+| Tekshiruv | - | "Suvni tekshirish: Suv ta'minoti tarmog'i (iste'molchi krani)" | `code.text` |
+| Namuna olish obyekti | - | "Toshkent shahar, Chilonzor tumani, 9-mavze, 12-uy" | `subject.display` |
+| Namuna olish dalolatnomasi va namuna | - | [namuna olish dalolatnomasi](#sampling-act) va [namuna](#samples) ga havolalar | `basedOn`, `specimen` |
+| Namuna qachon olingan | - | `2026-12-01T09:30:00+05:00` | `effectiveDateTime` |
+| Natija qachon tasdiqlangan | - | `2026-12-02T16:00:00+05:00` | `issued` |
+| Laboratoriya va laborant | - | SEX laboratoriyasi va laborant | `performer` |
+| Ko'rsatkich | [Public health laboratory indicators](ValueSet-public-health-lab-indicator-vs.html) | `public-health-lab-indicator-cs#sanind-0001-00413` (Qoldiq xlor) | `component.code`, SEX LIS dagi nomi `component.code.text` da |
+| Ko'rsatkich natijasi | - | `0.2 mg/l` | `component.valueQuantity` yoki hid, rang kabi organoleptik natijalar uchun `component.valueString` |
+| Me'yorga moslik | [ObservationInterpretationVS](https://dhp.uz/fhir/core/ValueSet-observation-interpretation-vs.html) | `L` (Past) | `component.interpretation` |
+| Natija yo'q yoki yaroqsiz | [DataAbsentReasonVS](https://dhp.uz/fhir/core/ValueSet-data-absent-reason-vs.html) | `not-performed` | `component.dataAbsentReason` |
+| Me'yor | - | `0.3` dan `0.5 mg/l` gacha | `component.referenceRange.low`, `component.referenceRange.high` |
+| Standart | matn | "GOST 18190-72" | `component.referenceRange.text` |
+
+[Public health laboratory indicator](CodeSystem-public-health-lab-indicator-cs.html) kod tizimida o'zbek, rus va ingliz tillaridagi 3 027 ta SEX LIS ko'rsatkichi bor. SEX LIS moslik holati [moslik holati ConceptMap](ConceptMap-public-health-lab-compliance-status-to-interpretation.html) bo'yicha `component.interpretation` ga o'tkaziladi. SEX LIS normativining standarti ("Standartlar") `component.referenceRange.text` da uzatiladi, chunki FHIR R5 da component da `method` yo'q.
 
 Misol: me'yordan past qoldiq xlor va me'yor doirasidagi nitratlar bilan [ichimlik suvi natijasi](Observation-example-public-health-lab-result-drinking-water.html).
 
 ### Bayonnomani tasdiqlash {#report}
 
-Bitta namunaning bayonnomasi - namuna natijasini `result` da ko'rsatadigan va sanitariya vrachining xulosasini `conclusion` da o'z ichiga olgan [Public Health Laboratory DiagnosticReport](StructureDefinition-public-health-lab-diagnosticreport.html). Vrach `resultsInterpreter` da ko'rsatiladi, `issued` esa tasdiqlangan vaqt. `code` dagi bayonnoma turi [Public health laboratory report types](ValueSet-public-health-lab-report-type-vs.html) dan olinadi: suv, tuproq va oziq-ovqat uchun UZ Core bayonnoma turlari, havo uchun [Public health laboratory report type](CodeSystem-public-health-lab-report-type-cs.html) kod tizimi. Bayonnoma, uning natijalari va `completed` holatidagi namuna olish dalolatnomasini bitta tranzaksiya Bundle da yuboring. Sanitariya vrachi tasdiqlagan bayonnoma SEX LIS da tuzatilmaydi.
+Bitta namunaning bayonnomasi - namuna natijasini ko'rsatadigan va sanitariya vrachining xulosasini o'z ichiga olgan [Public Health Laboratory DiagnosticReport](StructureDefinition-public-health-lab-diagnosticreport.html).
+
+| Qayd etiladigan ma'lumot | Qiymatlar to'plami yoki tizim | Misol | Element |
+| :--- | :--- | :--- | :--- |
+| Bayonnoma raqami | [NamingSystem](NamingSystem-sanitary-lab-report-number-system.html) | `B-2026-000247` | `identifier` |
+| Holat | [DiagnosticReportStatusVS](https://dhp.uz/fhir/core/ValueSet-diagnostic-report-status-vs.html) | `final` | `status` |
+| Laboratoriya kategoriyasi | [DiagnosticReportServiceCategoryVS](https://dhp.uz/fhir/core/ValueSet-diagnostic-report-service-category-vs.html) | `LAB` (belgilangan) | `category[dhpCategory]` |
+| Tadqiqot turi | [Public health research types](ValueSet-public-health-research-type-vs.html) | `SNOMED CT#11713004` (Water) | `category[researchType]` |
+| Bayonnoma turi | [Public health laboratory report types](ValueSet-public-health-lab-report-type-vs.html) | `lab-report-types-cs#lab-rep-132` (Ichimlik suvini tekshirish bo'yicha sonli bayonnoma) | `code`, jurnal shablonining nomi `code.text` da |
+| Namuna olish obyekti | - | "Toshkent shahar, Chilonzor tumani, 9-mavze, 12-uy" | `subject.display` |
+| Namuna olish dalolatnomasi, namuna va natija | - | [namuna olish dalolatnomasi](#sampling-act), [namuna](#samples) va [natija](#results) ga havolalar | `basedOn`, `specimen`, `result` |
+| Namuna qachon olingan | - | `2026-12-01T09:30:00+05:00` | `effectiveDateTime` |
+| Vrach bayonnomani qachon tasdiqlagan | - | `2026-12-02T17:30:00+05:00` | `issued` |
+| Laboratoriya | - | SEX laboratoriyasi | `performer` |
+| Sanitariya vrachi | - | kommunal gigiena bo'yicha sanitariya vrachi | `resultsInterpreter` |
+| Xulosa | matn | "Namuna qoldiq xlor bo'yicha O'z DSt 950:2011 talablariga mos emas: qoldiq xlor me'yordan past. Nitratlar me'yor doirasida." | `conclusion` |
+
+Suv, tuproq va oziq-ovqat uchun bayonnoma turlari UZ Core dan, havo uchun esa [Public health laboratory report type](CodeSystem-public-health-lab-report-type-cs.html) kod tizimidan olinadi. Bayonnoma, uning natijalari va `completed` holatidagi namuna olish dalolatnomasini bitta tranzaksiya Bundle da yuboring. Sanitariya vrachi tasdiqlagan bayonnoma SEX LIS da tuzatilmaydi.
 
 Misol: [ichimlik suvi bayonnomasi](DiagnosticReport-example-public-health-lab-diagnosticreport.html).
 
 ### Namunani rad etish {#rejection}
 
-Laboratoriya namunalarni qabul qilishda rad etganda, masalan namuna steril bo'lmagan idishda yetkazilgani uchun, namuna olish dalolatnomasi sababi `note` da ko'rsatilgan holda `revoked` ga, har bir namuna esa `unavailable` ga o'tkaziladi. Natijalar va bayonnoma yuborilmaydi. Bo'lim mudiri yoki sanitariya vrachi natijani rad etsa, u SEX LIS ichida laborantga qaytadi va DHP da hech narsa o'zgarmaydi.
+Laboratoriya namunalarni qabul qilishda rad etganda namuna olish dalolatnomasi va har bir namunaning holati o'zgaradi, natijalar va bayonnoma esa yuborilmaydi.
+
+| Qayd etiladigan ma'lumot | Qiymatlar to'plami yoki tizim | Misol | Element |
+| :--- | :--- | :--- | :--- |
+| Dalolatnoma holati | [ServiceRequestStatusVS](https://dhp.uz/fhir/core/ValueSet-service-request-status-vs.html) | `revoked` | `ServiceRequest.status` |
+| Rad etish sababi | matn | "Rad etildi: namuna steril bo'lmagan idishda yetkazildi." | `ServiceRequest.note` |
+| Namuna holati | [SpecimenStatusVS](https://dhp.uz/fhir/core/ValueSet-specimen-status-vs.html) | `unavailable` | `Specimen.status` |
+| Namuna izohi | matn | "Steril bo'lmagan idish." | `Specimen.note` |
+
+Bo'lim mudiri yoki sanitariya vrachi natijani rad etsa, u SEX LIS ichida laborantga qaytadi va DHP da hech narsa o'zgarmaydi.
 
 Misollar: [rad etilgan namuna olish dalolatnomasi](ServiceRequest-example-public-health-lab-servicerequest-revoked.html), [rad etilgan namuna](Specimen-example-public-health-lab-specimen-rejected.html).
 

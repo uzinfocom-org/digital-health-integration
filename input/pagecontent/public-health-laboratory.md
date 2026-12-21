@@ -47,6 +47,7 @@ The SES employee who takes the samples draws up a sampling act, a [Public Health
 | Act template | [Public health sampling act templates](ValueSet-public-health-sampling-act-template-vs.html) | `public-health-sampling-act-template-cs#sanact-0001-00001` (water sampling act) | `code` |
 | Laboratory department | [Public health laboratory departments](ValueSet-public-health-lab-department-vs.html) | `public-health-lab-department-cs#sanlab-0001-00001` (sanitary and hygiene laboratory) | `performerType` |
 | Payment type | UZ Core payment type | `payment-type-cs#paytype-0001-0001` (free) | `extension[paymentType]` |
+| Sampling object | - | "Toshkent shahar, Chilonzor tumani, 9-mavze, 12-uy" | `subject.display` |
 | When the samples were taken | - | `2026-12-01T09:30:00+05:00` | `occurrenceDateTime` |
 | Who took them | - | public health doctor assistant | `requester` |
 | Laboratory and technician | - | SES laboratory, then the technician assigned on receipt | `performer` |
@@ -56,27 +57,88 @@ Example: [drinking water sampling act](ServiceRequest-example-public-health-lab-
 
 ### Taking and receiving the samples {#samples}
 
-Each sample is a [Public Health Laboratory Specimen](StructureDefinition-public-health-lab-specimen.html) listed in the act's `specimen` and pointing back to it in `request`. The sample number is the QR code on the container, under the [public health sample number](NamingSystem-sanitary-sample-number-system.html) system. The sample name in `type` comes from [Substance names](ValueSet-substance-names-vs.html): a SNOMED CT substance where one fits, otherwise a national [Substance name](CodeSystem-substance-names-cs.html) code, with the LIS SES name in `type.text`. When the laboratory receives the sample, it adds its registration number in `accessionIdentifier`, under the [public health laboratory accession number](NamingSystem-sanitary-lab-accession-number-system.html) system, and the time in `receivedTime`.
+Each sample is a [Public Health Laboratory Specimen](StructureDefinition-public-health-lab-specimen.html) listed in the act's `specimen` and pointing back to it in `request`. When the laboratory receives the sample, it adds its registration number and the time of receipt.
+
+| Information to record | Value set or system | Example | Stored in |
+| :--- | :--- | :--- | :--- |
+| Sample number (QR code) | [NamingSystem](NamingSystem-sanitary-sample-number-system.html) | `247-1` | `identifier` |
+| Status | [SpecimenStatusVS](https://dhp.uz/fhir/core/ValueSet-specimen-status-vs.html) | `available` | `status` |
+| Sample name | [Substance names](ValueSet-substance-names-vs.html) | `substance-names-cs#sbnam-0031-00001` (Water supply network (consumer tap)) | `type`, with the LIS SES name in `type.text` |
+| Sampling object | - | "Toshkent shahar, Chilonzor tumani, 9-mavze, 12-uy" | `subject.display` |
+| Sampling act | - | reference to the [sampling act](#sampling-act) | `request` |
+| Who took the sample | - | public health doctor assistant | `collection.collector` |
+| When it was taken | - | `2026-12-01T09:30:00+05:00` | `collection.collectedDateTime` |
+| Quantity | - | `1 L` | `collection.quantity` |
+| Laboratory registration number | [NamingSystem](NamingSystem-sanitary-lab-accession-number-system.html) | `26` | `accessionIdentifier` |
+| When the laboratory received it | - | `2026-12-01T11:10:00+05:00` | `receivedTime` |
+| Delivery and storage conditions | text | "Steril shisha idishda, +4 °C da saqlangan holda yetkazildi." | `note` |
+
+The sample name is a SNOMED CT substance where one fits, otherwise a national [Substance name](CodeSystem-substance-names-cs.html) code.
 
 Example: [drinking water sample](Specimen-example-public-health-lab-specimen.html).
 
 ### Recording the sample result {#results}
 
-The result of one sample is a [Public Health Laboratory Result Observation](StructureDefinition-public-health-lab-result-observation.html), and each indicator measured in the sample is one of its `component`s. The indicator in `component.code` comes from the [Public health laboratory indicator](CodeSystem-public-health-lab-indicator-cs.html) code system, with 3,027 LIS SES indicators in Uzbek, Russian and English. A second category gives the research type from [Public health research types](ValueSet-public-health-research-type-vs.html): food, air, soil or water. The indicator result is a Quantity, or a string for organoleptic results such as smell or colour; when it is missing or invalid, `component.dataAbsentReason` is `not-performed`. The norm goes in `component.referenceRange`, with the standard from the LIS SES norm ("Standartlar") in `component.referenceRange.text`: a component has no `method` in FHIR R5.
+The result of one sample is a [Public Health Laboratory Result Observation](StructureDefinition-public-health-lab-result-observation.html), and each indicator measured in the sample is one of its `component`s.
 
-The LIS SES compliance status of each indicator is sent as `component.interpretation`, mapped with the [compliance status ConceptMap](ConceptMap-public-health-lab-compliance-status-to-interpretation.html): `COMPLIANT` → `N`, `BELOW` → `L`, `ABOVE` → `H`, `NON_COMPLIANT` → `A`, `UNCERTAIN` → `IND`, and no interpretation for `UNKNOWN` or `NOT_APPLICABLE`.
+| Information to record | Value set or system | Example | Stored in |
+| :--- | :--- | :--- | :--- |
+| Result ID | [NamingSystem](NamingSystem-sanitary-lab-result-number-system.html) | `R-2026-000247-1` | `identifier` |
+| Status | [ObservationStatusVS](https://dhp.uz/fhir/core/ValueSet-observation-status-vs.html) | `final` | `status` |
+| Laboratory category | [ObservationCategoryVS](https://dhp.uz/fhir/core/ValueSet-observation-category-vs.html) | `observation-category#laboratory` (fixed) | `category[dhpCategory]` |
+| Research type | [Public health research types](ValueSet-public-health-research-type-vs.html) | `SNOMED CT#11713004` (Water) | `category[researchType]` |
+| Examination | - | "Suvni tekshirish: Suv ta'minoti tarmog'i (iste'molchi krani)" | `code.text` |
+| Sampling object | - | "Toshkent shahar, Chilonzor tumani, 9-mavze, 12-uy" | `subject.display` |
+| Sampling act and sample | - | references to the [sampling act](#sampling-act) and the [sample](#samples) | `basedOn`, `specimen` |
+| When the sample was taken | - | `2026-12-01T09:30:00+05:00` | `effectiveDateTime` |
+| When the result was confirmed | - | `2026-12-02T16:00:00+05:00` | `issued` |
+| Laboratory and technician | - | SES laboratory and laboratory technician | `performer` |
+| Indicator | [Public health laboratory indicators](ValueSet-public-health-lab-indicator-vs.html) | `public-health-lab-indicator-cs#sanind-0001-00413` (Residual chlorine) | `component.code`, with the LIS SES name in `component.code.text` |
+| Indicator result | - | `0.2 mg/l` | `component.valueQuantity`, or `component.valueString` for organoleptic results such as smell or colour |
+| Compliance with the norm | [ObservationInterpretationVS](https://dhp.uz/fhir/core/ValueSet-observation-interpretation-vs.html) | `L` (Low) | `component.interpretation` |
+| Missing or invalid result | [DataAbsentReasonVS](https://dhp.uz/fhir/core/ValueSet-data-absent-reason-vs.html) | `not-performed` | `component.dataAbsentReason` |
+| Norm | - | `0.3` to `0.5 mg/l` | `component.referenceRange.low`, `component.referenceRange.high` |
+| Standard | text | "GOST 18190-72" | `component.referenceRange.text` |
+
+The [Public health laboratory indicator](CodeSystem-public-health-lab-indicator-cs.html) code system holds the 3,027 LIS SES indicators in Uzbek, Russian and English. The LIS SES compliance status is converted to `component.interpretation` with the [compliance status ConceptMap](ConceptMap-public-health-lab-compliance-status-to-interpretation.html). The standard from the LIS SES norm ("Standartlar") goes in `component.referenceRange.text`, since a component has no `method` in FHIR R5.
 
 Example: [drinking water result](Observation-example-public-health-lab-result-drinking-water.html) with residual chlorine below the norm and nitrates within it.
 
 ### Confirming the report {#report}
 
-The report of one sample is a [Public Health Laboratory DiagnosticReport](StructureDefinition-public-health-lab-diagnosticreport.html) that lists the sample result in `result` and carries the public health doctor's `conclusion`. The doctor is the `resultsInterpreter`, and `issued` is when they confirmed it. The report type in `code` comes from [Public health laboratory report types](ValueSet-public-health-lab-report-type-vs.html): UZ Core report types for water, soil and food, and the [Public health laboratory report type](CodeSystem-public-health-lab-report-type-cs.html) code system for air. Send the report, its results and the sampling act set to `completed` together in a transaction Bundle. A report the public health doctor has confirmed is not corrected in the LIS SES.
+The report of one sample is a [Public Health Laboratory DiagnosticReport](StructureDefinition-public-health-lab-diagnosticreport.html) that lists the sample result and carries the public health doctor's conclusion.
+
+| Information to record | Value set or system | Example | Stored in |
+| :--- | :--- | :--- | :--- |
+| Report number | [NamingSystem](NamingSystem-sanitary-lab-report-number-system.html) | `B-2026-000247` | `identifier` |
+| Status | [DiagnosticReportStatusVS](https://dhp.uz/fhir/core/ValueSet-diagnostic-report-status-vs.html) | `final` | `status` |
+| Laboratory category | [DiagnosticReportServiceCategoryVS](https://dhp.uz/fhir/core/ValueSet-diagnostic-report-service-category-vs.html) | `LAB` (fixed) | `category[dhpCategory]` |
+| Research type | [Public health research types](ValueSet-public-health-research-type-vs.html) | `SNOMED CT#11713004` (Water) | `category[researchType]` |
+| Report type | [Public health laboratory report types](ValueSet-public-health-lab-report-type-vs.html) | `lab-report-types-cs#lab-rep-132` (Numerical Protocol for Drinking Water Testing) | `code`, with the journal template name in `code.text` |
+| Sampling object | - | "Toshkent shahar, Chilonzor tumani, 9-mavze, 12-uy" | `subject.display` |
+| Sampling act, sample and result | - | references to the [sampling act](#sampling-act), the [sample](#samples) and the [result](#results) | `basedOn`, `specimen`, `result` |
+| When the sample was taken | - | `2026-12-01T09:30:00+05:00` | `effectiveDateTime` |
+| When the doctor confirmed the report | - | `2026-12-02T17:30:00+05:00` | `issued` |
+| Laboratory | - | SES laboratory | `performer` |
+| Public health doctor | - | public health doctor for communal hygiene | `resultsInterpreter` |
+| Conclusion | text | "Namuna qoldiq xlor bo'yicha O'z DSt 950:2011 talablariga mos emas: qoldiq xlor me'yordan past. Nitratlar me'yor doirasida." | `conclusion` |
+
+Report types for water, soil and food come from UZ Core, and air from the [Public health laboratory report type](CodeSystem-public-health-lab-report-type-cs.html) code system. Send the report, its results and the sampling act set to `completed` together in a transaction Bundle. A report the public health doctor has confirmed is not corrected in the LIS SES.
 
 Example: [drinking water report](DiagnosticReport-example-public-health-lab-diagnosticreport.html).
 
 ### Rejecting a sample {#rejection}
 
-When the laboratory rejects the samples on receipt, for example because a sample arrived in a non-sterile container, the sampling act is set to `revoked` with the reason in `note`, and each sample is set to `unavailable`. No results or report are sent. When the head of department or the public health doctor rejects a result, it goes back to the laboratory technician inside the LIS SES and nothing changes in DHP.
+When the laboratory rejects the samples on receipt, the sampling act and each sample change status, and no results or report are sent.
+
+| Information to record | Value set or system | Example | Stored in |
+| :--- | :--- | :--- | :--- |
+| Act status | [ServiceRequestStatusVS](https://dhp.uz/fhir/core/ValueSet-service-request-status-vs.html) | `revoked` | `ServiceRequest.status` |
+| Rejection reason | text | "Rad etildi: namuna steril bo'lmagan idishda yetkazildi." | `ServiceRequest.note` |
+| Sample status | [SpecimenStatusVS](https://dhp.uz/fhir/core/ValueSet-specimen-status-vs.html) | `unavailable` | `Specimen.status` |
+| Sample note | text | "Steril bo'lmagan idish." | `Specimen.note` |
+
+When the head of department or the public health doctor rejects a result, it goes back to the laboratory technician inside the LIS SES and nothing changes in DHP.
 
 Examples: [rejected sampling act](ServiceRequest-example-public-health-lab-servicerequest-revoked.html), [rejected sample](Specimen-example-public-health-lab-specimen-rejected.html).
 
