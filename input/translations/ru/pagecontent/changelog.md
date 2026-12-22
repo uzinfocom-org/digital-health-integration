@@ -8,6 +8,8 @@
 
 [Substance names](ValueSet-substance-names-vs.html) задаёт тип пробы в `Specimen.type`. Он объединяет вещества SNOMED CT с [переводами](CodeSystem-substance-names-snomed-cs.html) на узбекский и русский языки и национальные коды [Substance name](CodeSystem-substance-names-cs.html).
 
+Новое внутреннее расширение [Eligibility Part Revision](StructureDefinition-eligibility-part-revision.html): сервис льготной госпитализации DHP ставит его на собранные им ресурсы, по одной метке на каждую часть исходных данных, чтобы документ формы 066 собирался только из актуальных ресурсов. Другим системам не нужно его ставить, и его можно не учитывать.
+
 ### Версия 0.15.0
 
 #### Добавлено

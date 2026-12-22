@@ -8,6 +8,8 @@
 
 [Substance names](ValueSet-substance-names-vs.html) `Specimen.type` dagi namuna turini belgilaydi. U o'zbek va rus tillariga [tarjimalari](CodeSystem-substance-names-snomed-cs.html) bilan SNOMED CT moddalarini va milliy [Substance name](CodeSystem-substance-names-cs.html) kodlarini birlashtiradi.
 
+Yangi ichki [Eligibility Part Revision](StructureDefinition-eligibility-part-revision.html) kengaytmasi qo'shildi: DHP imtiyozli gospitalizatsiya servisi uni o'zi yig'gan resurslarga har bir manba ma'lumotlar qismi uchun bitta belgi sifatida qo'yadi, shunda 066-shakl hujjati faqat dolzarb resurslardan yig'iladi. Boshqa tizimlar uni qo'ymasligi kerak va uni e'tiborsiz qoldirishi mumkin.
+
 ### Versiya 0.15.0
 
 #### Qo'shildi
