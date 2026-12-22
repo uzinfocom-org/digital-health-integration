@@ -33,6 +33,8 @@ Use the version received from the server in `If-Match` when updating. See the [C
 
 ### Related
 
+<!-- CORE-RELEASE #227 -->
+
 - [UZ Core Specimen](https://dhp.uz/fhir/core/en/StructureDefinition-uz-core-specimen.html) &middot; [UZ Core Location](https://dhp.uz/fhir/core/en/StructureDefinition-uz-core-location.html)
 - [Public Health Laboratory ServiceRequest](StructureDefinition-public-health-lab-servicerequest.html) &middot; [Public Health Laboratory Result Observation](StructureDefinition-public-health-lab-result-observation.html) &middot; [Public Health Laboratory DiagnosticReport](StructureDefinition-public-health-lab-diagnosticreport.html)
 - [Substance names](ValueSet-substance-names-vs.html) &middot; [Public health sample number](NamingSystem-sanitary-sample-number-system.html) &middot; [Public health laboratory accession number](NamingSystem-sanitary-lab-accession-number-system.html)

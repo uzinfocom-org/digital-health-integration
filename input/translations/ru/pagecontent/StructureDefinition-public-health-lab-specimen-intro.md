@@ -24,6 +24,8 @@ Public Health Laboratory Specimen - это одна проба воды, воз�
 
 #### Наименьшая проба
 
+<!-- CORE-RELEASE #227 -->
+
 Номер пробы, QR-код на ёмкости, передаётся в фиксированной системе [номера пробы](NamingSystem-sanitary-sample-number-system.html):
 
 ```json

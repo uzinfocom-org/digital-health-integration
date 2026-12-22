@@ -61,6 +61,8 @@ Misol: [ichimlik suvidan namuna olish dalolatnomasi](ServiceRequest-example-publ
 
 Har bir namuna - dalolatnomaning `specimen` elementida ko'rsatilgan va `request` da unga havola qiluvchi [Public Health Laboratory Specimen](StructureDefinition-public-health-lab-specimen.html). Namunani qabul qilganda laboratoriya o'z ro'yxatga olish raqamini va qabul qilingan vaqtni qo'shadi.
 
+<!-- CORE-RELEASE #227 -->
+
 | Qayd etiladigan ma'lumot | Qiymatlar to'plami yoki tizim | Misol | Element |
 | :--- | :--- | :--- | :--- |
 | Namuna raqami (QR kod) | [NamingSystem](NamingSystem-sanitary-sample-number-system.html) | `247-1` | `identifier` |
@@ -145,6 +147,8 @@ Bo'lim mudiri yoki sanitariya vrachi natijani rad etsa, u SEX LIS ichida laboran
 Misollar: [rad etilgan namuna olish dalolatnomasi](ServiceRequest-example-public-health-lab-servicerequest-revoked.html), [rad etilgan namuna](Specimen-example-public-health-lab-specimen-rejected.html).
 
 ### Identifikatorlar {#identifiers}
+
+<!-- CORE-RELEASE #227 -->
 
 | Raqam | NamingSystem | Element |
 | :--- | :--- | :--- |

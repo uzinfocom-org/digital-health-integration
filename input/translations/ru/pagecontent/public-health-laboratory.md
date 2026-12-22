@@ -61,6 +61,8 @@ graph LR
 
 Каждая проба - это [Public Health Laboratory Specimen](StructureDefinition-public-health-lab-specimen.html), указанный в `specimen` акта и ссылающийся на него в `request`. При приёме пробы лаборатория добавляет свой регистрационный номер и время приёма.
 
+<!-- CORE-RELEASE #227 -->
+
 | Информация | Набор значений или система | Пример | Элемент |
 | :--- | :--- | :--- | :--- |
 | Номер пробы (QR-код) | [NamingSystem](NamingSystem-sanitary-sample-number-system.html) | `247-1` | `identifier` |
@@ -145,6 +147,8 @@ graph LR
 Примеры: [отклонённый акт отбора проб](ServiceRequest-example-public-health-lab-servicerequest-revoked.html), [отклонённая проба](Specimen-example-public-health-lab-specimen-rejected.html).
 
 ### Идентификаторы {#identifiers}
+
+<!-- CORE-RELEASE #227 -->
 
 | Номер | NamingSystem | Элемент |
 | :--- | :--- | :--- |

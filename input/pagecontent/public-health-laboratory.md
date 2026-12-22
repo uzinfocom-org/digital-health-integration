@@ -59,6 +59,8 @@ Example: [drinking water sampling act](ServiceRequest-example-public-health-lab-
 
 Each sample is a [Public Health Laboratory Specimen](StructureDefinition-public-health-lab-specimen.html) listed in the act's `specimen` and pointing back to it in `request`. When the laboratory receives the sample, it adds its registration number and the time of receipt.
 
+<!-- CORE-RELEASE #227 -->
+
 | Information to record | Value set or system | Example | Stored in |
 | :--- | :--- | :--- | :--- |
 | Sample number (QR code) | [NamingSystem](NamingSystem-sanitary-sample-number-system.html) | `247-1` | `identifier` |
@@ -143,6 +145,8 @@ When the head of department or the public health doctor rejects a result, it goe
 Examples: [rejected sampling act](ServiceRequest-example-public-health-lab-servicerequest-revoked.html), [rejected sample](Specimen-example-public-health-lab-specimen-rejected.html).
 
 ### Identifiers {#identifiers}
+
+<!-- CORE-RELEASE #227 -->
 
 | Number | NamingSystem | Stored in |
 | :--- | :--- | :--- |

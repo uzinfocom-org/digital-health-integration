@@ -24,6 +24,8 @@ To'liq namunaviy nusxalar - [ichimlik suvi namunasi](Specimen-example-public-hea
 
 #### Eng kichik namuna
 
+<!-- CORE-RELEASE #227 -->
+
 Namuna raqami, idishdagi QR kod, qat'iy belgilangan [namuna raqami](NamingSystem-sanitary-sample-number-system.html) tizimida uzatiladi:
 
 ```json

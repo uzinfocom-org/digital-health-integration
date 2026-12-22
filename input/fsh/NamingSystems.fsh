@@ -460,6 +460,7 @@ Usage: #definition
 * uniqueId[=].value = "https://dhp.uz/fhir/core/sid/doc/uz/sanitary-sampling-act"
 * uniqueId[=].preferred = true
 
+// CORE-RELEASE #227: remove once UZ Core releases uzb-sanitary-sample-number
 Instance: sanitary-sample-number-system
 InstanceOf: NamingSystem
 Description: "Identifier system for public health laboratory sample numbers in Uzbekistan"
