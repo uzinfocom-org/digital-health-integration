@@ -418,12 +418,6 @@ Description: "Indicators (components) that the LIS SES laboratories measure in w
   * ^designation[+].language = #en
   * ^designation[=].value = "Lead"
 
-* #sanind-0001-00070 "Nitratlar"
-  * ^designation[0].language = #ru
-  * ^designation[=].value = "Нитраты"
-  * ^designation[+].language = #en
-  * ^designation[=].value = "Nitrates"
-
 * #sanind-0001-00071 "Kadmiy (Cd)"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Кадмий (Cd)"
@@ -2014,60 +2008,6 @@ Description: "Indicators (components) that the LIS SES laboratories measure in w
   * ^designation[+].language = #en
   * ^designation[=].value = "Echinococcosis"
 
-* #sanind-0001-00336 "31,5"
-  * ^designation[0].language = #ru
-  * ^designation[=].value = "31,5"
-  * ^designation[+].language = #en
-  * ^designation[=].value = "31,5"
-
-* #sanind-0001-00337 "63"
-  * ^designation[0].language = #ru
-  * ^designation[=].value = "63"
-  * ^designation[+].language = #en
-  * ^designation[=].value = "63"
-
-* #sanind-0001-00338 "125"
-  * ^designation[0].language = #ru
-  * ^designation[=].value = "125"
-  * ^designation[+].language = #en
-  * ^designation[=].value = "125"
-
-* #sanind-0001-00339 "250"
-  * ^designation[0].language = #ru
-  * ^designation[=].value = "250"
-  * ^designation[+].language = #en
-  * ^designation[=].value = "250"
-
-* #sanind-0001-00340 "500"
-  * ^designation[0].language = #ru
-  * ^designation[=].value = "500"
-  * ^designation[+].language = #en
-  * ^designation[=].value = "500"
-
-* #sanind-0001-00341 "1000"
-  * ^designation[0].language = #ru
-  * ^designation[=].value = "1000"
-  * ^designation[+].language = #en
-  * ^designation[=].value = "1000"
-
-* #sanind-0001-00342 "2000"
-  * ^designation[0].language = #ru
-  * ^designation[=].value = "2000"
-  * ^designation[+].language = #en
-  * ^designation[=].value = "2000"
-
-* #sanind-0001-00343 "4000"
-  * ^designation[0].language = #ru
-  * ^designation[=].value = "4000"
-  * ^designation[+].language = #en
-  * ^designation[=].value = "4000"
-
-* #sanind-0001-00344 "8000"
-  * ^designation[0].language = #ru
-  * ^designation[=].value = "8000"
-  * ^designation[+].language = #en
-  * ^designation[=].value = "8000"
-
 * #sanind-0001-00345 "Tovush darajalari, LA va tovushning ekvivalent darajalari, LA ekv., dBA"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Уровни звука, LA и эквивалентные уровни звука, LA экв., дБА"
@@ -2133,36 +2073,6 @@ Description: "Indicators (components) that the LIS SES laboratories measure in w
   * ^designation[=].value = "Эквивалентные корректированные значения виброскорости или виброускорения и их логарифмические уровни"
   * ^designation[+].language = #en
   * ^designation[=].value = "Equivalent corrected values of vibration velocity or vibration acceleration and their logarithmic levels"
-
-* #sanind-0001-00356 "2"
-  * ^designation[0].language = #ru
-  * ^designation[=].value = "2"
-  * ^designation[+].language = #en
-  * ^designation[=].value = "2"
-
-* #sanind-0001-00357 "4"
-  * ^designation[0].language = #ru
-  * ^designation[=].value = "4"
-  * ^designation[+].language = #en
-  * ^designation[=].value = "4"
-
-* #sanind-0001-00358 "8"
-  * ^designation[0].language = #ru
-  * ^designation[=].value = "8"
-  * ^designation[+].language = #en
-  * ^designation[=].value = "8"
-
-* #sanind-0001-00359 "16"
-  * ^designation[0].language = #ru
-  * ^designation[=].value = "16"
-  * ^designation[+].language = #en
-  * ^designation[=].value = "16"
-
-* #sanind-0001-00360 "1"
-  * ^designation[0].language = #ru
-  * ^designation[=].value = "1"
-  * ^designation[+].language = #en
-  * ^designation[=].value = "1"
 
 * #sanind-0001-00361 "Tabiiy yoritish. Yon tomondan yoritishda. TYO‘K, %"
   * ^designation[0].language = #ru
@@ -2560,18 +2470,6 @@ Description: "Indicators (components) that the LIS SES laboratories measure in w
   * ^designation[+].language = #en
   * ^designation[=].value = "Electric field component (kV/m)"
 
-* #sanind-0001-00427 "Elektr bo‘yicha tashkil etuvchisi, kV/m"
-  * ^designation[0].language = #ru
-  * ^designation[=].value = "Электрическая составляющая. кВ/м"
-  * ^designation[+].language = #en
-  * ^designation[=].value = "Electric field component. kV/m"
-
-* #sanind-0001-00428 "Elektr bo‘yicha tashkil etuvchisi, kV/m"
-  * ^designation[0].language = #ru
-  * ^designation[=].value = "Электрическая составляющая, кВ/м"
-  * ^designation[+].language = #en
-  * ^designation[=].value = "Electric field component, kV/m"
-
 * #sanind-0001-00429 "Magnit bo‘yicha tashkil etuvchisi, A/m"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Магнитная составляющая, А/м"
@@ -2592,7 +2490,7 @@ Description: "Indicators (components) that the LIS SES laboratories measure in w
 
 * #sanind-0001-00432 "Ammiak (Azot gidridi)"
   * ^designation[0].language = #ru
-  * ^designation[=].value = "Аммиак (Азот гидриди)"
+  * ^designation[=].value = "Аммиак (гидрид азота)"
   * ^designation[+].language = #en
   * ^designation[=].value = "Ammonia (nitrogen hydride)"
 
@@ -2692,12 +2590,6 @@ Description: "Indicators (components) that the LIS SES laboratories measure in w
   * ^designation[+].language = #en
   * ^designation[=].value = "Nitrogen(II) oxide (nitrogen monoxide)"
 
-* #sanind-0001-00449 "Ammiak (azot gidridi)"
-  * ^designation[0].language = #ru
-  * ^designation[=].value = "Аммиак (гидрид азота)"
-  * ^designation[+].language = #en
-  * ^designation[=].value = "Ammonia (hydride of nitrogen)"
-
 * #sanind-0001-00450 "Azot kislotasi (HNO₃ molekulasi bo‘yicha)"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Азотная кислота (по молекуле HNO₃)"
@@ -2758,7 +2650,7 @@ Description: "Indicators (components) that the LIS SES laboratories measure in w
   * ^designation[+].language = #en
   * ^designation[=].value = "Naphthalene (naphthene)"
 
-* #sanind-0001-00460 "o‘rg‘oshin va uning noorganik birikmalari /qo‘rg‘oshin bo‘yicha/ (qo‘rg‘oshin)"
+* #sanind-0001-00460 "Qo'rg'oshin va uning noorganik birikmalari (qo'rg'oshin bo'yicha)"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Свинец и его неорганические соединения /по свинцу/ (свинец)"
   * ^designation[+].language = #en
@@ -2811,12 +2703,6 @@ Description: "Indicators (components) that the LIS SES laboratories measure in w
   * ^designation[=].value = "Этилацетат (этиловый эфир уксусной кислоты)"
   * ^designation[+].language = #en
   * ^designation[=].value = "Ethyl acetate (ethyl ester of acetic acid)"
-
-* #sanind-0001-00469 "Benz(a)piren"
-  * ^designation[0].language = #ru
-  * ^designation[=].value = "Бенз(а)пирен"
-  * ^designation[+].language = #en
-  * ^designation[=].value = "Benz(a)pyrene"
 
 * #sanind-0001-00470 "Asetaldegid"
   * ^designation[0].language = #ru
@@ -2874,7 +2760,7 @@ Description: "Indicators (components) that the LIS SES laboratories measure in w
 
 * #sanind-0001-00479 "Etilbenzol"
   * ^designation[0].language = #ru
-  * ^designation[=].value = "этилбензол"
+  * ^designation[=].value = "Этилбензол"
   * ^designation[+].language = #en
   * ^designation[=].value = "Ethylbenzene"
 
@@ -14092,12 +13978,6 @@ Description: "Indicators (components) that the LIS SES laboratories measure in w
   * ^designation[+].language = #en
   * ^designation[=].value = "Saharol"
 
-* #sanind-0001-02349 "Qo'rg'oshin va uning noorganik birikmalari (qo'rg'oshin bo'yicha)"
-  * ^designation[0].language = #ru
-  * ^designation[=].value = "Свинец и его неорганические соединения (по свинцу)"
-  * ^designation[+].language = #en
-  * ^designation[=].value = "Lead and its inorganic compounds (as lead)"
-
 * #sanind-0001-02350 "Qo'rg'oshin, zirkoniy, titan trioksid (qo'rg'oshin bo'yicha)"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Свинец цирконий титан триоксид (по свинцу)"
@@ -17680,12 +17560,6 @@ Description: "Indicators (components) that the LIS SES laboratories measure in w
   * ^designation[+].language = #en
   * ^designation[=].value = "Ethyl 4-aminobenzoate+"
 
-* #sanind-0001-02947 "Etilbenzol"
-  * ^designation[0].language = #ru
-  * ^designation[=].value = "Этилбензол"
-  * ^designation[+].language = #en
-  * ^designation[=].value = "Ethylbenzene"
-
 * #sanind-0001-02948 "Etil-N-butil-N-asetil-3-aminopropionat (IR3535 repellent)"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Этил-N-бутил-N-ацетил-3-аминопропионат (репеллент IR3535)"
@@ -17757,12 +17631,6 @@ Description: "Indicators (components) that the LIS SES laboratories measure in w
   * ^designation[=].value = "Этил-(1R-Е)-2,2-диметил-3-(2-метилпроп-1-енил) циклопропан-1-карбонат"
   * ^designation[+].language = #en
   * ^designation[=].value = "Ethyl (1R-E)-2,2-dimethyl-3-(2-methylprop-1-enyl)cyclopropane-1-carboxylate"
-
-* #sanind-0001-02960 "Qo'rg'oshin"
-  * ^designation[0].language = #ru
-  * ^designation[=].value = "Свинец (Pb)"
-  * ^designation[+].language = #en
-  * ^designation[=].value = "Lead (Pb)"
 
 * #sanind-0001-02961 "Etil-3,3-dimetil-4,6,6-trixlorgeks-5-enoat"
   * ^designation[0].language = #ru

@@ -30,7 +30,7 @@ PUT [base]/Observation/[id]
 If-Match: W/"2"
 ```
 
-Use the version received from the server in `If-Match` when updating. See the [CapabilityStatement](https://dhp.uz/fhir/core/en/CapabilityStatement-DHPCapabilityStatement.html#Observation1-9) for the full list of supported search parameters.
+Use the version received from the server in `If-Match` when updating. See the [CapabilityStatement](https://dhp.uz/fhir/core/en/CapabilityStatement-DHPCapabilityStatement.html#Observation1-40) for the full list of supported search parameters.
 
 ### Related
 

@@ -29,7 +29,7 @@ Bayonnoma raqami qat'iy belgilangan [sanitariya laboratoriyasi bayonnoma raqami]
 {
   "resourceType": "DiagnosticReport",
   "meta": { "profile": ["https://dhp.uz/fhir/integrations/StructureDefinition/public-health-lab-diagnosticreport"] },
-  "identifier": [ { "system": "https://dhp.uz/fhir/core/sid/doc/uz/sanitary-lab-report", "value": "B-2026-000247" } ],
+  "identifier": [ { "system": "https://dhp.uz/fhir/core/sid/doc/uz/sanitary-lab-report", "value": "247-26" } ],
   "basedOn": [ { "reference": "ServiceRequest/[id]" } ],
   "status": "final",
   "category": [
@@ -49,7 +49,7 @@ Bayonnoma raqami qat'iy belgilangan [sanitariya laboratoriyasi bayonnoma raqami]
 }
 ```
 
-Suv, tuproq va oziq-ovqat bayonnomalari UZ Core bayonnoma turlaridan, havo bayonnomasi esa [Public health laboratory report type](CodeSystem-public-health-lab-report-type-cs.html) kod tizimidan foydalanadi.
+Suv, havo, tuproq va oziq-ovqat bayonnomalari UZ Core [laboratoriya hisobotlari turlari](https://dhp.uz/fhir/core/uz/CodeSystem-lab-report-types-cs.html) dan foydalanadi; havo bayonnomasi - `lab-rep-152`.
 
 #### Xulosali ichimlik suvi bayonnomasi
 
@@ -58,7 +58,7 @@ Suv, tuproq va oziq-ovqat bayonnomalari UZ Core bayonnoma turlaridan, havo bayon
   "resourceType": "DiagnosticReport",
   "meta": { "profile": ["https://dhp.uz/fhir/integrations/StructureDefinition/public-health-lab-diagnosticreport"] },
   "language": "uz",
-  "identifier": [ { "system": "https://dhp.uz/fhir/core/sid/doc/uz/sanitary-lab-report", "value": "B-2026-000247" } ],
+  "identifier": [ { "system": "https://dhp.uz/fhir/core/sid/doc/uz/sanitary-lab-report", "value": "247-26" } ],
   "basedOn": [ { "reference": "ServiceRequest/example-public-health-lab-servicerequest" } ],
   "status": "final",
   "category": [
@@ -82,10 +82,18 @@ Suv, tuproq va oziq-ovqat bayonnomalari UZ Core bayonnoma turlaridan, havo bayon
   "result": [
     { "reference": "Observation/example-public-health-lab-result-drinking-water" }
   ],
-  "conclusion": "Namuna qoldiq xlor bo'yicha O'z DSt 950:2011 talablariga mos emas: qoldiq xlor me'yordan past. Nitratlar me'yor doirasida."
+  "conclusion": "Qoldiq xlor me'yordan past, O'z DSt 950:2011 ga mos emas. Nitrat me'yorda."
 }
 ```
 
 Bayonnoma, uning natijalari va yangilangan namuna olish dalolatnomasini bitta tranzaksiya Bundle da yuboring va sanitariya vrachi bayonnomani tasdiqlagandan keyin namuna olish dalolatnomasini `completed` ga o'rnating.
+
+#### Identifikator slaysi {#identifier-slices}
+
+Identifikator o'zining `system` URI si bo'yicha tanlanadi, shuning uchun u aniq mos kelishi shart:
+
+| Slays | Identifikator | `system` | Misol |
+|---|---|---|---|
+| `reportNumber` | Bayonnoma raqami | `https://dhp.uz/fhir/core/sid/doc/uz/sanitary-lab-report` | `247-26` |
 
 [Tez boshlash](#quick-start) bo'limiga qarang.

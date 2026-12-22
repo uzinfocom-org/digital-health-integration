@@ -32,15 +32,21 @@ Public Health Laboratory ServiceRequest - это акт отбора проб Л
 {
   "resourceType": "ServiceRequest",
   "meta": { "profile": ["https://dhp.uz/fhir/integrations/StructureDefinition/public-health-lab-servicerequest"] },
-  "identifier": [ { "system": "https://dhp.uz/fhir/core/sid/doc/uz/sanitary-sampling-act", "value": "SA-2026-000247" } ],
+  "identifier": [ { "system": "https://dhp.uz/fhir/core/sid/doc/uz/sanitary-sampling-act", "value": "247" } ],
   "status": "active",
   "intent": "order",
   "category": [
     { "coding": [ { "system": "http://snomed.info/sct", "code": "108252007" } ] },
-    { "coding": [ { "system": "https://terminology.dhp.uz/fhir/integrations/CodeSystem/public-health-inspection-type-cs", "code": "sanins-0001-00001", "display": "Suvni tekshirish" } ] }
+    { "coding": [ {
+      "system": "https://terminology.dhp.uz/fhir/integrations/CodeSystem/public-health-inspection-type-cs",
+      "code": "sanins-0001-00001", "display": "Suvni tekshirish"
+    } ] }
   ],
   "code": { "concept": {
-    "coding": [ { "system": "https://terminology.dhp.uz/fhir/integrations/CodeSystem/public-health-sampling-act-template-cs", "code": "sanact-0001-00001", "display": "Suvdan namuna olish dalolatnomasi" } ],
+    "coding": [ {
+      "system": "https://terminology.dhp.uz/fhir/core/CodeSystem/lab-report-types-cs",
+      "code": "lab-rep-116", "display": "Suv namunasini olish dalolatnomasi"
+    } ],
     "text": "Suvdan namuna olish dalolatnomasi"
   } },
   "subject": { "display": "[адрес объекта]" },
@@ -51,7 +57,7 @@ Public Health Laboratory ServiceRequest - это акт отбора проб Л
 }
 ```
 
-ЛИС СЭС предлагает только шаблоны актов выбранного вида проверки; какие именно, показывает свойство `inspectionType` кодовой системы [Public health sampling act template](CodeSystem-public-health-sampling-act-template-cs.html).
+ЛИС СЭС предлагает только шаблоны актов выбранного вида проверки. Акты - это [виды лабораторных отчётов](https://dhp.uz/fhir/core/ru/CodeSystem-lab-report-types-cs.html) UZ Core: `lab-rep-116` и `lab-rep-117` для воды и пищевых продуктов, `lab-rep-153`, `lab-rep-154` и `lab-rep-155` для воздуха, микроклимата и почвы.
 
 #### Акт отбора проб питьевой воды
 
@@ -69,16 +75,22 @@ Public Health Laboratory ServiceRequest - это акт отбора проб Л
       "code": "paytype-0001-0001", "display": "Bepul"
     } ] }
   } ],
-  "identifier": [ { "system": "https://dhp.uz/fhir/core/sid/doc/uz/sanitary-sampling-act", "value": "SA-2026-000247" } ],
+  "identifier": [ { "system": "https://dhp.uz/fhir/core/sid/doc/uz/sanitary-sampling-act", "value": "247" } ],
   "status": "active",
   "intent": "order",
   "category": [
     { "coding": [ { "system": "http://snomed.info/sct", "code": "108252007" } ] },
-    { "coding": [ { "system": "https://terminology.dhp.uz/fhir/integrations/CodeSystem/public-health-inspection-type-cs", "code": "sanins-0001-00001", "display": "Suvni tekshirish" } ] }
+    { "coding": [ {
+      "system": "https://terminology.dhp.uz/fhir/integrations/CodeSystem/public-health-inspection-type-cs",
+      "code": "sanins-0001-00001", "display": "Suvni tekshirish"
+    } ] }
   ],
   "priority": "routine",
   "code": { "concept": {
-    "coding": [ { "system": "https://terminology.dhp.uz/fhir/integrations/CodeSystem/public-health-sampling-act-template-cs", "code": "sanact-0001-00001", "display": "Suvdan namuna olish dalolatnomasi" } ],
+    "coding": [ {
+      "system": "https://terminology.dhp.uz/fhir/core/CodeSystem/lab-report-types-cs",
+      "code": "lab-rep-116", "display": "Suv namunasini olish dalolatnomasi"
+    } ],
     "text": "Suvdan namuna olish dalolatnomasi"
   } },
   "subject": { "display": "Toshkent shahar, Chilonzor tumani, 9-mavze, 12-uy" },
@@ -112,5 +124,13 @@ Public Health Laboratory ServiceRequest - это акт отбора проб Л
   "note": [ { "text": "Rad etildi: namuna steril bo'lmagan idishda yetkazildi." } ]
 }
 ```
+
+#### Срез идентификатора {#identifier-slices}
+
+Идентификатор выбирается по своему URI `system`, поэтому он должен совпадать в точности:
+
+| Срез | Идентификатор | `system` | Пример |
+|---|---|---|---|
+| `actNumber` | ID акта | `https://dhp.uz/fhir/core/sid/doc/uz/sanitary-sampling-act` | `247` |
 
 См. [Быстрый старт](#quick-start).

@@ -7,9 +7,22 @@ Description: "Sample of water, air, soil or food taken by the SES at a sampling 
 * ^experimental = true
 
 * identifier 1..* MS
-* identifier ^short = "Sample number (QR code) in the LIS SES"
+* identifier ^slicing.discriminator.type = #value
+* identifier ^slicing.discriminator.path = "system"
+* identifier ^slicing.rules = #open
+* identifier contains sampleNumber 1..1 MS
+* identifier[sampleNumber]
+  * ^short = "Sample number (QR code) in the LIS SES, such as 247-1"
+  * system 1..1 MS
+  * system = $sanitary-sample-number
+  * value 1..1 MS
 * accessionIdentifier MS
-* accessionIdentifier ^short = "Registration number of the sample in the laboratory, set when the sample is received"
+* accessionIdentifier ^short = "Registration number of the act in the laboratory (Dalolatnoma tartib raqami), set when the laboratory receives the sample"
+* accessionIdentifier ^comment = "Each laboratory numbers the acts in its own registration journal, so the system is scoped by the laboratory: https://dhp.uz/fhir/core/sid/doc/uz/sanitary-lab-accession/{soliq-id}/{department-code}, with the tax ID of the SES and the laboratory department code from PublicHealthLabDepartmentVS."
+* accessionIdentifier.system 1..1 MS
+* accessionIdentifier.value 1..1 MS
+* accessionIdentifier.assigner 1..1 MS
+* accessionIdentifier.assigner only Reference(UZCoreOrganization)
 * status 1..1 MS
 * status ^short = "available when taken or received; unavailable when rejected"
 * type 1..1 MS

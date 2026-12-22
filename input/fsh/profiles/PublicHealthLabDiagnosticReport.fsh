@@ -7,7 +7,15 @@ Description: "Examination report of one sample in the LIS SES: the sample result
 * ^experimental = true
 
 * identifier 1..* MS
-* identifier ^short = "Report (sample) number in the LIS SES"
+* identifier ^slicing.discriminator.type = #value
+* identifier ^slicing.discriminator.path = "system"
+* identifier ^slicing.rules = #open
+* identifier contains reportNumber 1..1 MS
+* identifier[reportNumber]
+  * ^short = "Report number in the LIS SES, such as 247-26"
+  * system 1..1 MS
+  * system = $sanitary-lab-report-number
+  * value 1..1 MS
 * basedOn 1..* MS
 * basedOn only Reference(PublicHealthLabServiceRequest)
 * basedOn ^short = "Sampling act"

@@ -37,7 +37,7 @@ PUT [base]/ServiceRequest/[id]
 If-Match: W/"2"
 ```
 
-При обновлении укажите в `If-Match` версию, полученную от сервера. Полный список поддерживаемых параметров поиска приведён в [CapabilityStatement](https://dhp.uz/fhir/core/ru/CapabilityStatement-DHPCapabilityStatement.html#ServiceRequest1-13).
+При обновлении укажите в `If-Match` версию, полученную от сервера. Полный список поддерживаемых параметров поиска приведён в [CapabilityStatement](https://dhp.uz/fhir/core/ru/CapabilityStatement-DHPCapabilityStatement.html#ServiceRequest1-59).
 
 ### Связанные разделы
 

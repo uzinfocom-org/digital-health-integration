@@ -68,7 +68,6 @@ sanind-0001-00066	Boscalid	Боскалид	Boscalid
 sanind-0001-00067	Bropflanilid	Брофланилид	Broflanilide
 sanind-0001-00068	Margimush	Мышьяк (As)	Arsenic (As)
 sanind-0001-00069	Qoʻrgʻoshin	Свинец	Lead
-sanind-0001-00070	Nitratlar	Нитраты	Nitrates
 sanind-0001-00071	Kadmiy (Cd)	Кадмий (Cd)	Cadmium (Cd)
 sanind-0001-00072	Buprofezin	Бупрофезин	Buprofezin
 sanind-0001-00073	Chlorothalonil	Хлороталонил	Chlorothalonil
@@ -334,15 +333,6 @@ sanind-0001-00332	Ichak sodda jonvorlari	цисты патогенных киш�
 sanind-0001-00333	Gelmint tuxumlari	Яйца гельминтов	Helminth eggs
 sanind-0001-00334	Trixinella	Трихинелла	Trichinella
 sanind-0001-00335	Exinokokkoz	Эхинокаккоз	Echinococcosis
-sanind-0001-00336	31,5	31,5	31,5
-sanind-0001-00337	63	63	63
-sanind-0001-00338	125	125	125
-sanind-0001-00339	250	250	250
-sanind-0001-00340	500	500	500
-sanind-0001-00341	1000	1000	1000
-sanind-0001-00342	2000	2000	2000
-sanind-0001-00343	4000	4000	4000
-sanind-0001-00344	8000	8000	8000
 sanind-0001-00345	Tovush darajalari, LA va tovushning ekvivalent darajalari, LA ekv., dBA	Уровни звука, LA и эквивалентные уровни звука, LA экв., дБА	Sound levels LA and equivalent sound levels LAeq, dBA
 sanind-0001-00346	Tovushning maksimal darajalari, dBA	Максимальные уровни звука, дБА	Maximum sound levels, dBA
 sanind-0001-00347	Infratovushning maksimal umumiy darajasi (dB)	Максимальный общий уровень инфразвука (дБ)	Maximum overall infrasound level (dB)
@@ -354,11 +344,6 @@ sanind-0001-00352	20,0 kHz	20,0 кГц	20.0 kHz
 sanind-0001-00353	16,0 kHz	16,0 кГц	16.0 kHz
 sanind-0001-00354	12,5 kHz	12,5 кГц	12.5 kHz
 sanind-0001-00355	Tebranish tezligi yoki tebranish tezlanishining ekvivalent tuzatilgan qiymatlari va ularning logarifmik darajalari	Эквивалентные корректированные значения виброскорости или виброускорения и их логарифмические уровни	Equivalent corrected values of vibration velocity or vibration acceleration and their logarithmic levels
-sanind-0001-00356	2	2	2
-sanind-0001-00357	4	4	4
-sanind-0001-00358	8	8	8
-sanind-0001-00359	16	16	16
-sanind-0001-00360	1	1	1
 sanind-0001-00361	Tabiiy yoritish. Yon tomondan yoritishda. TYO‘K, %	Естественное освещение. При боковом освещении. КЕО, %	Natural lighting with side lighting, daylight factor (%)
 sanind-0001-00362	yod	Йод	Iodine
 sanind-0001-00363	Sun’iy yoritish. Umumiy yoritishda ishchi yuzalarning yoritilganligi, lyuks (lk)	Искусственное освещение. Освещённость рабочих поверхностей при общем освещении, люкс (лк)	Artificial lighting: illuminance of work surfaces under general lighting (lx)
@@ -425,12 +410,10 @@ sanind-0001-00423	Keltan	Кельтан	Kelthane
 sanind-0001-00424	Geksaxloran (GXSG) alfa, beta, gamma	Гексохлоран (ГХЦГ) альфа, бета, гамма	Hexachlorocyclohexane (HCH), alpha, beta, gamma
 sanind-0001-00425	DDT va uning metabolitlari (DDE, DDD, DDT)	ДДТ и его метаболиты (ДДЕ, ДДД, ДДТ)	DDT and its metabolites (DDE, DDD, DDT)
 sanind-0001-00426	Elektr bo‘yicha tashkil etuvchisi (kV/m)	Электрическая составляющая (кВ/м)	Electric field component (kV/m)
-sanind-0001-00427	Elektr bo‘yicha tashkil etuvchisi, kV/m	Электрическая составляющая. кВ/м	Electric field component. kV/m
-sanind-0001-00428	Elektr bo‘yicha tashkil etuvchisi, kV/m	Электрическая составляющая, кВ/м	Electric field component, kV/m
 sanind-0001-00429	Magnit bo‘yicha tashkil etuvchisi, A/m	Магнитная составляющая, А/м	Magnetic field component, A/m
 sanind-0001-00430	Magnit bo‘yicha tashkil etuvchisi, mkT	Магнитная составляющая, мкТ	Magnetic field component, µT
 sanind-0001-00431	Elektr tashkil etuvchisi, V/m	Электрическая составляющая, В/м	Electric field component, V/m
-sanind-0001-00432	Ammiak (Azot gidridi)	Аммиак (Азот гидриди)	Ammonia (nitrogen hydride)
+sanind-0001-00432	Ammiak (Azot gidridi)	Аммиак (гидрид азота)	Ammonia (nitrogen hydride)
 sanind-0001-00433	1-Aminopentanioik kislota	1-Аминопентандиовая кислота	1-Aminopentanedioic acid
 sanind-0001-00434	Energiya oqimi zichligi, mkW/cm²	Плотность потока энергии, мкВт/см²	Power flux density, µW/cm²
 sanind-0001-00435	0,03–3 MHz	0,03–3 МГц	0.03-3 MHz
@@ -447,7 +430,6 @@ sanind-0001-00445	Magnit bo‘yicha tashkil etuvchisi (0,03–3,0 MHz)	Магн�
 sanind-0001-00446	Magnit bo‘yicha tashkil etuvchisi (30–50 MHz)	Магнитная составляющая (30–50 МГц)	Magnetic field component (30-50 MHz)
 sanind-0001-00447	Azot dioksidi (azot peroksidi)	диоксид азота (перекись азота)	Nitrogen dioxide (nitrogen peroxide)
 sanind-0001-00448	Azot(II) oksidi (azot monooksidi)	Азот(II) оксид (монооксид азота)	Nitrogen(II) oxide (nitrogen monoxide)
-sanind-0001-00449	Ammiak (azot gidridi)	Аммиак (гидрид азота)	Ammonia (hydride of nitrogen)
 sanind-0001-00450	Azot kislotasi (HNO₃ molekulasi bo‘yicha)	Азотная кислота (по молекуле HNO₃)	Nitric acid (as HNO₃ molecule)
 sanind-0001-00451	Benzin (neft, kam oltingugurt saqlovchi) / uglerod bo‘yicha	Бензин (нефть, с низким содержанием серы) / по углероду	Petrol (oil, low-sulphur), as carbon
 sanind-0001-00452	Muallaq moddalar	Взвешенные вещества	Suspended matter
@@ -458,7 +440,7 @@ sanind-0001-00456	Magniy oksidi (magniy oksid)	Оксид магния (магн
 sanind-0001-00457	Metanol	Метанол	Methanol
 sanind-0001-00458	Metan	Метан	Methane
 sanind-0001-00459	Naftalin (Naftalen; naften)	Нафталин (Нафтален; нафтен)	Naphthalene (naphthene)
-sanind-0001-00460	o‘rg‘oshin va uning noorganik birikmalari /qo‘rg‘oshin bo‘yicha/ (qo‘rg‘oshin)	Свинец и его неорганические соединения /по свинцу/ (свинец)	Lead and its inorganic compounds, as lead
+sanind-0001-00460	Qo'rg'oshin va uning noorganik birikmalari (qo'rg'oshin bo'yicha)	Свинец и его неорганические соединения /по свинцу/ (свинец)	Lead and its inorganic compounds, as lead
 sanind-0001-00461	Oltingugurt dioksidi	Диоксид серы	Sulphur dioxide
 sanind-0001-00462	Sulfat kislota /H₂SO₄ molekulasi bo‘yicha/	Серная кислота /по молекуле H₂SO₄/	Sulphuric acid (as H₂SO₄ molecule)
 sanind-0001-00463	Uglerod disulfidi (uglerod sulfidi; uglerod 2-sulfidi; ditiyokarbonat angidrid; sulfokarbonat angidrid)	Дисульфид углерода (сероуглерод; сульфид углерода; дисульфид углерода; дитиоугольная кислота ангидрид; сульфоугольная кислота ангидрид)	Carbon disulphide (carbon bisulphide; dithiocarbonic anhydride; sulphocarbonic anhydride)
@@ -467,7 +449,6 @@ sanind-0001-00465	Formaldegid (chumoli aldegidi, oksometan, metilenoksid)	Фор
 sanind-0001-00466	Xlor	Хлор	Chlorine
 sanind-0001-00467	Etanol (etil spirti; metilkarbinol)	Этанол (этиловый спирт; метилкарбинол)	Ethanol (ethyl alcohol; methylcarbinol)
 sanind-0001-00468	Etilatsetat (sirka kislotasining etil efiri)	Этилацетат (этиловый эфир уксусной кислоты)	Ethyl acetate (ethyl ester of acetic acid)
-sanind-0001-00469	Benz(a)piren	Бенз(а)пирен	Benz(a)pyrene
 sanind-0001-00470	Asetaldegid	Ацетальдегид	Acetaldehyde
 sanind-0001-00471	Etil asetat	Этилацетат	Ethyl acetate
 sanind-0001-00472	Geptan	Гептан	Heptane
@@ -477,7 +458,7 @@ sanind-0001-00475	Propil	Пропиловый	Propyl alcohol
 sanind-0001-00476	Izopropil	Изопропиловый	Isopropyl alcohol
 sanind-0001-00477	Butil	Бутиловый	Butyl alcohol
 sanind-0001-00478	Izobutil	Изобутиловый	Isobutyl alcohol
-sanind-0001-00479	Etilbenzol	этилбензол	Ethylbenzene
+sanind-0001-00479	Etilbenzol	Этилбензол	Ethylbenzene
 sanind-0001-00480	Xrom 3+	Хром (III)	Chromium (III)
 sanind-0001-00481	Xrom 6+	Хром (VI)	Chromium (VI)
 sanind-0001-00482	Geksan	Гексан	Hexane
@@ -2347,7 +2328,6 @@ sanind-0001-02345	disamariy trisulfat	диСамарий трисульфат	Di
 sanind-0001-02346	Samariy trixlorid	Самарий трихлорид	Samarium trichloride
 sanind-0001-02347	Sukroza	Сахароза	Sucrose
 sanind-0001-02348	Saxarol	Сахарол	Saharol
-sanind-0001-02349	Qo'rg'oshin va uning noorganik birikmalari (qo'rg'oshin bo'yicha)	Свинец и его неорганические соединения (по свинцу)	Lead and its inorganic compounds (as lead)
 sanind-0001-02350	Qo'rg'oshin, zirkoniy, titan trioksid (qo'rg'oshin bo'yicha)	Свинец цирконий титан триоксид (по свинцу)	Lead zirconium titanium trioxide (as lead)
 sanind-0001-02351	Qo'rg'oshin-kadmiy payvandlash (tarkibi: kadmiy - 18%, qo'rg'oshin - 32%, qalay - 50%) (qo'rg'oshin bo'yicha)	Свинцово-кадмиевый припой (состав: кадмий - 18%, свинец - 32%, олово - 50%) (по свинцу)	Lead-cadmium solder (cadmium 18%, lead 32%, tin 50%) (as lead)
 sanind-0001-02352	Qo'rg'oshin-qalayli kavsharlar (surmali va surmasiz) (qo'rg'oshin bo'yicha)	Свинцово-оловянные припои (сурьмянистые и бессурьмянистые) (по свинцу)	Lead-tin solders (antimonial and antimony-free) (as lead)
@@ -2945,7 +2925,6 @@ sanind-0001-02943	1-Etenil-4-xlorbenzol	1-Этенил-4-хлорбензол	1-
 sanind-0001-02944	Etensulfid+	Этенсульфид+	Ethene sulphide+
 sanind-0001-02945	Etilamin	Этиламин	Ethylamine
 sanind-0001-02946	Etil-4-aminobenzoat+	Этил-4-аминобензоат+	Ethyl 4-aminobenzoate+
-sanind-0001-02947	Etilbenzol	Этилбензол	Ethylbenzene
 sanind-0001-02948	Etil-N-butil-N-asetil-3-aminopropionat (IR3535 repellent)	Этил-N-бутил-N-ацетил-3-аминопропионат (репеллент IR3535)	Ethyl N-butyl-N-acetyl-3-aminopropionate (repellent IR3535)
 sanind-0001-02949	Etil-2-brom-3-metilbutanoat (α-bromizovalerianoik kislotaning etil esteri)	Этил-2-бром-3-метилбутаноат (этиловый эфир α-бромизовалериановой кислоты)	Ethyl 2-bromo-3-methylbutanoate (ethyl alpha-bromoisovalerate)
 sanind-0001-02950	S-etilgeksagidro-1H-azepin-1-tiokarbonat	S-Этилгексагидро-1Н-азепин-1-тиокарбонат	S-Ethyl hexahydro-1H-azepine-1-thiocarbonate
@@ -2958,7 +2937,6 @@ sanind-0001-02956	Etil-3-gidroksifenilkarbamat	Этил-3-гидроксифен
 sanind-0001-02957	Etil-6-gidroksi-8-xloroktanoat	Этил-6-гидрокси -8-хлороктаноат	Ethyl 6-hydroxy-8-chlorooctanoate
 sanind-0001-02958	Etil-2,2-dimetil-3-(2,2-dixloretenil)siklopropankarbonat+	Этил-2,2-диметил-3-(2,2-дихлорэтенил) циклопропанкарбонат+	Ethyl 2,2-dimethyl-3-(2,2-dichloroethenyl)cyclopropanecarboxylate+
 sanind-0001-02959	Etil-(1R-E)-2,2-dimetil-3-(2-metilprop-1-enil)siklopropan-1-karbonat	Этил-(1R-Е)-2,2-диметил-3-(2-метилпроп-1-енил) циклопропан-1-карбонат	Ethyl (1R-E)-2,2-dimethyl-3-(2-methylprop-1-enyl)cyclopropane-1-carboxylate
-sanind-0001-02960	Qo'rg'oshin	Свинец (Pb)	Lead (Pb)
 sanind-0001-02961	Etil-3,3-dimetil-4,6,6-trixlorgeks-5-enoat	Этил-3,3-диметил-4,6,6-трихлоргекс-5-еноат	Ethyl 3,3-dimethyl-4,6,6-trichlorohex-5-enoate
 sanind-0001-02962	S-etildipropiltiyokarbamat	S-Этилдипропилтиокарбамат	S-Ethyl dipropylthiocarbamate
 sanind-0001-02963	O-Etilditiokaliy karbonat	О-Этилдитиокарбонат калия	Potassium O-ethyl dithiocarbonate

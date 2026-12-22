@@ -4,6 +4,9 @@ Title: "Example UZ Core Organization - SES Laboratory"
 Description: "Synthetic sanitary-epidemiological service laboratory that examines the samples."
 Usage: #example
 * language = #uz
+* identifier[taxId].type = $identifier-type#TAX "Tax ID number"
+* identifier[taxId].system = $organization-tax-id-system-dhp
+* identifier[taxId].value = "200935935"
 * active = true
 * name = "Toshkent shahar sanitariya-epidemiologik osoyishtalik va jamoat salomatligi boshqarmasi laboratoriyasi"
 
@@ -102,15 +105,15 @@ Title: "Example Public Health Laboratory ServiceRequest - Drinking Water"
 Description: "Sampling act for a drinking water sample taken at a consumer tap during scheduled monitoring, completed once the public health doctor confirmed the results."
 Usage: #example
 * language = #uz
-* identifier.system = $sanitary-sampling-act-number
-* identifier.value = "SA-2026-000247"
+* identifier[actNumber].system = $sanitary-sampling-act-number
+* identifier[actNumber].value = "247"
 * status = #completed
 * intent = #order
 * category[dhpCategory] = $sct#108252007 "Laboratory procedure"
 * category[inspectionType] = PublicHealthInspectionTypeCS#sanins-0001-00001 "Suvni tekshirish"
 * extension[paymentType].valueCodeableConcept = https://terminology.dhp.uz/fhir/core/CodeSystem/payment-type-cs#paytype-0001-0001 "Bepul"
 * priority = #routine
-* code.concept = PublicHealthSamplingActTemplateCS#sanact-0001-00001 "Suvdan namuna olish dalolatnomasi"
+* code.concept = $lab-report-types-cs#lab-rep-116 "Suv namunasini olish dalolatnomasi"
 * code.concept.text = "Suvdan namuna olish dalolatnomasi"
 * subject.display = "Toshkent shahar, Chilonzor tumani, 9-mavze, 12-uy"
 * occurrenceDateTime = "2026-12-01T09:30:00+05:00"
@@ -132,9 +135,9 @@ Title: "Example Public Health Laboratory Specimen - Drinking Water"
 Description: "Drinking water sample taken at a consumer tap and received by the laboratory."
 Usage: #example
 * language = #uz
-* identifier.system = $sanitary-sample-number
-* identifier.value = "247-1"
-* accessionIdentifier.system = $sanitary-lab-accession-number
+* identifier[sampleNumber].system = $sanitary-sample-number
+* identifier[sampleNumber].value = "247-1"
+* accessionIdentifier.system = "https://dhp.uz/fhir/core/sid/doc/uz/sanitary-lab-accession/200935935/sanlab-0001-00001"
 * accessionIdentifier.value = "26"
 * accessionIdentifier.assigner = Reference(Organization/example-public-health-ses-laboratory)
 * status = #available
@@ -172,8 +175,8 @@ Title: "Example Public Health Laboratory Result Observation - Drinking Water"
 Description: "Drinking water sample result with two indicators: residual chlorine below the normative range (complianceStatus BELOW, sent as interpretation L) and nitrates within the norm (COMPLIANT, sent as N)."
 Usage: #example
 * language = #uz
-* identifier.system = $sanitary-lab-result-number
-* identifier.value = "R-2026-000247-1"
+* identifier[resultNumber].system = $sanitary-lab-result-number
+* identifier[resultNumber].value = "247-26-01"
 * status = #final
 * category[dhpCategory] = $observation-category#laboratory
 * category[researchType] = $sct#11713004 "Water"
@@ -188,16 +191,17 @@ Usage: #example
 * performer[+] = Reference(PractitionerRole/example-public-health-lab-technician-role)
 * component[0].code = PublicHealthLabIndicatorCS#sanind-0001-00413 "Qoldiq xlor"
 * component[=].code.text = "Qoldiq xlor"
-* component[=].valueQuantity = 0.2 https://terminology.dhp.uz/fhir/core/CodeSystem/lab-units-cs#mg/l "mg/l"
+* component[=].valueQuantity = 0.2 'mg/L' "mg/l"
 * component[=].interpretation = $v3-ObservationInterpretation#L "Past"
-* component[=].referenceRange.low = 0.3 https://terminology.dhp.uz/fhir/core/CodeSystem/lab-units-cs#mg/l "mg/l"
-* component[=].referenceRange.high = 0.5 https://terminology.dhp.uz/fhir/core/CodeSystem/lab-units-cs#mg/l "mg/l"
+* component[=].referenceRange.low = 0.3 'mg/L' "mg/l"
+* component[=].referenceRange.high = 0.5 'mg/L' "mg/l"
 * component[=].referenceRange.text = "GOST 18190-72"
-* component[+].code = PublicHealthLabIndicatorCS#sanind-0001-00070 "Nitratlar"
-* component[=].code.text = "Nitratlar"
-* component[=].valueQuantity = 12.4 https://terminology.dhp.uz/fhir/core/CodeSystem/lab-units-cs#mg/l "mg/l"
+* component[+].code = PublicHealthLabIndicatorCS#sanind-0001-00001 "Nitrat"
+* component[=].code.coding[+] = $loinc#9480-5 "Nitrate [Mass/volume] in Water"
+* component[=].code.text = "Nitrat"
+* component[=].valueQuantity = 12.4 'mg/L' "mg/l"
 * component[=].interpretation = $v3-ObservationInterpretation#N "Normal"
-* component[=].referenceRange.high = 45 https://terminology.dhp.uz/fhir/core/CodeSystem/lab-units-cs#mg/l "mg/l"
+* component[=].referenceRange.high = 45 'mg/L' "mg/l"
 * component[=].referenceRange.text = "GOST 33045-2014"
 
 // ---------------- Report
@@ -208,8 +212,8 @@ Title: "Example Public Health Laboratory DiagnosticReport - Drinking Water"
 Description: "Numerical drinking water examination report confirmed by the public health doctor."
 Usage: #example
 * language = #uz
-* identifier.system = $sanitary-lab-report-number
-* identifier.value = "B-2026-000247"
+* identifier[reportNumber].system = $sanitary-lab-report-number
+* identifier[reportNumber].value = "247-26"
 * basedOn = Reference(ServiceRequest/example-public-health-lab-servicerequest)
 * status = #final
 * category[dhpCategory] = $diagnostic-report-service-category#LAB
@@ -223,7 +227,7 @@ Usage: #example
 * resultsInterpreter = Reference(PractitionerRole/example-public-health-doctor-role)
 * specimen = Reference(Specimen/example-public-health-lab-specimen)
 * result = Reference(Observation/example-public-health-lab-result-drinking-water)
-* conclusion = "Namuna qoldiq xlor bo'yicha O'z DSt 950:2011 talablariga mos emas: qoldiq xlor me'yordan past. Nitratlar me'yor doirasida."
+* conclusion = "Qoldiq xlor me'yordan past, O'z DSt 950:2011 ga mos emas. Nitrat me'yorda."
 
 // ---------------- Rejected sampling act
 
@@ -233,15 +237,15 @@ Title: "Example Public Health Laboratory ServiceRequest - Rejected Sample"
 Description: "Sampling act rejected by the laboratory because the sample arrived in a non-sterile container; the rejection reason is in note."
 Usage: #example
 * language = #uz
-* identifier.system = $sanitary-sampling-act-number
-* identifier.value = "SA-2026-000251"
+* identifier[actNumber].system = $sanitary-sampling-act-number
+* identifier[actNumber].value = "251"
 * status = #revoked
 * intent = #order
 * category[dhpCategory] = $sct#108252007 "Laboratory procedure"
 * category[inspectionType] = PublicHealthInspectionTypeCS#sanins-0001-00001 "Suvni tekshirish"
 * extension[paymentType].valueCodeableConcept = https://terminology.dhp.uz/fhir/core/CodeSystem/payment-type-cs#paytype-0001-0001 "Bepul"
 * priority = #routine
-* code.concept = PublicHealthSamplingActTemplateCS#sanact-0001-00001 "Suvdan namuna olish dalolatnomasi"
+* code.concept = $lab-report-types-cs#lab-rep-116 "Suv namunasini olish dalolatnomasi"
 * code.concept.text = "Suvdan namuna olish dalolatnomasi"
 * subject.display = "Toshkent shahar, Chilonzor tumani, 9-mavze, 12-uy"
 * occurrenceDateTime = "2026-12-01T10:15:00+05:00"
@@ -259,10 +263,11 @@ Title: "Example Public Health Laboratory Specimen - Rejected"
 Description: "Drinking water sample for bacteriological examination that the laboratory rejected."
 Usage: #example
 * language = #uz
-* identifier.system = $sanitary-sample-number
-* identifier.value = "251-1"
+* identifier[sampleNumber].system = $sanitary-sample-number
+* identifier[sampleNumber].value = "251-1"
 * status = #unavailable
 * type = SubstanceNamesCS#sbnam-0031-00001 "Suv ta'minoti tarmog'i (iste'molchi krani)"
+* type.text = "Suv ta'minoti tarmog'i (iste'molchi krani)"
 * subject.display = "Toshkent shahar, Chilonzor tumani, 9-mavze, 12-uy"
 * request = Reference(ServiceRequest/example-public-health-lab-servicerequest-revoked)
 * collection.collector = Reference(PractitionerRole/example-public-health-sampler-role)

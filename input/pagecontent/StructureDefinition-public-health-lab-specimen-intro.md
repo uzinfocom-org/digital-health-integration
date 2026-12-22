@@ -10,7 +10,7 @@ Each sample has the sample number (`identifier`), a `status`, the sample name (`
 
 #### Each Public Health Laboratory Specimen Must Support
 
-- the registration number the laboratory gives the sample on receipt (`accessionIdentifier`) and the time it was received (`receivedTime`);
+- the registration number the laboratory gives the act on receipt (`accessionIdentifier`), with the SES in `assigner`, and the time it was received (`receivedTime`);
 - the status: `available` when taken or received, `unavailable` when rejected;
 - the LIS SES sample name in `type.text`;
 - who took the sample (`collection.collector`) and how much (`collection.quantity`);
@@ -44,7 +44,7 @@ The sample number uses the fixed [public health sample number](NamingSystem-sani
 
 #### A sample received by the laboratory
 
-On receipt, the laboratory adds its registration number under the [public health laboratory accession number](NamingSystem-sanitary-lab-accession-number-system.html) system and the time received:
+On receipt, the laboratory adds its registration number and the time received. Each laboratory numbers the acts in its own registration journal, so the [public health laboratory accession number](NamingSystem-sanitary-lab-accession-number-system.html) system ends with the tax ID of the SES and the laboratory department code:
 
 ```json
 {
@@ -53,7 +53,7 @@ On receipt, the laboratory adds its registration number under the [public health
   "language": "uz",
   "identifier": [ { "system": "https://dhp.uz/fhir/core/sid/doc/uz/sanitary-sample", "value": "247-1" } ],
   "accessionIdentifier": {
-    "system": "https://dhp.uz/fhir/core/sid/doc/uz/sanitary-lab-accession",
+    "system": "https://dhp.uz/fhir/core/sid/doc/uz/sanitary-lab-accession/200935935/sanlab-0001-00001",
     "value": "26",
     "assigner": { "reference": "Organization/example-public-health-ses-laboratory" }
   },
@@ -79,5 +79,15 @@ On receipt, the laboratory adds its registration number under the [public health
 ```
 
 When the laboratory rejects the sample, set `status` to `unavailable` and revoke the sampling act.
+
+#### The identifier slice {#identifier-slices}
+
+The identifier is selected by its `system` URI, so it must match exactly:
+
+| Slice | Identifier | `system` | Example |
+|---|---|---|---|
+| `sampleNumber` | Sample number (QR code) | `https://dhp.uz/fhir/core/sid/doc/uz/sanitary-sample` | `247-1` |
+
+`accessionIdentifier` is not a slice: its `system` is scoped by the laboratory that registers the act, `https://dhp.uz/fhir/core/sid/doc/uz/sanitary-lab-accession/{soliq-id}/{department-code}`.
 
 See [Quick Start](#quick-start).

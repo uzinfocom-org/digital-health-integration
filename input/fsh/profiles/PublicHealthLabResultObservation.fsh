@@ -7,7 +7,15 @@ Description: "Result of the examination of one sample in a public health laborat
 * ^experimental = true
 
 * identifier 1..* MS
-* identifier ^short = "Result ID in the LIS SES"
+* identifier ^slicing.discriminator.type = #value
+* identifier ^slicing.discriminator.path = "system"
+* identifier ^slicing.rules = #open
+* identifier contains resultNumber 1..1 MS
+* identifier[resultNumber]
+  * ^short = "Result ID of the sample in the LIS SES, such as 247-26-01"
+  * system 1..1 MS
+  * system = $sanitary-lab-result-number
+  * value 1..1 MS
 * status MS
 * status ^short = "final once the public health doctor confirms; a confirmed result is not corrected in the LIS SES"
 * category MS

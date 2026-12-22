@@ -48,7 +48,7 @@ Public Health Laboratory Result Observation - это результат иссл
 {
   "resourceType": "Observation",
   "meta": { "profile": ["https://dhp.uz/fhir/integrations/StructureDefinition/public-health-lab-result-observation"] },
-  "identifier": [ { "system": "https://dhp.uz/fhir/core/sid/doc/uz/sanitary-lab-result", "value": "R-2026-000247-1" } ],
+  "identifier": [ { "system": "https://dhp.uz/fhir/core/sid/doc/uz/sanitary-lab-result", "value": "247-26-01" } ],
   "status": "final",
   "category": [
     { "coding": [ { "system": "http://terminology.hl7.org/CodeSystem/observation-category", "code": "laboratory" } ] },
@@ -63,23 +63,27 @@ Public Health Laboratory Result Observation - это результат иссл
   "component": [ {
     "code": { "coding": [ {
       "system": "https://terminology.dhp.uz/fhir/integrations/CodeSystem/public-health-lab-indicator-cs",
-      "code": "sanind-0001-00070"
+      "code": "sanind-0001-00001"
     } ] },
-    "valueQuantity": { "value": 12.4, "unit": "mg/l", "system": "https://terminology.dhp.uz/fhir/core/CodeSystem/lab-units-cs", "code": "mg/l" }
+    "valueQuantity": {
+      "value": 12.4, "unit": "mg/l",
+      "system": "http://unitsofmeasure.org",
+      "code": "mg/L"
+    }
   } ]
 }
 ```
 
 #### Результат с двумя показателями
 
-Добавьте лаборанта и для каждого показателя норму, стандарт и интерпретацию. Остаточный хлор 0,2 мг/л при норме 0,3-0,5 мг/л имеет `complianceStatus` `BELOW` и передаётся как `L`; нитраты 12,4 мг/л в пределах нормы, передаются как `N`:
+Добавьте лаборанта и для каждого показателя норму, стандарт и интерпретацию. Остаточный хлор 0,2 мг/л при норме 0,3-0,5 мг/л имеет `complianceStatus` `BELOW` и передаётся как `L`; нитраты 12,4 мг/л в пределах нормы, передаются как `N`. Для нитрата в воде есть тест LOINC `9480-5`, он передаётся второй кодировкой:
 
 ```json
 {
   "resourceType": "Observation",
   "meta": { "profile": ["https://dhp.uz/fhir/integrations/StructureDefinition/public-health-lab-result-observation"] },
   "language": "uz",
-  "identifier": [ { "system": "https://dhp.uz/fhir/core/sid/doc/uz/sanitary-lab-result", "value": "R-2026-000247-1" } ],
+  "identifier": [ { "system": "https://dhp.uz/fhir/core/sid/doc/uz/sanitary-lab-result", "value": "247-26-01" } ],
   "status": "final",
   "category": [
     { "coding": [ { "system": "http://terminology.hl7.org/CodeSystem/observation-category", "code": "laboratory" } ] },
@@ -104,13 +108,25 @@ Public Health Laboratory Result Observation - это результат иссл
         } ],
         "text": "Qoldiq xlor"
       },
-      "valueQuantity": { "value": 0.2, "unit": "mg/l", "system": "https://terminology.dhp.uz/fhir/core/CodeSystem/lab-units-cs", "code": "mg/l" },
+      "valueQuantity": {
+        "value": 0.2, "unit": "mg/l",
+        "system": "http://unitsofmeasure.org",
+        "code": "mg/L"
+      },
       "interpretation": [ { "coding": [ {
         "system": "http://terminology.hl7.org/CodeSystem/v3-ObservationInterpretation", "code": "L"
       } ] } ],
       "referenceRange": [ {
-        "low": { "value": 0.3, "unit": "mg/l", "system": "https://terminology.dhp.uz/fhir/core/CodeSystem/lab-units-cs", "code": "mg/l" },
-        "high": { "value": 0.5, "unit": "mg/l", "system": "https://terminology.dhp.uz/fhir/core/CodeSystem/lab-units-cs", "code": "mg/l" },
+        "low": {
+          "value": 0.3, "unit": "mg/l",
+          "system": "http://unitsofmeasure.org",
+          "code": "mg/L"
+        },
+        "high": {
+          "value": 0.5, "unit": "mg/l",
+          "system": "http://unitsofmeasure.org",
+          "code": "mg/L"
+        },
         "text": "GOST 18190-72"
       } ]
     },
@@ -118,16 +134,27 @@ Public Health Laboratory Result Observation - это результат иссл
       "code": {
         "coding": [ {
           "system": "https://terminology.dhp.uz/fhir/integrations/CodeSystem/public-health-lab-indicator-cs",
-          "code": "sanind-0001-00070", "display": "Nitratlar"
+          "code": "sanind-0001-00001", "display": "Nitrat"
+        }, {
+          "system": "http://loinc.org",
+          "code": "9480-5", "display": "Nitrate [Mass/volume] in Water"
         } ],
-        "text": "Nitratlar"
+        "text": "Nitrat"
       },
-      "valueQuantity": { "value": 12.4, "unit": "mg/l", "system": "https://terminology.dhp.uz/fhir/core/CodeSystem/lab-units-cs", "code": "mg/l" },
+      "valueQuantity": {
+        "value": 12.4, "unit": "mg/l",
+        "system": "http://unitsofmeasure.org",
+        "code": "mg/L"
+      },
       "interpretation": [ { "coding": [ {
         "system": "http://terminology.hl7.org/CodeSystem/v3-ObservationInterpretation", "code": "N"
       } ] } ],
       "referenceRange": [ {
-        "high": { "value": 45, "unit": "mg/l", "system": "https://terminology.dhp.uz/fhir/core/CodeSystem/lab-units-cs", "code": "mg/l" },
+        "high": {
+          "value": 45, "unit": "mg/l",
+          "system": "http://unitsofmeasure.org",
+          "code": "mg/L"
+        },
         "text": "GOST 33045-2014"
       } ]
     }
@@ -136,5 +163,13 @@ Public Health Laboratory Result Observation - это результат иссл
 ```
 
 Органолептический показатель, например запах или цвет, передайте текстом в `component.valueString`. Если результат показателя отсутствует или недействителен, не передавайте его `value[x]` и укажите `component.dataAbsentReason` `not-performed`.
+
+#### Срез идентификатора {#identifier-slices}
+
+Идентификатор выбирается по своему URI `system`, поэтому он должен совпадать в точности:
+
+| Срез | Идентификатор | `system` | Пример |
+|---|---|---|---|
+| `resultNumber` | ID результата пробы | `https://dhp.uz/fhir/core/sid/doc/uz/sanitary-lab-result` | `247-26-01` |
 
 См. [Быстрый старт](#quick-start).

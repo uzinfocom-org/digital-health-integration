@@ -14,7 +14,7 @@ GET [base]/Specimen/[id]
 
 ```
 GET [base]/Specimen?identifier=https://dhp.uz/fhir/core/sid/doc/uz/sanitary-sample%7C[value]
-GET [base]/Specimen?accession=https://dhp.uz/fhir/core/sid/doc/uz/sanitary-lab-accession%7C[value]
+GET [base]/Specimen?accession=https://dhp.uz/fhir/core/sid/doc/uz/sanitary-lab-accession/[soliq-id]/[department-code]%7C[value]
 GET [base]/Specimen?subject=Location/[id]&status=available
 ```
 
@@ -31,7 +31,7 @@ PUT [base]/Specimen/[id]
 If-Match: W/"2"
 ```
 
-Yangilashda `If-Match` da serverdan olingan versiyani ko'rsating. Qo'llab-quvvatlanadigan qidiruv parametrlarining to'liq ro'yxati [CapabilityStatement](https://dhp.uz/fhir/core/uz/CapabilityStatement-DHPCapabilityStatement.html) da keltirilgan.
+Yangilashda `If-Match` da serverdan olingan versiyani ko'rsating. Qo'llab-quvvatlanadigan qidiruv parametrlarining to'liq ro'yxati [CapabilityStatement](https://dhp.uz/fhir/core/uz/CapabilityStatement-DHPCapabilityStatement.html#Specimen1-61) da keltirilgan.
 
 ### Bog'liq bo'limlar
 

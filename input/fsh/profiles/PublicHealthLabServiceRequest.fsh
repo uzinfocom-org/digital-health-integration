@@ -7,7 +7,15 @@ Description: "Sampling act of the LIS SES: an order to a public health laborator
 * ^experimental = true
 
 * identifier 1..* MS
-* identifier ^short = "Act number in the LIS SES"
+* identifier ^slicing.discriminator.type = #value
+* identifier ^slicing.discriminator.path = "system"
+* identifier ^slicing.rules = #open
+* identifier contains actNumber 1..1 MS
+* identifier[actNumber]
+  * ^short = "Act ID in the LIS SES, such as 247"
+  * system 1..1 MS
+  * system = $sanitary-sampling-act-number
+  * value 1..1 MS
 * status MS
 * status ^short = "active while the samples are in the laboratory; completed once the public health doctor confirms; revoked when the laboratory rejects the samples on receipt"
 * intent = #order

@@ -30,15 +30,21 @@ The act number uses the fixed [public health sampling act number](NamingSystem-s
 {
   "resourceType": "ServiceRequest",
   "meta": { "profile": ["https://dhp.uz/fhir/integrations/StructureDefinition/public-health-lab-servicerequest"] },
-  "identifier": [ { "system": "https://dhp.uz/fhir/core/sid/doc/uz/sanitary-sampling-act", "value": "SA-2026-000247" } ],
+  "identifier": [ { "system": "https://dhp.uz/fhir/core/sid/doc/uz/sanitary-sampling-act", "value": "247" } ],
   "status": "active",
   "intent": "order",
   "category": [
     { "coding": [ { "system": "http://snomed.info/sct", "code": "108252007" } ] },
-    { "coding": [ { "system": "https://terminology.dhp.uz/fhir/integrations/CodeSystem/public-health-inspection-type-cs", "code": "sanins-0001-00001", "display": "Suvni tekshirish" } ] }
+    { "coding": [ {
+      "system": "https://terminology.dhp.uz/fhir/integrations/CodeSystem/public-health-inspection-type-cs",
+      "code": "sanins-0001-00001", "display": "Suvni tekshirish"
+    } ] }
   ],
   "code": { "concept": {
-    "coding": [ { "system": "https://terminology.dhp.uz/fhir/integrations/CodeSystem/public-health-sampling-act-template-cs", "code": "sanact-0001-00001", "display": "Suvdan namuna olish dalolatnomasi" } ],
+    "coding": [ {
+      "system": "https://terminology.dhp.uz/fhir/core/CodeSystem/lab-report-types-cs",
+      "code": "lab-rep-116", "display": "Suv namunasini olish dalolatnomasi"
+    } ],
     "text": "Suvdan namuna olish dalolatnomasi"
   } },
   "subject": { "display": "[object address]" },
@@ -49,7 +55,7 @@ The act number uses the fixed [public health sampling act number](NamingSystem-s
 }
 ```
 
-The LIS SES offers only the act templates of the chosen inspection type; the property `inspectionType` of the [Public health sampling act template](CodeSystem-public-health-sampling-act-template-cs.html) code system shows which.
+The LIS SES offers only the act templates of the chosen inspection type. The acts are UZ Core [lab report types](https://dhp.uz/fhir/core/en/CodeSystem-lab-report-types-cs.html): `lab-rep-116` and `lab-rep-117` for water and food, and `lab-rep-153`, `lab-rep-154` and `lab-rep-155` for air, microclimate and soil.
 
 #### A drinking water sampling act
 
@@ -67,16 +73,22 @@ Add the payment type, sampling time, laboratory department, technician, reason a
       "code": "paytype-0001-0001", "display": "Bepul"
     } ] }
   } ],
-  "identifier": [ { "system": "https://dhp.uz/fhir/core/sid/doc/uz/sanitary-sampling-act", "value": "SA-2026-000247" } ],
+  "identifier": [ { "system": "https://dhp.uz/fhir/core/sid/doc/uz/sanitary-sampling-act", "value": "247" } ],
   "status": "active",
   "intent": "order",
   "category": [
     { "coding": [ { "system": "http://snomed.info/sct", "code": "108252007" } ] },
-    { "coding": [ { "system": "https://terminology.dhp.uz/fhir/integrations/CodeSystem/public-health-inspection-type-cs", "code": "sanins-0001-00001", "display": "Suvni tekshirish" } ] }
+    { "coding": [ {
+      "system": "https://terminology.dhp.uz/fhir/integrations/CodeSystem/public-health-inspection-type-cs",
+      "code": "sanins-0001-00001", "display": "Suvni tekshirish"
+    } ] }
   ],
   "priority": "routine",
   "code": { "concept": {
-    "coding": [ { "system": "https://terminology.dhp.uz/fhir/integrations/CodeSystem/public-health-sampling-act-template-cs", "code": "sanact-0001-00001", "display": "Suvdan namuna olish dalolatnomasi" } ],
+    "coding": [ {
+      "system": "https://terminology.dhp.uz/fhir/core/CodeSystem/lab-report-types-cs",
+      "code": "lab-rep-116", "display": "Suv namunasini olish dalolatnomasi"
+    } ],
     "text": "Suvdan namuna olish dalolatnomasi"
   } },
   "subject": { "display": "Toshkent shahar, Chilonzor tumani, 9-mavze, 12-uy" },
@@ -110,5 +122,13 @@ When the laboratory rejects the samples on receipt, set `status` to `revoked`, p
   "note": [ { "text": "Rad etildi: namuna steril bo'lmagan idishda yetkazildi." } ]
 }
 ```
+
+#### The identifier slice {#identifier-slices}
+
+The identifier is selected by its `system` URI, so it must match exactly:
+
+| Slice | Identifier | `system` | Example |
+|---|---|---|---|
+| `actNumber` | Act ID | `https://dhp.uz/fhir/core/sid/doc/uz/sanitary-sampling-act` | `247` |
 
 See [Quick Start](#quick-start).

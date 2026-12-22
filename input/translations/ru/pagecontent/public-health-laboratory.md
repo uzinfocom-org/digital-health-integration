@@ -43,10 +43,10 @@ graph LR
 
 | Информация | Набор значений или система | Пример | Элемент |
 | :--- | :--- | :--- | :--- |
-| Номер акта | [NamingSystem](NamingSystem-sanitary-sampling-act-number-system.html) | система `https://dhp.uz/fhir/core/sid/doc/uz/sanitary-sampling-act`, значение `SA-2026-000247` | `identifier` |
+| Номер акта | [NamingSystem](NamingSystem-sanitary-sampling-act-number-system.html) | система `https://dhp.uz/fhir/core/sid/doc/uz/sanitary-sampling-act`, значение `247` | `identifier` |
 | Лабораторная процедура | SNOMED CT | `108252007` | `category[dhpCategory]` |
 | Вид проверки | [Public health inspection types](ValueSet-public-health-inspection-type-vs.html) | `public-health-inspection-type-cs#sanins-0001-00001` (исследование воды) | `category[inspectionType]` |
-| Шаблон акта | [Public health sampling act templates](ValueSet-public-health-sampling-act-template-vs.html) | `public-health-sampling-act-template-cs#sanact-0001-00001` (акт отбора проб воды) | `code` |
+| Шаблон акта | [Public health sampling act templates](ValueSet-public-health-sampling-act-template-vs.html) | `lab-report-types-cs#lab-rep-116` (акт отбора проб воды) | `code` |
 | Отдел лаборатории | [Public health laboratory departments](ValueSet-public-health-lab-department-vs.html) | `public-health-lab-department-cs#sanlab-0001-00001` (санитарно-гигиеническая лаборатория) | `performerType` |
 | Вид оплаты | вид оплаты UZ Core | `payment-type-cs#paytype-0001-0001` (бесплатно) | `extension[paymentType]` |
 | Объект отбора проб | - | "Toshkent shahar, Chilonzor tumani, 9-mavze, 12-uy" | `subject.display` |
@@ -71,7 +71,7 @@ graph LR
 | Кто отобрал пробу | - | помощник санитарного врача | `collection.collector` |
 | Когда отобрана | - | `2026-12-01T09:30:00+05:00` | `collection.collectedDateTime` |
 | Количество | - | `1 L` | `collection.quantity` |
-| Регистрационный номер в лаборатории | [NamingSystem](NamingSystem-sanitary-lab-accession-number-system.html) | `26` | `accessionIdentifier` |
+| Регистрационный номер в лаборатории | [NamingSystem](NamingSystem-sanitary-lab-accession-number-system.html), своя система у каждой лаборатории | система `https://dhp.uz/fhir/core/sid/doc/uz/sanitary-lab-accession/200935935/sanlab-0001-00001`, значение `26` | `accessionIdentifier`, лаборатория - в `accessionIdentifier.assigner` |
 | Когда лаборатория приняла пробу | - | `2026-12-01T11:10:00+05:00` | `receivedTime` |
 | Условия доставки и хранения | текст | "Steril shisha idishda, +4 °C da saqlangan holda yetkazildi." | `note` |
 
@@ -85,7 +85,7 @@ graph LR
 
 | Информация | Набор значений или система | Пример | Элемент |
 | :--- | :--- | :--- | :--- |
-| ID результата | [NamingSystem](NamingSystem-sanitary-lab-result-number-system.html) | `R-2026-000247-1` | `identifier` |
+| ID результата | [NamingSystem](NamingSystem-sanitary-lab-result-number-system.html) | `247-26-01` | `identifier` |
 | Статус | [ObservationStatusVS](https://dhp.uz/fhir/core/ValueSet-observation-status-vs.html) | `final` | `status` |
 | Лабораторная категория | [ObservationCategoryVS](https://dhp.uz/fhir/core/ValueSet-observation-category-vs.html) | `observation-category#laboratory` (фиксировано) | `category[dhpCategory]` |
 | Вид исследования | [Public health research types](ValueSet-public-health-research-type-vs.html) | `SNOMED CT#11713004` (Water) | `category[researchType]` |
@@ -96,13 +96,13 @@ graph LR
 | Когда результат подтверждён | - | `2026-12-02T16:00:00+05:00` | `issued` |
 | Лаборатория и лаборант | - | лаборатория СЭС и лаборант | `performer` |
 | Показатель | [Public health laboratory indicators](ValueSet-public-health-lab-indicator-vs.html) | `public-health-lab-indicator-cs#sanind-0001-00413` (Остаточный хлор) | `component.code`, наименование в ЛИС СЭС - в `component.code.text` |
-| Результат показателя | - | `0.2 mg/l` | `component.valueQuantity` или `component.valueString` для органолептических результатов, например запаха или цвета |
+| Результат показателя | - | `0.2 mg/L` | `component.valueQuantity` или `component.valueString` для органолептических результатов, например запаха или цвета |
 | Соответствие норме | [ObservationInterpretationVS](https://dhp.uz/fhir/core/ValueSet-observation-interpretation-vs.html) | `L` (Низкий) | `component.interpretation` |
 | Результат отсутствует или недействителен | [DataAbsentReasonVS](https://dhp.uz/fhir/core/ValueSet-data-absent-reason-vs.html) | `not-performed` | `component.dataAbsentReason` |
-| Норма | - | от `0.3` до `0.5 mg/l` | `component.referenceRange.low`, `component.referenceRange.high` |
+| Норма | - | от `0.3` до `0.5 mg/L` | `component.referenceRange.low`, `component.referenceRange.high` |
 | Стандарт | текст | "GOST 18190-72" | `component.referenceRange.text` |
 
-Кодовая система [Public health laboratory indicator](CodeSystem-public-health-lab-indicator-cs.html) содержит 3 027 показателей ЛИС СЭС на узбекском, русском и английском языках. Статус соответствия из ЛИС СЭС преобразуется в `component.interpretation` по [ConceptMap статуса соответствия](ConceptMap-public-health-lab-compliance-status-to-interpretation.html). Стандарт из норматива ЛИС СЭС ("Standartlar") передаётся в `component.referenceRange.text`, так как в FHIR R5 у component нет `method`.
+Кодовая система [Public health laboratory indicator](CodeSystem-public-health-lab-indicator-cs.html) содержит 3 005 показателей ЛИС СЭС на узбекском, русском и английском языках. [ConceptMap показателей](ConceptMap-public-health-lab-indicator-to-standard.html) даёт вещество или организм SNOMED CT для 326 показателей и тест LOINC для 76; если в LOINC есть тест для вида пробы, его передают второй кодировкой рядом с локальным кодом, например нитрат в воде `9480-5`. Статус соответствия из ЛИС СЭС преобразуется в `component.interpretation` по [ConceptMap статуса соответствия](ConceptMap-public-health-lab-compliance-status-to-interpretation.html). Стандарт из норматива ЛИС СЭС ("Standartlar") передаётся в `component.referenceRange.text`, так как в FHIR R5 у component нет `method`.
 
 Пример: [результат по питьевой воде](Observation-example-public-health-lab-result-drinking-water.html) с остаточным хлором ниже нормы и нитратами в пределах нормы.
 
@@ -112,7 +112,7 @@ graph LR
 
 | Информация | Набор значений или система | Пример | Элемент |
 | :--- | :--- | :--- | :--- |
-| Номер протокола | [NamingSystem](NamingSystem-sanitary-lab-report-number-system.html) | `B-2026-000247` | `identifier` |
+| Номер протокола | [NamingSystem](NamingSystem-sanitary-lab-report-number-system.html) | `247-26` | `identifier` |
 | Статус | [DiagnosticReportStatusVS](https://dhp.uz/fhir/core/ValueSet-diagnostic-report-status-vs.html) | `final` | `status` |
 | Лабораторная категория | [DiagnosticReportServiceCategoryVS](https://dhp.uz/fhir/core/ValueSet-diagnostic-report-service-category-vs.html) | `LAB` (фиксировано) | `category[dhpCategory]` |
 | Вид исследования | [Public health research types](ValueSet-public-health-research-type-vs.html) | `SNOMED CT#11713004` (Water) | `category[researchType]` |
@@ -125,7 +125,7 @@ graph LR
 | Санитарный врач | - | санитарный врач по коммунальной гигиене | `resultsInterpreter` |
 | Заключение | текст | "Namuna qoldiq xlor bo'yicha O'z DSt 950:2011 talablariga mos emas: qoldiq xlor me'yordan past. Nitratlar me'yor doirasida." | `conclusion` |
 
-Типы протоколов для воды, почвы и пищевых продуктов берутся из UZ Core, для воздуха - из кодовой системы [Public health laboratory report type](CodeSystem-public-health-lab-report-type-cs.html). Передавайте протокол, его результаты и акт отбора проб со статусом `completed` вместе в транзакционном Bundle. Протокол, подтверждённый санитарным врачом, в ЛИС СЭС не исправляется.
+Типы протоколов для воды, воздуха, почвы и пищевых продуктов берутся из UZ Core. Передавайте протокол, его результаты и акт отбора проб со статусом `completed` вместе в транзакционном Bundle. Протокол, подтверждённый санитарным врачом, в ЛИС СЭС не исправляется.
 
 Пример: [протокол исследования питьевой воды](DiagnosticReport-example-public-health-lab-diagnosticreport.html).
 

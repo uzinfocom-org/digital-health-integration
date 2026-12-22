@@ -29,7 +29,7 @@ Public Health Laboratory DiagnosticReport - это протокол исслед
 {
   "resourceType": "DiagnosticReport",
   "meta": { "profile": ["https://dhp.uz/fhir/integrations/StructureDefinition/public-health-lab-diagnosticreport"] },
-  "identifier": [ { "system": "https://dhp.uz/fhir/core/sid/doc/uz/sanitary-lab-report", "value": "B-2026-000247" } ],
+  "identifier": [ { "system": "https://dhp.uz/fhir/core/sid/doc/uz/sanitary-lab-report", "value": "247-26" } ],
   "basedOn": [ { "reference": "ServiceRequest/[id]" } ],
   "status": "final",
   "category": [
@@ -49,7 +49,7 @@ Public Health Laboratory DiagnosticReport - это протокол исслед
 }
 ```
 
-Протоколы исследования воды, почвы и пищевых продуктов используют типы протоколов UZ Core; протокол исследования воздуха - кодовую систему [Public health laboratory report type](CodeSystem-public-health-lab-report-type-cs.html).
+Протоколы исследования воды, воздуха, почвы и пищевых продуктов используют [виды лабораторных отчётов](https://dhp.uz/fhir/core/ru/CodeSystem-lab-report-types-cs.html) UZ Core; протокол исследования воздуха - `lab-rep-152`.
 
 #### Протокол исследования питьевой воды с заключением
 
@@ -58,7 +58,7 @@ Public Health Laboratory DiagnosticReport - это протокол исслед
   "resourceType": "DiagnosticReport",
   "meta": { "profile": ["https://dhp.uz/fhir/integrations/StructureDefinition/public-health-lab-diagnosticreport"] },
   "language": "uz",
-  "identifier": [ { "system": "https://dhp.uz/fhir/core/sid/doc/uz/sanitary-lab-report", "value": "B-2026-000247" } ],
+  "identifier": [ { "system": "https://dhp.uz/fhir/core/sid/doc/uz/sanitary-lab-report", "value": "247-26" } ],
   "basedOn": [ { "reference": "ServiceRequest/example-public-health-lab-servicerequest" } ],
   "status": "final",
   "category": [
@@ -82,10 +82,18 @@ Public Health Laboratory DiagnosticReport - это протокол исслед
   "result": [
     { "reference": "Observation/example-public-health-lab-result-drinking-water" }
   ],
-  "conclusion": "Namuna qoldiq xlor bo'yicha O'z DSt 950:2011 talablariga mos emas: qoldiq xlor me'yordan past. Nitratlar me'yor doirasida."
+  "conclusion": "Qoldiq xlor me'yordan past, O'z DSt 950:2011 ga mos emas. Nitrat me'yorda."
 }
 ```
 
 Передавайте протокол, его результаты и обновлённый акт отбора проб вместе в транзакционном Bundle и установите акт отбора проб в `completed` после подтверждения протокола санитарным врачом.
+
+#### Срез идентификатора {#identifier-slices}
+
+Идентификатор выбирается по своему URI `system`, поэтому он должен совпадать в точности:
+
+| Срез | Идентификатор | `system` | Пример |
+|---|---|---|---|
+| `reportNumber` | Номер протокола | `https://dhp.uz/fhir/core/sid/doc/uz/sanitary-lab-report` | `247-26` |
 
 См. [Быстрый старт](#quick-start).

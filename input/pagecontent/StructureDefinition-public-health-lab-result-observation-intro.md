@@ -46,7 +46,7 @@ The result ID uses the fixed [public health laboratory result number](NamingSyst
 {
   "resourceType": "Observation",
   "meta": { "profile": ["https://dhp.uz/fhir/integrations/StructureDefinition/public-health-lab-result-observation"] },
-  "identifier": [ { "system": "https://dhp.uz/fhir/core/sid/doc/uz/sanitary-lab-result", "value": "R-2026-000247-1" } ],
+  "identifier": [ { "system": "https://dhp.uz/fhir/core/sid/doc/uz/sanitary-lab-result", "value": "247-26-01" } ],
   "status": "final",
   "category": [
     { "coding": [ { "system": "http://terminology.hl7.org/CodeSystem/observation-category", "code": "laboratory" } ] },
@@ -61,23 +61,27 @@ The result ID uses the fixed [public health laboratory result number](NamingSyst
   "component": [ {
     "code": { "coding": [ {
       "system": "https://terminology.dhp.uz/fhir/integrations/CodeSystem/public-health-lab-indicator-cs",
-      "code": "sanind-0001-00070"
+      "code": "sanind-0001-00001"
     } ] },
-    "valueQuantity": { "value": 12.4, "unit": "mg/l", "system": "https://terminology.dhp.uz/fhir/core/CodeSystem/lab-units-cs", "code": "mg/l" }
+    "valueQuantity": {
+      "value": 12.4, "unit": "mg/l",
+      "system": "http://unitsofmeasure.org",
+      "code": "mg/L"
+    }
   } ]
 }
 ```
 
 #### A result with two indicators
 
-Add the technician and, for each indicator, the norm, the standard and the interpretation. Residual chlorine of 0.2 mg/l against a norm of 0.3-0.5 mg/l has `complianceStatus` `BELOW`, sent as `L`; nitrates of 12.4 mg/l are within the norm, sent as `N`:
+Add the technician and, for each indicator, the norm, the standard and the interpretation. Residual chlorine of 0.2 mg/l against a norm of 0.3-0.5 mg/l has `complianceStatus` `BELOW`, sent as `L`; nitrates of 12.4 mg/l are within the norm, sent as `N`. Nitrate in water also has the LOINC test `9480-5`, sent as a second coding:
 
 ```json
 {
   "resourceType": "Observation",
   "meta": { "profile": ["https://dhp.uz/fhir/integrations/StructureDefinition/public-health-lab-result-observation"] },
   "language": "uz",
-  "identifier": [ { "system": "https://dhp.uz/fhir/core/sid/doc/uz/sanitary-lab-result", "value": "R-2026-000247-1" } ],
+  "identifier": [ { "system": "https://dhp.uz/fhir/core/sid/doc/uz/sanitary-lab-result", "value": "247-26-01" } ],
   "status": "final",
   "category": [
     { "coding": [ { "system": "http://terminology.hl7.org/CodeSystem/observation-category", "code": "laboratory" } ] },
@@ -102,13 +106,25 @@ Add the technician and, for each indicator, the norm, the standard and the inter
         } ],
         "text": "Qoldiq xlor"
       },
-      "valueQuantity": { "value": 0.2, "unit": "mg/l", "system": "https://terminology.dhp.uz/fhir/core/CodeSystem/lab-units-cs", "code": "mg/l" },
+      "valueQuantity": {
+        "value": 0.2, "unit": "mg/l",
+        "system": "http://unitsofmeasure.org",
+        "code": "mg/L"
+      },
       "interpretation": [ { "coding": [ {
         "system": "http://terminology.hl7.org/CodeSystem/v3-ObservationInterpretation", "code": "L"
       } ] } ],
       "referenceRange": [ {
-        "low": { "value": 0.3, "unit": "mg/l", "system": "https://terminology.dhp.uz/fhir/core/CodeSystem/lab-units-cs", "code": "mg/l" },
-        "high": { "value": 0.5, "unit": "mg/l", "system": "https://terminology.dhp.uz/fhir/core/CodeSystem/lab-units-cs", "code": "mg/l" },
+        "low": {
+          "value": 0.3, "unit": "mg/l",
+          "system": "http://unitsofmeasure.org",
+          "code": "mg/L"
+        },
+        "high": {
+          "value": 0.5, "unit": "mg/l",
+          "system": "http://unitsofmeasure.org",
+          "code": "mg/L"
+        },
         "text": "GOST 18190-72"
       } ]
     },
@@ -116,16 +132,27 @@ Add the technician and, for each indicator, the norm, the standard and the inter
       "code": {
         "coding": [ {
           "system": "https://terminology.dhp.uz/fhir/integrations/CodeSystem/public-health-lab-indicator-cs",
-          "code": "sanind-0001-00070", "display": "Nitratlar"
+          "code": "sanind-0001-00001", "display": "Nitrat"
+        }, {
+          "system": "http://loinc.org",
+          "code": "9480-5", "display": "Nitrate [Mass/volume] in Water"
         } ],
-        "text": "Nitratlar"
+        "text": "Nitrat"
       },
-      "valueQuantity": { "value": 12.4, "unit": "mg/l", "system": "https://terminology.dhp.uz/fhir/core/CodeSystem/lab-units-cs", "code": "mg/l" },
+      "valueQuantity": {
+        "value": 12.4, "unit": "mg/l",
+        "system": "http://unitsofmeasure.org",
+        "code": "mg/L"
+      },
       "interpretation": [ { "coding": [ {
         "system": "http://terminology.hl7.org/CodeSystem/v3-ObservationInterpretation", "code": "N"
       } ] } ],
       "referenceRange": [ {
-        "high": { "value": 45, "unit": "mg/l", "system": "https://terminology.dhp.uz/fhir/core/CodeSystem/lab-units-cs", "code": "mg/l" },
+        "high": {
+          "value": 45, "unit": "mg/l",
+          "system": "http://unitsofmeasure.org",
+          "code": "mg/L"
+        },
         "text": "GOST 33045-2014"
       } ]
     }
@@ -134,5 +161,13 @@ Add the technician and, for each indicator, the norm, the standard and the inter
 ```
 
 For an organoleptic indicator such as smell or colour, send the text in `component.valueString`. When an indicator result is missing or invalid, leave out its `value[x]` and send `component.dataAbsentReason` `not-performed`.
+
+#### The identifier slice {#identifier-slices}
+
+The identifier is selected by its `system` URI, so it must match exactly:
+
+| Slice | Identifier | `system` | Example |
+|---|---|---|---|
+| `resultNumber` | Result ID of the sample | `https://dhp.uz/fhir/core/sid/doc/uz/sanitary-lab-result` | `247-26-01` |
 
 See [Quick Start](#quick-start).

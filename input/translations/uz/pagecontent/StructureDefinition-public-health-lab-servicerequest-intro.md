@@ -32,15 +32,21 @@ Dalolatnoma raqami qat'iy belgilangan [namuna olish dalolatnomasi raqami](Naming
 {
   "resourceType": "ServiceRequest",
   "meta": { "profile": ["https://dhp.uz/fhir/integrations/StructureDefinition/public-health-lab-servicerequest"] },
-  "identifier": [ { "system": "https://dhp.uz/fhir/core/sid/doc/uz/sanitary-sampling-act", "value": "SA-2026-000247" } ],
+  "identifier": [ { "system": "https://dhp.uz/fhir/core/sid/doc/uz/sanitary-sampling-act", "value": "247" } ],
   "status": "active",
   "intent": "order",
   "category": [
     { "coding": [ { "system": "http://snomed.info/sct", "code": "108252007" } ] },
-    { "coding": [ { "system": "https://terminology.dhp.uz/fhir/integrations/CodeSystem/public-health-inspection-type-cs", "code": "sanins-0001-00001", "display": "Suvni tekshirish" } ] }
+    { "coding": [ {
+      "system": "https://terminology.dhp.uz/fhir/integrations/CodeSystem/public-health-inspection-type-cs",
+      "code": "sanins-0001-00001", "display": "Suvni tekshirish"
+    } ] }
   ],
   "code": { "concept": {
-    "coding": [ { "system": "https://terminology.dhp.uz/fhir/integrations/CodeSystem/public-health-sampling-act-template-cs", "code": "sanact-0001-00001", "display": "Suvdan namuna olish dalolatnomasi" } ],
+    "coding": [ {
+      "system": "https://terminology.dhp.uz/fhir/core/CodeSystem/lab-report-types-cs",
+      "code": "lab-rep-116", "display": "Suv namunasini olish dalolatnomasi"
+    } ],
     "text": "Suvdan namuna olish dalolatnomasi"
   } },
   "subject": { "display": "[obyekt manzili]" },
@@ -51,7 +57,7 @@ Dalolatnoma raqami qat'iy belgilangan [namuna olish dalolatnomasi raqami](Naming
 }
 ```
 
-SEX LIS faqat tanlangan tekshiruv turiga mos dalolatnoma shablonlarini taklif qiladi; qaysilari ekanini [Public health sampling act template](CodeSystem-public-health-sampling-act-template-cs.html) kod tizimining `inspectionType` xususiyati ko'rsatadi.
+SEX LIS faqat tanlangan tekshiruv turiga mos dalolatnoma shablonlarini taklif qiladi. Dalolatnomalar UZ Core [laboratoriya hisobotlari turlari](https://dhp.uz/fhir/core/uz/CodeSystem-lab-report-types-cs.html) dan olinadi: suv va oziq-ovqat uchun `lab-rep-116` va `lab-rep-117`, havo, mikroiqlim va tuproq uchun `lab-rep-153`, `lab-rep-154` va `lab-rep-155`.
 
 #### Ichimlik suvidan namuna olish dalolatnomasi
 
@@ -69,16 +75,22 @@ To'lov turi, namuna olish vaqti, laboratoriya bo'limi, laborant, sabab va asosni
       "code": "paytype-0001-0001", "display": "Bepul"
     } ] }
   } ],
-  "identifier": [ { "system": "https://dhp.uz/fhir/core/sid/doc/uz/sanitary-sampling-act", "value": "SA-2026-000247" } ],
+  "identifier": [ { "system": "https://dhp.uz/fhir/core/sid/doc/uz/sanitary-sampling-act", "value": "247" } ],
   "status": "active",
   "intent": "order",
   "category": [
     { "coding": [ { "system": "http://snomed.info/sct", "code": "108252007" } ] },
-    { "coding": [ { "system": "https://terminology.dhp.uz/fhir/integrations/CodeSystem/public-health-inspection-type-cs", "code": "sanins-0001-00001", "display": "Suvni tekshirish" } ] }
+    { "coding": [ {
+      "system": "https://terminology.dhp.uz/fhir/integrations/CodeSystem/public-health-inspection-type-cs",
+      "code": "sanins-0001-00001", "display": "Suvni tekshirish"
+    } ] }
   ],
   "priority": "routine",
   "code": { "concept": {
-    "coding": [ { "system": "https://terminology.dhp.uz/fhir/integrations/CodeSystem/public-health-sampling-act-template-cs", "code": "sanact-0001-00001", "display": "Suvdan namuna olish dalolatnomasi" } ],
+    "coding": [ {
+      "system": "https://terminology.dhp.uz/fhir/core/CodeSystem/lab-report-types-cs",
+      "code": "lab-rep-116", "display": "Suv namunasini olish dalolatnomasi"
+    } ],
     "text": "Suvdan namuna olish dalolatnomasi"
   } },
   "subject": { "display": "Toshkent shahar, Chilonzor tumani, 9-mavze, 12-uy" },
@@ -112,5 +124,13 @@ Laboratoriya namunalarni qabul qilishda rad etganda `status` ni `revoked` ga o'r
   "note": [ { "text": "Rad etildi: namuna steril bo'lmagan idishda yetkazildi." } ]
 }
 ```
+
+#### Identifikator slaysi {#identifier-slices}
+
+Identifikator o'zining `system` URI si bo'yicha tanlanadi, shuning uchun u aniq mos kelishi shart:
+
+| Slays | Identifikator | `system` | Misol |
+|---|---|---|---|
+| `actNumber` | Dalolatnoma ID si | `https://dhp.uz/fhir/core/sid/doc/uz/sanitary-sampling-act` | `247` |
 
 [Tez boshlash](#quick-start) bo'limiga qarang.

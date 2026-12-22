@@ -12,7 +12,7 @@ GET [base]/Specimen/[id]
 
 ```
 GET [base]/Specimen?identifier=https://dhp.uz/fhir/core/sid/doc/uz/sanitary-sample%7C[value]
-GET [base]/Specimen?accession=https://dhp.uz/fhir/core/sid/doc/uz/sanitary-lab-accession%7C[value]
+GET [base]/Specimen?accession=https://dhp.uz/fhir/core/sid/doc/uz/sanitary-lab-accession/[soliq-id]/[department-code]%7C[value]
 GET [base]/Specimen?subject=Location/[id]&status=available
 ```
 
@@ -29,7 +29,7 @@ PUT [base]/Specimen/[id]
 If-Match: W/"2"
 ```
 
-Use the version received from the server in `If-Match` when updating. See the [CapabilityStatement](https://dhp.uz/fhir/core/en/CapabilityStatement-DHPCapabilityStatement.html) for the full list of supported search parameters.
+Use the version received from the server in `If-Match` when updating. See the [CapabilityStatement](https://dhp.uz/fhir/core/en/CapabilityStatement-DHPCapabilityStatement.html#Specimen1-61) for the full list of supported search parameters.
 
 ### Related
 

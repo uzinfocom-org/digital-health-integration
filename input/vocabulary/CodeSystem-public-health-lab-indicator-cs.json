@@ -975,20 +975,6 @@
       ]
     },
     {
-      "code": "sanind-0001-00070",
-      "display": "Nitratlar",
-      "designation": [
-        {
-          "language": "ru",
-          "value": "Нитраты"
-        },
-        {
-          "language": "en",
-          "value": "Nitrates"
-        }
-      ]
-    },
-    {
       "code": "sanind-0001-00071",
       "display": "Kadmiy (Cd)",
       "designation": [
@@ -4699,132 +4685,6 @@
       ]
     },
     {
-      "code": "sanind-0001-00336",
-      "display": "31,5",
-      "designation": [
-        {
-          "language": "ru",
-          "value": "31,5"
-        },
-        {
-          "language": "en",
-          "value": "31,5"
-        }
-      ]
-    },
-    {
-      "code": "sanind-0001-00337",
-      "display": "63",
-      "designation": [
-        {
-          "language": "ru",
-          "value": "63"
-        },
-        {
-          "language": "en",
-          "value": "63"
-        }
-      ]
-    },
-    {
-      "code": "sanind-0001-00338",
-      "display": "125",
-      "designation": [
-        {
-          "language": "ru",
-          "value": "125"
-        },
-        {
-          "language": "en",
-          "value": "125"
-        }
-      ]
-    },
-    {
-      "code": "sanind-0001-00339",
-      "display": "250",
-      "designation": [
-        {
-          "language": "ru",
-          "value": "250"
-        },
-        {
-          "language": "en",
-          "value": "250"
-        }
-      ]
-    },
-    {
-      "code": "sanind-0001-00340",
-      "display": "500",
-      "designation": [
-        {
-          "language": "ru",
-          "value": "500"
-        },
-        {
-          "language": "en",
-          "value": "500"
-        }
-      ]
-    },
-    {
-      "code": "sanind-0001-00341",
-      "display": "1000",
-      "designation": [
-        {
-          "language": "ru",
-          "value": "1000"
-        },
-        {
-          "language": "en",
-          "value": "1000"
-        }
-      ]
-    },
-    {
-      "code": "sanind-0001-00342",
-      "display": "2000",
-      "designation": [
-        {
-          "language": "ru",
-          "value": "2000"
-        },
-        {
-          "language": "en",
-          "value": "2000"
-        }
-      ]
-    },
-    {
-      "code": "sanind-0001-00343",
-      "display": "4000",
-      "designation": [
-        {
-          "language": "ru",
-          "value": "4000"
-        },
-        {
-          "language": "en",
-          "value": "4000"
-        }
-      ]
-    },
-    {
-      "code": "sanind-0001-00344",
-      "display": "8000",
-      "designation": [
-        {
-          "language": "ru",
-          "value": "8000"
-        },
-        {
-          "language": "en",
-          "value": "8000"
-        }
-      ]
-    },
-    {
       "code": "sanind-0001-00345",
       "display": "Tovush darajalari, LA va tovushning ekvivalent darajalari, LA ekv., dBA",
       "designation": [
@@ -4975,76 +4835,6 @@
         {
           "language": "en",
           "value": "Equivalent corrected values of vibration velocity or vibration acceleration and their logarithmic levels"
-        }
-      ]
-    },
-    {
-      "code": "sanind-0001-00356",
-      "display": "2",
-      "designation": [
-        {
-          "language": "ru",
-          "value": "2"
-        },
-        {
-          "language": "en",
-          "value": "2"
-        }
-      ]
-    },
-    {
-      "code": "sanind-0001-00357",
-      "display": "4",
-      "designation": [
-        {
-          "language": "ru",
-          "value": "4"
-        },
-        {
-          "language": "en",
-          "value": "4"
-        }
-      ]
-    },
-    {
-      "code": "sanind-0001-00358",
-      "display": "8",
-      "designation": [
-        {
-          "language": "ru",
-          "value": "8"
-        },
-        {
-          "language": "en",
-          "value": "8"
-        }
-      ]
-    },
-    {
-      "code": "sanind-0001-00359",
-      "display": "16",
-      "designation": [
-        {
-          "language": "ru",
-          "value": "16"
-        },
-        {
-          "language": "en",
-          "value": "16"
-        }
-      ]
-    },
-    {
-      "code": "sanind-0001-00360",
-      "display": "1",
-      "designation": [
-        {
-          "language": "ru",
-          "value": "1"
-        },
-        {
-          "language": "en",
-          "value": "1"
         }
       ]
     },
@@ -5973,34 +5763,6 @@
       ]
     },
     {
-      "code": "sanind-0001-00427",
-      "display": "Elektr bo‘yicha tashkil etuvchisi, kV/m",
-      "designation": [
-        {
-          "language": "ru",
-          "value": "Электрическая составляющая. кВ/м"
-        },
-        {
-          "language": "en",
-          "value": "Electric field component. kV/m"
-        }
-      ]
-    },
-    {
-      "code": "sanind-0001-00428",
-      "display": "Elektr bo‘yicha tashkil etuvchisi, kV/m",
-      "designation": [
-        {
-          "language": "ru",
-          "value": "Электрическая составляющая, кВ/м"
-        },
-        {
-          "language": "en",
-          "value": "Electric field component, kV/m"
-        }
-      ]
-    },
-    {
       "code": "sanind-0001-00429",
       "display": "Magnit bo‘yicha tashkil etuvchisi, A/m",
       "designation": [
@@ -6048,7 +5810,7 @@
       "designation": [
         {
           "language": "ru",
-          "value": "Аммиак (Азот гидриди)"
+          "value": "Аммиак (гидрид азота)"
         },
         {
           "language": "en",
@@ -6281,20 +6043,6 @@
       ]
     },
     {
-      "code": "sanind-0001-00449",
-      "display": "Ammiak (azot gidridi)",
-      "designation": [
-        {
-          "language": "ru",
-          "value": "Аммиак (гидрид азота)"
-        },
-        {
-          "language": "en",
-          "value": "Ammonia (hydride of nitrogen)"
-        }
-      ]
-    },
-    {
       "code": "sanind-0001-00450",
       "display": "Azot kislotasi (HNO₃ molekulasi bo‘yicha)",
       "designation": [
@@ -6436,7 +6184,7 @@
     },
     {
       "code": "sanind-0001-00460",
-      "display": "o‘rg‘oshin va uning noorganik birikmalari /qo‘rg‘oshin bo‘yicha/ (qo‘rg‘oshin)",
+      "display": "Qo'rg'oshin va uning noorganik birikmalari (qo'rg'oshin bo'yicha)",
       "designation": [
         {
           "language": "ru",
@@ -6557,20 +6305,6 @@
         {
           "language": "en",
           "value": "Ethyl acetate (ethyl ester of acetic acid)"
-        }
-      ]
-    },
-    {
-      "code": "sanind-0001-00469",
-      "display": "Benz(a)piren",
-      "designation": [
-        {
-          "language": "ru",
-          "value": "Бенз(а)пирен"
-        },
-        {
-          "language": "en",
-          "value": "Benz(a)pyrene"
         }
       ]
     },
@@ -6706,7 +6440,7 @@
       "designation": [
         {
           "language": "ru",
-          "value": "этилбензол"
+          "value": "Этилбензол"
         },
         {
           "language": "en",
@@ -32881,20 +32615,6 @@
       ]
     },
     {
-      "code": "sanind-0001-02349",
-      "display": "Qo'rg'oshin va uning noorganik birikmalari (qo'rg'oshin bo'yicha)",
-      "designation": [
-        {
-          "language": "ru",
-          "value": "Свинец и его неорганические соединения (по свинцу)"
-        },
-        {
-          "language": "en",
-          "value": "Lead and its inorganic compounds (as lead)"
-        }
-      ]
-    },
-    {
       "code": "sanind-0001-02350",
       "display": "Qo'rg'oshin, zirkoniy, titan trioksid (qo'rg'oshin bo'yicha)",
       "designation": [
@@ -41253,20 +40973,6 @@
       ]
     },
     {
-      "code": "sanind-0001-02947",
-      "display": "Etilbenzol",
-      "designation": [
-        {
-          "language": "ru",
-          "value": "Этилбензол"
-        },
-        {
-          "language": "en",
-          "value": "Ethylbenzene"
-        }
-      ]
-    },
-    {
       "code": "sanind-0001-02948",
       "display": "Etil-N-butil-N-asetil-3-aminopropionat (IR3535 repellent)",
       "designation": [
@@ -41431,20 +41137,6 @@
         {
           "language": "en",
           "value": "Ethyl (1R-E)-2,2-dimethyl-3-(2-methylprop-1-enyl)cyclopropane-1-carboxylate"
-        }
-      ]
-    },
-    {
-      "code": "sanind-0001-02960",
-      "display": "Qo'rg'oshin",
-      "designation": [
-        {
-          "language": "ru",
-          "value": "Свинец (Pb)"
-        },
-        {
-          "language": "en",
-          "value": "Lead (Pb)"
         }
       ]
     },
@@ -42391,5 +42083,5 @@
   "hierarchyMeaning": "is-a",
   "language": "uz",
   "experimental": true,
-  "count": 3027
+  "count": 3005
 }

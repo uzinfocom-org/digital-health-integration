@@ -12,7 +12,7 @@ Har bir namunada namuna raqami (`identifier`), `status`, [Substance names](Value
 
 #### Har bir Public Health Laboratory Specimen quyidagilarni qo'llab-quvvatlashi shart
 
-- laboratoriya namunani qabul qilishda beradigan ro'yxatga olish raqami (`accessionIdentifier`) va qabul qilingan vaqt (`receivedTime`);
+- laboratoriya dalolatnomani qabul qilishda beradigan ro'yxatga olish raqami (`accessionIdentifier`), `assigner` da SES bilan, va qabul qilingan vaqt (`receivedTime`);
 - holat: olinganda yoki qabul qilinganda `available`, rad etilganda `unavailable`;
 - `type.text` dagi SEX LIS namuna nomi;
 - namunani kim olgani (`collection.collector`) va qancha olingani (`collection.quantity`);
@@ -46,7 +46,7 @@ Namuna raqami, idishdagi QR kod, qat'iy belgilangan [namuna raqami](NamingSystem
 
 #### Laboratoriya qabul qilgan namuna
 
-Qabul qilishda laboratoriya o'z ro'yxatga olish raqamini [laboratoriyada ro'yxatga olish raqami](NamingSystem-sanitary-lab-accession-number-system.html) tizimida va qabul qilingan vaqtni qo'shadi:
+Qabul qilishda laboratoriya o'z ro'yxatga olish raqamini va qabul qilingan vaqtni qo'shadi. Har bir laboratoriya dalolatnomalarni o'z ro'yxatga olish jurnalida raqamlaydi, shuning uchun [laboratoriyada ro'yxatga olish raqami](NamingSystem-sanitary-lab-accession-number-system.html) tizimi SES ning STIR i va laboratoriya bo'limi kodi bilan tugaydi:
 
 ```json
 {
@@ -55,7 +55,7 @@ Qabul qilishda laboratoriya o'z ro'yxatga olish raqamini [laboratoriyada ro'yxat
   "language": "uz",
   "identifier": [ { "system": "https://dhp.uz/fhir/core/sid/doc/uz/sanitary-sample", "value": "247-1" } ],
   "accessionIdentifier": {
-    "system": "https://dhp.uz/fhir/core/sid/doc/uz/sanitary-lab-accession",
+    "system": "https://dhp.uz/fhir/core/sid/doc/uz/sanitary-lab-accession/200935935/sanlab-0001-00001",
     "value": "26",
     "assigner": { "reference": "Organization/example-public-health-ses-laboratory" }
   },
@@ -81,5 +81,15 @@ Qabul qilishda laboratoriya o'z ro'yxatga olish raqamini [laboratoriyada ro'yxat
 ```
 
 Laboratoriya namunani rad etganda `status` ni `unavailable` ga o'rnating va namuna olish dalolatnomasini bekor qiling.
+
+#### Identifikator slaysi {#identifier-slices}
+
+Identifikator o'zining `system` URI si bo'yicha tanlanadi, shuning uchun u aniq mos kelishi shart:
+
+| Slays | Identifikator | `system` | Misol |
+|---|---|---|---|
+| `sampleNumber` | Namuna raqami (QR kod) | `https://dhp.uz/fhir/core/sid/doc/uz/sanitary-sample` | `247-1` |
+
+`accessionIdentifier` slays emas: uning `system` i dalolatnomani ro'yxatga oladigan laboratoriya bilan cheklangan, `https://dhp.uz/fhir/core/sid/doc/uz/sanitary-lab-accession/{soliq-id}/{department-code}`.
 
 [Tez boshlash](#quick-start) bo'limiga qarang.

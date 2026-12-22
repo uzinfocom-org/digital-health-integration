@@ -27,7 +27,7 @@ The report number uses the fixed [public health laboratory report number](Naming
 {
   "resourceType": "DiagnosticReport",
   "meta": { "profile": ["https://dhp.uz/fhir/integrations/StructureDefinition/public-health-lab-diagnosticreport"] },
-  "identifier": [ { "system": "https://dhp.uz/fhir/core/sid/doc/uz/sanitary-lab-report", "value": "B-2026-000247" } ],
+  "identifier": [ { "system": "https://dhp.uz/fhir/core/sid/doc/uz/sanitary-lab-report", "value": "247-26" } ],
   "basedOn": [ { "reference": "ServiceRequest/[id]" } ],
   "status": "final",
   "category": [
@@ -47,7 +47,7 @@ The report number uses the fixed [public health laboratory report number](Naming
 }
 ```
 
-Water, soil and food reports use the UZ Core report types; the air report uses the [Public health laboratory report type](CodeSystem-public-health-lab-report-type-cs.html) code system.
+Water, air, soil and food reports use the UZ Core [lab report types](https://dhp.uz/fhir/core/en/CodeSystem-lab-report-types-cs.html); the air report is `lab-rep-152`.
 
 #### A drinking water report with a conclusion
 
@@ -56,7 +56,7 @@ Water, soil and food reports use the UZ Core report types; the air report uses t
   "resourceType": "DiagnosticReport",
   "meta": { "profile": ["https://dhp.uz/fhir/integrations/StructureDefinition/public-health-lab-diagnosticreport"] },
   "language": "uz",
-  "identifier": [ { "system": "https://dhp.uz/fhir/core/sid/doc/uz/sanitary-lab-report", "value": "B-2026-000247" } ],
+  "identifier": [ { "system": "https://dhp.uz/fhir/core/sid/doc/uz/sanitary-lab-report", "value": "247-26" } ],
   "basedOn": [ { "reference": "ServiceRequest/example-public-health-lab-servicerequest" } ],
   "status": "final",
   "category": [
@@ -80,10 +80,18 @@ Water, soil and food reports use the UZ Core report types; the air report uses t
   "result": [
     { "reference": "Observation/example-public-health-lab-result-drinking-water" }
   ],
-  "conclusion": "Namuna qoldiq xlor bo'yicha O'z DSt 950:2011 talablariga mos emas: qoldiq xlor me'yordan past. Nitratlar me'yor doirasida."
+  "conclusion": "Qoldiq xlor me'yordan past, O'z DSt 950:2011 ga mos emas. Nitrat me'yorda."
 }
 ```
 
 Send the report, its results and the updated sampling act together in a transaction Bundle, and set the sampling act to `completed` once the public health doctor confirms the report.
+
+#### The identifier slice {#identifier-slices}
+
+The identifier is selected by its `system` URI, so it must match exactly:
+
+| Slice | Identifier | `system` | Example |
+|---|---|---|---|
+| `reportNumber` | Report number | `https://dhp.uz/fhir/core/sid/doc/uz/sanitary-lab-report` | `247-26` |
 
 See [Quick Start](#quick-start).

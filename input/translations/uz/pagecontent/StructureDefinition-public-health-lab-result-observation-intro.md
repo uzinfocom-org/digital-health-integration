@@ -48,7 +48,7 @@ Natija ID si [sanitariya laboratoriyasi natija raqami](NamingSystem-sanitary-lab
 {
   "resourceType": "Observation",
   "meta": { "profile": ["https://dhp.uz/fhir/integrations/StructureDefinition/public-health-lab-result-observation"] },
-  "identifier": [ { "system": "https://dhp.uz/fhir/core/sid/doc/uz/sanitary-lab-result", "value": "R-2026-000247-1" } ],
+  "identifier": [ { "system": "https://dhp.uz/fhir/core/sid/doc/uz/sanitary-lab-result", "value": "247-26-01" } ],
   "status": "final",
   "category": [
     { "coding": [ { "system": "http://terminology.hl7.org/CodeSystem/observation-category", "code": "laboratory" } ] },
@@ -63,23 +63,27 @@ Natija ID si [sanitariya laboratoriyasi natija raqami](NamingSystem-sanitary-lab
   "component": [ {
     "code": { "coding": [ {
       "system": "https://terminology.dhp.uz/fhir/integrations/CodeSystem/public-health-lab-indicator-cs",
-      "code": "sanind-0001-00070"
+      "code": "sanind-0001-00001"
     } ] },
-    "valueQuantity": { "value": 12.4, "unit": "mg/l", "system": "https://terminology.dhp.uz/fhir/core/CodeSystem/lab-units-cs", "code": "mg/l" }
+    "valueQuantity": {
+      "value": 12.4, "unit": "mg/l",
+      "system": "http://unitsofmeasure.org",
+      "code": "mg/L"
+    }
   } ]
 }
 ```
 
 #### Ikki ko'rsatkichli natija
 
-Laborantni va har bir ko'rsatkich uchun me'yor, standart va interpretatsiyani qo'shing. 0,3-0,5 mg/l me'yorda 0,2 mg/l qoldiq xlor `complianceStatus` `BELOW` ga ega va `L` sifatida yuboriladi; 12,4 mg/l nitratlar me'yor doirasida, `N` sifatida yuboriladi:
+Laborantni va har bir ko'rsatkich uchun me'yor, standart va interpretatsiyani qo'shing. 0,3-0,5 mg/l me'yorda 0,2 mg/l qoldiq xlor `complianceStatus` `BELOW` ga ega va `L` sifatida yuboriladi; 12,4 mg/l nitratlar me'yor doirasida, `N` sifatida yuboriladi. Suvdagi nitrat uchun LOINC `9480-5` testi bor, u ikkinchi kodlash sifatida yuboriladi:
 
 ```json
 {
   "resourceType": "Observation",
   "meta": { "profile": ["https://dhp.uz/fhir/integrations/StructureDefinition/public-health-lab-result-observation"] },
   "language": "uz",
-  "identifier": [ { "system": "https://dhp.uz/fhir/core/sid/doc/uz/sanitary-lab-result", "value": "R-2026-000247-1" } ],
+  "identifier": [ { "system": "https://dhp.uz/fhir/core/sid/doc/uz/sanitary-lab-result", "value": "247-26-01" } ],
   "status": "final",
   "category": [
     { "coding": [ { "system": "http://terminology.hl7.org/CodeSystem/observation-category", "code": "laboratory" } ] },
@@ -104,13 +108,25 @@ Laborantni va har bir ko'rsatkich uchun me'yor, standart va interpretatsiyani qo
         } ],
         "text": "Qoldiq xlor"
       },
-      "valueQuantity": { "value": 0.2, "unit": "mg/l", "system": "https://terminology.dhp.uz/fhir/core/CodeSystem/lab-units-cs", "code": "mg/l" },
+      "valueQuantity": {
+        "value": 0.2, "unit": "mg/l",
+        "system": "http://unitsofmeasure.org",
+        "code": "mg/L"
+      },
       "interpretation": [ { "coding": [ {
         "system": "http://terminology.hl7.org/CodeSystem/v3-ObservationInterpretation", "code": "L"
       } ] } ],
       "referenceRange": [ {
-        "low": { "value": 0.3, "unit": "mg/l", "system": "https://terminology.dhp.uz/fhir/core/CodeSystem/lab-units-cs", "code": "mg/l" },
-        "high": { "value": 0.5, "unit": "mg/l", "system": "https://terminology.dhp.uz/fhir/core/CodeSystem/lab-units-cs", "code": "mg/l" },
+        "low": {
+          "value": 0.3, "unit": "mg/l",
+          "system": "http://unitsofmeasure.org",
+          "code": "mg/L"
+        },
+        "high": {
+          "value": 0.5, "unit": "mg/l",
+          "system": "http://unitsofmeasure.org",
+          "code": "mg/L"
+        },
         "text": "GOST 18190-72"
       } ]
     },
@@ -118,16 +134,27 @@ Laborantni va har bir ko'rsatkich uchun me'yor, standart va interpretatsiyani qo
       "code": {
         "coding": [ {
           "system": "https://terminology.dhp.uz/fhir/integrations/CodeSystem/public-health-lab-indicator-cs",
-          "code": "sanind-0001-00070", "display": "Nitratlar"
+          "code": "sanind-0001-00001", "display": "Nitrat"
+        }, {
+          "system": "http://loinc.org",
+          "code": "9480-5", "display": "Nitrate [Mass/volume] in Water"
         } ],
-        "text": "Nitratlar"
+        "text": "Nitrat"
       },
-      "valueQuantity": { "value": 12.4, "unit": "mg/l", "system": "https://terminology.dhp.uz/fhir/core/CodeSystem/lab-units-cs", "code": "mg/l" },
+      "valueQuantity": {
+        "value": 12.4, "unit": "mg/l",
+        "system": "http://unitsofmeasure.org",
+        "code": "mg/L"
+      },
       "interpretation": [ { "coding": [ {
         "system": "http://terminology.hl7.org/CodeSystem/v3-ObservationInterpretation", "code": "N"
       } ] } ],
       "referenceRange": [ {
-        "high": { "value": 45, "unit": "mg/l", "system": "https://terminology.dhp.uz/fhir/core/CodeSystem/lab-units-cs", "code": "mg/l" },
+        "high": {
+          "value": 45, "unit": "mg/l",
+          "system": "http://unitsofmeasure.org",
+          "code": "mg/L"
+        },
         "text": "GOST 33045-2014"
       } ]
     }
@@ -136,5 +163,13 @@ Laborantni va har bir ko'rsatkich uchun me'yor, standart va interpretatsiyani qo
 ```
 
 Hid yoki rang kabi organoleptik ko'rsatkichni `component.valueString` da matn sifatida yuboring. Ko'rsatkich natijasi yo'q yoki yaroqsiz bo'lsa, uning `value[x]` ini yubormang va `component.dataAbsentReason` `not-performed` ni yuboring.
+
+#### Identifikator slaysi {#identifier-slices}
+
+Identifikator o'zining `system` URI si bo'yicha tanlanadi, shuning uchun u aniq mos kelishi shart:
+
+| Slays | Identifikator | `system` | Misol |
+|---|---|---|---|
+| `resultNumber` | Namuna natijasi ID si | `https://dhp.uz/fhir/core/sid/doc/uz/sanitary-lab-result` | `247-26-01` |
 
 [Tez boshlash](#quick-start) bo'limiga qarang.

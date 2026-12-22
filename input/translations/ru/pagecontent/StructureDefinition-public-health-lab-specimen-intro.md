@@ -12,7 +12,7 @@ Public Health Laboratory Specimen - это одна проба воды, воз�
 
 #### Каждый Public Health Laboratory Specimen должен поддерживать
 
-- регистрационный номер, который лаборатория присваивает пробе при приёме (`accessionIdentifier`), и время приёма (`receivedTime`);
+- регистрационный номер, который лаборатория присваивает акту при приёме (`accessionIdentifier`), с СЭС в `assigner`,, и время приёма (`receivedTime`);
 - статус: `available` при отборе или приёме, `unavailable` при отклонении;
 - наименование пробы в ЛИС СЭС в `type.text`;
 - кто отобрал пробу (`collection.collector`) и в каком объёме (`collection.quantity`);
@@ -46,7 +46,7 @@ Public Health Laboratory Specimen - это одна проба воды, воз�
 
 #### Проба, принятая лабораторией
 
-При приёме лаборатория добавляет свой регистрационный номер в системе [регистрационного номера пробы в лаборатории](NamingSystem-sanitary-lab-accession-number-system.html) и время приёма:
+При приёме лаборатория добавляет свой регистрационный номер и время приёма. Каждая лаборатория нумерует акты в своём журнале регистрации, поэтому система [регистрационного номера в лаборатории](NamingSystem-sanitary-lab-accession-number-system.html) заканчивается ИНН СЭС и кодом отдела лаборатории:
 
 ```json
 {
@@ -55,7 +55,7 @@ Public Health Laboratory Specimen - это одна проба воды, воз�
   "language": "uz",
   "identifier": [ { "system": "https://dhp.uz/fhir/core/sid/doc/uz/sanitary-sample", "value": "247-1" } ],
   "accessionIdentifier": {
-    "system": "https://dhp.uz/fhir/core/sid/doc/uz/sanitary-lab-accession",
+    "system": "https://dhp.uz/fhir/core/sid/doc/uz/sanitary-lab-accession/200935935/sanlab-0001-00001",
     "value": "26",
     "assigner": { "reference": "Organization/example-public-health-ses-laboratory" }
   },
@@ -81,5 +81,15 @@ Public Health Laboratory Specimen - это одна проба воды, воз�
 ```
 
 Если лаборатория отклоняет пробу, установите `status` в `unavailable` и отзовите акт отбора проб.
+
+#### Срез идентификатора {#identifier-slices}
+
+Идентификатор выбирается по своему URI `system`, поэтому он должен совпадать в точности:
+
+| Срез | Идентификатор | `system` | Пример |
+|---|---|---|---|
+| `sampleNumber` | Номер пробы (QR-код) | `https://dhp.uz/fhir/core/sid/doc/uz/sanitary-sample` | `247-1` |
+
+`accessionIdentifier` - не срез: его `system` ограничена лабораторией, которая регистрирует акт, `https://dhp.uz/fhir/core/sid/doc/uz/sanitary-lab-accession/{soliq-id}/{department-code}`.
 
 См. [Быстрый старт](#quick-start).
