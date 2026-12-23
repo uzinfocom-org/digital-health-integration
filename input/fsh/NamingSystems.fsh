@@ -101,6 +101,24 @@ Usage: #definition
 * uniqueId[=].value = "https://dhp.uz/fhir/core/sid/doc/uz/medical-record-number/dmed"
 * uniqueId[=].preferred = true
 
+// CORE-RELEASE #235: remove once UZ Core releases uzb-dispensary-registration-number-dmed
+Instance: dispensary-registration-number-dmed-system
+InstanceOf: NamingSystem
+Description: "Dispensary registration record numbers assigned by DMED"
+Usage: #definition
+* url = "https://terminology.dhp.uz/fhir/integrations/NamingSystem/dispensary-registration-number-dmed-system"
+* name = "DMEDDispensaryRegistrationNumberSystem"
+* status = #active
+* kind = #identifier
+* date = "2026-12-23"
+* publisher = "Uzinfocom"
+* responsible = "Ministry of Health of the Republic of Uzbekistan"
+* description = "This system identifies the resources sent for a dispensary registration record in DMED. The value is the ID of the record in DMED with a suffix naming the resource, such as 72414-dispensary for the EpisodeOfCare and 72414-dispensary-diagnosis for the Condition."
+* jurisdiction = urn:iso:std:iso:3166#UZ "Uzbekistan"
+* uniqueId[0].type = #uri
+* uniqueId[=].value = "https://dhp.uz/fhir/core/sid/doc/uz/dispensary-registration/dmed"
+* uniqueId[=].preferred = true
+
 Instance: medical-case-number-system
 InstanceOf: NamingSystem
 Description: "Identifier system for medical case (outpatient episode) numbers in Uzbekistan"
