@@ -18,6 +18,8 @@ Yangi ichki [Eligibility Part Revision](StructureDefinition-eligibility-part-rev
 
 #### O'zgartirildi
 
+[Dispensary Condition](StructureDefinition-dispensary-condition.html) misollari va ularning EpisodeOfCare resursi endi DMED yozuvi raqamini UZ Core [dispanser hisobi raqami](https://dhp.uz/fhir/core/NamingSystem-uzb-dispensary-registration-number-dmed.html) tizimida `https://dhp.uz/fhir/core/sid/doc/uz/dispensary-registration/dmed` identifikator sifatida, resursni bildiruvchi qo'shimcha bilan uzatadi, masalan `72414-dispensary-diagnosis`.
+
 Qo'llanma [UZ Core 0.16.0](https://dhp.uz/fhir/core/changelog.html) ga bog'liq.
 
 #### Buzuvchi o'zgarishlar

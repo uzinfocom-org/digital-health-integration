@@ -18,6 +18,8 @@
 
 #### Изменено
 
+[Dispensary Condition](StructureDefinition-dispensary-condition.html): примеры и их EpisodeOfCare теперь содержат номер записи DMED в качестве идентификатора в системе UZ Core [номера диспансерного учёта](https://dhp.uz/fhir/core/NamingSystem-uzb-dispensary-registration-number-dmed.html) `https://dhp.uz/fhir/core/sid/doc/uz/dispensary-registration/dmed` с суффиксом, который обозначает ресурс, например `72414-dispensary-diagnosis`.
+
 Руководство зависит от [UZ Core 0.16.0](https://dhp.uz/fhir/core/changelog.html).
 
 #### Несовместимые изменения

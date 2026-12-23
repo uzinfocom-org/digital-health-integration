@@ -18,6 +18,8 @@
 
 #### Changed
 
+[Dispensary Condition](StructureDefinition-dispensary-condition.html) examples and their EpisodeOfCare now carry the DMED record number as an identifier in the UZ Core [dispensary registration number](https://dhp.uz/fhir/core/NamingSystem-uzb-dispensary-registration-number-dmed.html) system `https://dhp.uz/fhir/core/sid/doc/uz/dispensary-registration/dmed`, with a suffix that names the resource, such as `72414-dispensary-diagnosis`.
+
 The guide depends on [UZ Core 0.16.0](https://dhp.uz/fhir/core/changelog.html).
 
 #### Breaking changes
