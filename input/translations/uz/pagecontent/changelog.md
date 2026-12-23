@@ -1,3 +1,9 @@
+### Versiya 0.16.1
+
+#### O'zgartirildi
+
+Bu versiyaning mazmuni dhp.uz saytida e'lon qilinmagan 0.16.0 versiyasi bilan bir xil.
+
 ### Versiya 0.16.0
 
 #### Qo'shildi

@@ -1,3 +1,9 @@
+### Version 0.16.1
+
+#### Changed
+
+This release has the same content as 0.16.0, which was not published on dhp.uz.
+
 ### Version 0.16.0
 
 #### Added
