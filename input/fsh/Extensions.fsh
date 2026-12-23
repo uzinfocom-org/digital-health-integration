@@ -45,8 +45,7 @@ Context: Device
 * valueMoney.currency 1..1
 * valueMoney.currency = #UZS
 
-// Shared with the DMED warehouse integration (PR #214), which uses it on InventoryItem and SupplyRequest:
-// keep this one definition and remove the copy from that branch.
+// Shared by the DMED warehouse (InventoryItem, SupplyRequest) and JihozMed (Device) integrations.
 Extension: FundingSourceExtension
 Id: funding-source
 Title: "Funding Source Extension"
@@ -57,6 +56,18 @@ Context: InventoryItem, SupplyRequest, Device
 * value[x] 1..1 MS
 * value[x] only CodeableConcept
 * valueCodeableConcept from AcquisitionFundingSourceVS (required)
+
+// ===================== DMED warehouse =====================
+
+Extension: SupplyDeliveryReturnReason
+Id: return-reason
+Title: "Supply Delivery Return Reason"
+Description: "Return reason as free text for supplied item line in return transactions."
+Context: SupplyDelivery.suppliedItem
+* ^status = #draft
+* ^experimental = true
+* value[x] only string
+* value[x] 1..1 MS
 
 Extension: AdmissionOrigin
 Id: admission-origin

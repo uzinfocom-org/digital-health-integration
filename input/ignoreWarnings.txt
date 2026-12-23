@@ -1603,3 +1603,13 @@ The Target Code System http://www.whocc.no/atc|2026 is not fully defined and pop
 # LOINC is not loaded in the build, so the public health laboratory indicator ConceptMap's LOINC targets
 # cannot be checked here.
 The Target Code System http://loinc.org is not fully defined and populated, and no targetScope is specified, so the target code checking will not be performed
+
+# The DMED package unit code systems are flat lists, so the SNOMED ConceptMap maps a general unit (Ampoule) as
+# equivalent and its variants (Glass ampoule) as narrower. The validator reads that as a claim about a source
+# hierarchy that these lists do not have. The code prefixes occur in this ConceptMap only.
+The code pac-0001-%
+The code spac-0001-%
+# DMED lists the same unit twice under different names
+The codes pac-0001-00064 and pac-0001-00070 are both mapped to 733013000 as 'equivalent'%
+The codes spac-0001-00175 and spac-0001-00180 are both mapped to 733018009 as 'equivalent'%
+The codes spac-0001-00025 and spac-0001-00184 are both mapped to 732984005 as 'equivalent'%

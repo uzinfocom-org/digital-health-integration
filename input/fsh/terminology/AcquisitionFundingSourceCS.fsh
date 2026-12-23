@@ -1,7 +1,7 @@
 CodeSystem: AcquisitionFundingSourceCS
 Id: acquisition-funding-source-cs
 Title: "Acquisition funding source"
-Description: "Sources of funds used to finance the acquisition of medical supplies and products, used in the DMED warehouse and JihozMed integrations"
+Description: "Sources of funds used to finance the acquisition of medical supplies and products, used in the medicine inventory (DMED Sklad) and medical equipment (JihozMed) integrations"
 * insert OriginalCodeSystemDraft(acquisition-funding-source-cs)
 * ^language = #uz
 

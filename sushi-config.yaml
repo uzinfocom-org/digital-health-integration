@@ -134,6 +134,8 @@ pages:
     title: Psychiatry
   cancer.md:
     title: Cancer
+  dmed-warehouse.md:
+    title: Medicine Inventory (DMED Sklad)
   hepatitis.md:
     title: Hepatitis
   medical-equipment.md:

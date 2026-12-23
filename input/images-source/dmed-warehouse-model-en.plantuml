@@ -1,0 +1,25 @@
+@startuml dmed-warehouse-model-en
+hide circle
+hide empty members
+title How DMED warehouse records fit together
+
+class Medication [[https://dhp.uz/fhir/core/StructureDefinition-uz-core-medication.html{Open the UZ Core Medication profile}]]
+class DMEDInventoryItem [[StructureDefinition-dmed-inventoryitem.html{Open the DMEDInventoryItem profile}]] #E8F0FE
+class DMEDInventoryReport [[StructureDefinition-dmed-inventoryreport.html{Open the DMEDInventoryReport profile}]] #E8F0FE
+class DMEDSupplyRequest [[StructureDefinition-dmed-supplyrequest.html{Open the DMEDSupplyRequest profile}]] #E8F0FE
+class DMEDSupplyDelivery [[StructureDefinition-dmed-supplydelivery.html{Open the DMEDSupplyDelivery profile}]] #E8F0FE
+class Location [[https://dhp.uz/fhir/core/StructureDefinition-uz-core-location.html{Open the UZ Core Location profile}]]
+
+Medication "0..1" <-- "0..*" DMEDInventoryItem : « productReference »
+Medication "0..1" <-- "0..*" DMEDSupplyRequest : « item »
+DMEDInventoryItem "0..*" <-- "0..*" DMEDInventoryReport : « inventoryListing.item.item »
+DMEDInventoryItem "0..1" <-- "0..*" DMEDSupplyDelivery : « suppliedItem.itemReference »
+DMEDSupplyRequest "0..*" <-- "0..*" DMEDSupplyDelivery : « basedOn »
+DMEDInventoryItem "0..*" --> "0..1" Location : « instance.location »
+DMEDInventoryReport "0..*" --> "1..*" Location : « inventoryListing.location »
+DMEDSupplyRequest "0..*" --> "0..1" Location : « deliverFrom, deliverTo »
+DMEDSupplyDelivery "0..*" --> "0..1" Location : « extension[deliverFrom], destination »
+
+caption Organizations and practitioners are left out to keep the diagram readable.
+
+@enduml

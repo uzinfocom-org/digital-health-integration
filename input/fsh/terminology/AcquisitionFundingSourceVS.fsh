@@ -1,7 +1,7 @@
 ValueSet: AcquisitionFundingSourceVS
 Id: acquisition-funding-source-vs
 Title: "Acquisition funding source"
-Description: "Sources of funds used to finance the acquisition of medical supplies and products, used in the DMED warehouse and JihozMed integrations"
+Description: "Sources of funds used to finance the acquisition of medical supplies and products, used in the medicine inventory (DMED Sklad) and medical equipment (JihozMed) integrations"
 * insert IntegrationsValueSet(acquisition-funding-source-vs)
 
 * include codes from system acquisition-funding-source-cs
