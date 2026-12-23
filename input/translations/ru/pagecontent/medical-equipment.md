@@ -26,8 +26,6 @@ JihozMed - система учёта медицинского оборудова
 
 Пример: [example-medical-equipment-device-colonoscope](Device-example-medical-equipment-device-colonoscope.html)
 
-<!-- CORE-RELEASE #228 -->
-
 | Записываемая информация | Справочник | Пример кода | Где хранится |
 | :--- | :--- | :--- | :--- |
 | Инвентарный номер JihozMed (`inventory_number`) | [NamingSystem](NamingSystem-jihozmed-inventory-number-system.html) | система `https://dhp.uz/fhir/core/sid/prd/uz/device/jihozmed`, значение `10001922` | `identifier[jihozmed]` |
@@ -47,7 +45,7 @@ JihozMed - система учёта медицинского оборудова
 | Организация-балансодержатель (`organization`) | - | ссылка на [Organization](#supporting-resources) | `owner` |
 | Отделение (`responsible_person_department`) | - | ссылка на [Location](#recording-the-department-location) | `location` |
 | Страна компании-производителя (`manufacturer_country`) | [ISO 3166](https://dhp.uz/fhir/core/ru/ValueSet-iso-3166-2-vs.html) | `urn:iso:std:iso:3166#LT` | `property[manufacturerCountry].valueCodeableConcept` |
-| Страна производства (`manufacture_country`) | [ISO 3166](https://dhp.uz/fhir/core/ru/ValueSet-iso-3166-2-vs.html) | `urn:iso:std:iso:3166#LT` | `extension[countryOfOrigin]` |
+| Страна производства (`manufacture_country`) | [ISO 3166](https://dhp.uz/fhir/core/ru/ValueSet-iso-3166-2-vs.html) | `urn:iso:std:iso:3166#LT` | `property[countryOfOrigin].valueCodeableConcept` |
 | Дата установки (`installation_date`) | - | `2018-05-10` | `extension[installationDate]` |
 | Дата окончания гарантии (`warranty_period`) | - | `2023-01-01` | `extension[warrantyDate]` |
 | Цена (`equipment_price`) | - | `7431127` UZS | `extension[price]` |

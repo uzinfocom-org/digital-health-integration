@@ -35,8 +35,6 @@ Yangilashda `If-Match` da serverdan olingan versiyani ko'rsating. Qo'llab-quvvat
 
 ### Bog'liq bo'limlar
 
-<!-- CORE-RELEASE #227 -->
-
 - [UZ Core Specimen](https://dhp.uz/fhir/core/uz/StructureDefinition-uz-core-specimen.html) &middot; [UZ Core Location](https://dhp.uz/fhir/core/uz/StructureDefinition-uz-core-location.html)
 - [Public Health Laboratory ServiceRequest](StructureDefinition-public-health-lab-servicerequest.html) &middot; [Public Health Laboratory Result Observation](StructureDefinition-public-health-lab-result-observation.html) &middot; [Public Health Laboratory DiagnosticReport](StructureDefinition-public-health-lab-diagnosticreport.html)
-- [Substance names](ValueSet-substance-names-vs.html) &middot; [Namuna raqami](NamingSystem-sanitary-sample-number-system.html) &middot; [Laboratoriyada ro'yxatga olish raqami](NamingSystem-sanitary-lab-accession-number-system.html)
+- [Substance names](ValueSet-substance-names-vs.html) &middot; [Namuna raqami](https://dhp.uz/fhir/core/NamingSystem-uzb-sanitary-sample-number.html) &middot; [Laboratoriyada ro'yxatga olish raqami](NamingSystem-sanitary-lab-accession-number-system.html)

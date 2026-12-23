@@ -89,7 +89,7 @@ Tizimlar [JihozMed inventar raqami](NamingSystem-jihozmed-inventory-number-syste
 
 #### Uskuna ma'lumotlarini qo'shish
 
-UzASBO raqami, nomlar, yaroqlilik holati, ishlab chiqaruvchi ma'lumotlari, bo'lim va ishlab chiqaruvchi mamlakatini qo'shing. Ishlab chiqaruvchi mamlakati platforma qidira oladigan UZ Core `manufacturerCountry` xususiyatida uzatiladi:
+UzASBO raqami, nomlar, yaroqlilik holati, ishlab chiqaruvchi ma'lumotlari, bo'lim, ishlab chiqaruvchi mamlakati va ishlab chiqarilgan mamlakatni qo'shing. Ikkala mamlakat UZ Core `manufacturerCountry` va `countryOfOrigin` xususiyatlarida uzatiladi; platforma ishlab chiqaruvchi mamlakati bo'yicha qidira oladi:
 
 ```json
 {
@@ -129,6 +129,12 @@ UzASBO raqami, nomlar, yaroqlilik holati, ishlab chiqaruvchi ma'lumotlari, bo'li
       "code": "manufacturer-country"
     } ] },
     "valueCodeableConcept": { "coding": [ { "system": "urn:iso:std:iso:3166", "code": "LT" } ] }
+  }, {
+    "type": { "coding": [ {
+      "system": "https://terminology.dhp.uz/fhir/core/CodeSystem/device-property-type-cs",
+      "code": "country-of-origin"
+    } ] },
+    "valueCodeableConcept": { "coding": [ { "system": "urn:iso:std:iso:3166", "code": "LT" } ] }
   } ]
 }
 ```
@@ -139,16 +145,11 @@ JihozMed da uskunaning uchta holati bor. "Ishchi holatda" `availabilityStatus` d
 
 Qolgan JihozMed maydonlari ushbu qo'llanmaning kengaytmalarida uzatiladi. Moliyalashtirish manbasi UZ Core moliyalashtirish manbalari kodlarini o'z ichiga olgan [moliyalashtirish manbalari](ValueSet-acquisition-funding-source-vs.html) qiymatlar to'plamidan kod oladi. JihozMed o'zining moliyalashtirish manbasi qiymatlarini yuborishdan oldin shu kodlarga o'tkazadi va kartada manba bo'lmasa, kengaytmani yubormaydi:
 
-<!-- CORE-RELEASE #228 -->
-
 ```json
 {
   "resourceType": "Device",
   "meta": { "profile": ["https://dhp.uz/fhir/integrations/StructureDefinition/medical-equipment-device"] },
   "extension": [ {
-    "url": "https://dhp.uz/fhir/integrations/StructureDefinition/device-country-of-origin",
-    "valueCodeableConcept": { "coding": [ { "system": "urn:iso:std:iso:3166", "code": "LT" } ] }
-  }, {
     "url": "https://dhp.uz/fhir/integrations/StructureDefinition/device-installation-date",
     "valueDateTime": "2018-05-10"
   }, {

@@ -82,43 +82,6 @@ Usage: #definition
 * uniqueId[=].preferred = true
 * uniqueId[=].comment = "This is the root URI. In practice, append the code of the medical information system: https://dhp.uz/fhir/core/sid/doc/uz/medical-record-number/{mis}"
 
-// CORE-RELEASE #235: remove once UZ Core releases uzb-medical-record-number-dmed
-Instance: medical-record-number-dmed-system
-InstanceOf: NamingSystem
-Description: "Hospitalization identifiers assigned by DMED"
-Usage: #definition
-* url = "https://terminology.dhp.uz/fhir/integrations/NamingSystem/medical-record-number-dmed-system"
-* name = "DMEDMedicalRecordNumberSystem"
-* status = #active
-* kind = #identifier
-* date = "2026-12-23"
-* publisher = "Uzinfocom"
-* responsible = "Ministry of Health of the Republic of Uzbekistan"
-* description = "This system identifies an inpatient stay recorded in DMED. The value is hospitalization.id as DMED stores it, with no prefix, such as 20612."
-* jurisdiction = urn:iso:std:iso:3166#UZ "Uzbekistan"
-* usage = "Used as described in the medical record number system (medical-record-number-system), which this system scopes to DMED."
-* uniqueId[0].type = #uri
-* uniqueId[=].value = "https://dhp.uz/fhir/core/sid/doc/uz/medical-record-number/dmed"
-* uniqueId[=].preferred = true
-
-// CORE-RELEASE #235: remove once UZ Core releases uzb-dispensary-registration-number-dmed
-Instance: dispensary-registration-number-dmed-system
-InstanceOf: NamingSystem
-Description: "Dispensary registration record numbers assigned by DMED"
-Usage: #definition
-* url = "https://terminology.dhp.uz/fhir/integrations/NamingSystem/dispensary-registration-number-dmed-system"
-* name = "DMEDDispensaryRegistrationNumberSystem"
-* status = #active
-* kind = #identifier
-* date = "2026-12-23"
-* publisher = "Uzinfocom"
-* responsible = "Ministry of Health of the Republic of Uzbekistan"
-* description = "This system identifies the resources sent for a dispensary registration record in DMED. The value is the ID of the record in DMED with a suffix naming the resource, such as 72414-dispensary for the EpisodeOfCare and 72414-dispensary-diagnosis for the Condition."
-* jurisdiction = urn:iso:std:iso:3166#UZ "Uzbekistan"
-* uniqueId[0].type = #uri
-* uniqueId[=].value = "https://dhp.uz/fhir/core/sid/doc/uz/dispensary-registration/dmed"
-* uniqueId[=].preferred = true
-
 Instance: medical-case-number-system
 InstanceOf: NamingSystem
 Description: "Identifier system for medical case (outpatient episode) numbers in Uzbekistan"
@@ -471,25 +434,6 @@ Usage: #definition
 * usage = "Used in ServiceRequest.identifier of the Public Health Laboratory ServiceRequest. When the SES sends the same act to another laboratory (Boshqa laboratoriyaga qo'shish), the LIS keeps the act ID, so each laboratory's ServiceRequest carries the same value and they differ in performerType: a conditional create searches by identifier and performer-type."
 * uniqueId[0].type = #uri
 * uniqueId[=].value = "https://dhp.uz/fhir/core/sid/doc/uz/sanitary-sampling-act"
-* uniqueId[=].preferred = true
-
-// CORE-RELEASE #227: remove once UZ Core releases uzb-sanitary-sample-number
-Instance: sanitary-sample-number-system
-InstanceOf: NamingSystem
-Description: "Identifier system for public health laboratory sample numbers in Uzbekistan"
-Usage: #definition
-* url = "https://terminology.dhp.uz/fhir/integrations/NamingSystem/sanitary-sample-number-system"
-* name = "UzbekistanSanitarySampleNumber"
-* status = #active
-* kind = #identifier
-* publisher = "Uzinfocom"
-* responsible = "Ministry of Health of the Republic of Uzbekistan"
-* date = "2026-12-03"
-* description = "Naming system for the sample numbers that the LIS SES gives to the samples listed in a sampling act. The number is the value of the sample's QR code: the act ID, a hyphen and the sample's sequence number within the act, so 247-1 is the first sample of act 247. Because act IDs are unique nationwide, so are sample numbers. UZ Core defines the same system as uzb-sanitary-sample-number for Substance.identifier; this NamingSystem is removed once this guide depends on a UZ Core release that has it."
-* jurisdiction = urn:iso:std:iso:3166#UZ "Uzbekistan"
-* usage = "Used in Specimen.identifier of the Public Health Laboratory Specimen"
-* uniqueId[0].type = #uri
-* uniqueId[=].value = "https://dhp.uz/fhir/core/sid/doc/uz/sanitary-sample"
 * uniqueId[=].preferred = true
 
 Instance: sanitary-lab-accession-number-system

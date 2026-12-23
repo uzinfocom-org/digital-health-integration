@@ -59,15 +59,14 @@ Description: "Integration profile for medical equipment cards transferred from t
 * location ^short = "Department where the device is installed (responsible_person_department), once JihozMed departments exist as Locations"
 
 * property[manufacturerCountry] ^short = "Country of the manufacturer company (manufacturer_country)"
+* property[countryOfOrigin] MS
+* property[countryOfOrigin] ^short = "Country of manufacture (manufacture_country)"
 
-// CORE-RELEASE #228
 * extension contains
-    DeviceCountryOfOrigin named countryOfOrigin 0..1 MS and
     DeviceInstallationDate named installationDate 0..1 MS and
     DeviceWarrantyDate named warrantyDate 0..1 MS and
     DevicePrice named price 0..1 MS and
     FundingSourceExtension named fundingSource 0..1 MS
-* extension[countryOfOrigin] ^short = "Country of manufacture (manufacture_country)"
 * extension[installationDate] ^short = "Installation date (installation_date)"
 * extension[warrantyDate] ^short = "Warranty end date (warranty_period)"
 * extension[price] ^short = "Equipment price in UZS (equipment_price)"
@@ -108,9 +107,8 @@ Usage: #example
 * owner = Reference(Organization/example-organization)
 * location = Reference(Location/example-medical-equipment-endoscopy-department)
 * property[manufacturerCountry].valueCodeableConcept = $iso-3166#LT
+* property[countryOfOrigin].valueCodeableConcept = $iso-3166#LT
 
-// CORE-RELEASE #228
-* extension[countryOfOrigin].valueCodeableConcept = $iso-3166#LT
 * extension[installationDate].valueDateTime = "2018-05-10"
 * extension[warrantyDate].valueDateTime = "2023-01-01"
 * extension[price].valueMoney.value = 7431127

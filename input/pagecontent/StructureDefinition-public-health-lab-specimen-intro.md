@@ -23,9 +23,7 @@ The complete reference instances are the [drinking water sample](Specimen-exampl
 
 #### The smallest sample
 
-<!-- CORE-RELEASE #227 -->
-
-The sample number uses the fixed [public health sample number](NamingSystem-sanitary-sample-number-system.html) system, the QR code on the container:
+The sample number uses the fixed [public health sample number](https://dhp.uz/fhir/core/NamingSystem-uzb-sanitary-sample-number.html) system, the QR code on the container:
 
 ```json
 {

@@ -61,11 +61,9 @@ Example: [drinking water sampling act](ServiceRequest-example-public-health-lab-
 
 Each sample is a [Public Health Laboratory Specimen](StructureDefinition-public-health-lab-specimen.html). If the act is sent, it lists the sample in `specimen` and the sample points back to it in `request`. When the laboratory receives the sample, it adds its registration number and the time of receipt.
 
-<!-- CORE-RELEASE #227 -->
-
 | Information to record | Value set or system | Example | Stored in |
 | :--- | :--- | :--- | :--- |
-| Sample number (QR code) | [NamingSystem](NamingSystem-sanitary-sample-number-system.html) | `247-1` | `identifier` |
+| Sample number (QR code) | [NamingSystem](https://dhp.uz/fhir/core/NamingSystem-uzb-sanitary-sample-number.html) | `247-1` | `identifier` |
 | Status | [SpecimenStatusVS](https://dhp.uz/fhir/core/ValueSet-specimen-status-vs.html) | `available` | `status` |
 | Sample name | [Substance names](ValueSet-substance-names-vs.html) | `substance-names-cs#sbnam-0031-00001` (Water supply network (consumer tap)) | `type`, with the LIS SES name in `type.text` |
 | Sampling object | - | "Toshkent shahar, Chilonzor tumani, 9-mavze, 12-uy" | `subject.display` |
@@ -148,12 +146,10 @@ Examples: [rejected sampling act](ServiceRequest-example-public-health-lab-servi
 
 ### Identifiers {#identifiers}
 
-<!-- CORE-RELEASE #227 -->
-
 | Number | NamingSystem | Stored in |
 | :--- | :--- | :--- |
 | Sampling act number | [sanitary-sampling-act](NamingSystem-sanitary-sampling-act-number-system.html) | `ServiceRequest.identifier` |
-| Sample number (QR code) | [sanitary-sample](NamingSystem-sanitary-sample-number-system.html) | `Specimen.identifier` |
+| Sample number (QR code) | [sanitary-sample](https://dhp.uz/fhir/core/NamingSystem-uzb-sanitary-sample-number.html) | `Specimen.identifier` |
 | Laboratory registration number | [public-health-lab-accession](NamingSystem-sanitary-lab-accession-number-system.html) | `Specimen.accessionIdentifier` |
 | Result ID | [public-health-lab-result](NamingSystem-sanitary-lab-result-number-system.html) | `Observation.identifier` |
 | Report number | [public-health-lab-report](NamingSystem-sanitary-lab-report-number-system.html) | `DiagnosticReport.identifier` |

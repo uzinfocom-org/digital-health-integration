@@ -1,17 +1,5 @@
 // ===================== Device (JihozMed integration) =====================
 
-// CORE-RELEASE #228
-Extension: DeviceCountryOfOrigin
-Id: device-country-of-origin
-Title: "Device Country of Origin"
-Description: "Country where the device was manufactured. The country of the manufacturer company goes in the UZ Core Device property manufacturerCountry and can differ from it."
-Context: Device
-* ^status = #draft
-* ^experimental = true
-* value[x] 1..1
-* value[x] only CodeableConcept
-* valueCodeableConcept from $iso-3166-2-vs (required)
-
 Extension: DeviceInstallationDate
 Id: device-installation-date
 Title: "Device Installation Date"

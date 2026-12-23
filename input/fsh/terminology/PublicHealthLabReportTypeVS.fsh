@@ -9,5 +9,4 @@ Description: "Report types of the LIS SES public health laboratory examinations 
 * $lab-report-types-cs#lab-rep-132 "Ichimlik suvini tekshirish bo'yicha sonli bayonnoma"
 * $lab-report-types-cs#lab-rep-134 "Tuproq namunalarini tekshirish bo'yicha - sonli bayonnoma"
 * $lab-report-types-cs#lab-rep-138 "Oziq-ovqat mahsulotlaridan olingan namunalarni tekshirish bo'yicha sonli bayonnoma"
-// CORE-RELEASE #226: lab-rep-152 is not in uz.dhp.core 0.15.0
 * $lab-report-types-cs#lab-rep-152 "Havo namunalarini tekshirish bo'yicha sonli bayonnoma"

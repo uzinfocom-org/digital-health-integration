@@ -63,11 +63,9 @@ Misol: [ichimlik suvidan namuna olish dalolatnomasi](ServiceRequest-example-publ
 
 Har bir namuna - [Public Health Laboratory Specimen](StructureDefinition-public-health-lab-specimen.html). Agar dalolatnoma yuborilsa, u namunani `specimen` da ko'rsatadi, namuna esa `request` da unga havola qiladi. Namunani qabul qilganda laboratoriya o'z ro'yxatga olish raqamini va qabul qilingan vaqtni qo'shadi.
 
-<!-- CORE-RELEASE #227 -->
-
 | Qayd etiladigan ma'lumot | Qiymatlar to'plami yoki tizim | Misol | Element |
 | :--- | :--- | :--- | :--- |
-| Namuna raqami (QR kod) | [NamingSystem](NamingSystem-sanitary-sample-number-system.html) | `247-1` | `identifier` |
+| Namuna raqami (QR kod) | [NamingSystem](https://dhp.uz/fhir/core/NamingSystem-uzb-sanitary-sample-number.html) | `247-1` | `identifier` |
 | Holat | [SpecimenStatusVS](https://dhp.uz/fhir/core/ValueSet-specimen-status-vs.html) | `available` | `status` |
 | Namuna nomi | [Substance names](ValueSet-substance-names-vs.html) | `substance-names-cs#sbnam-0031-00001` (Suv ta'minoti tarmog'i (iste'molchi krani)) | `type`, SEX LIS dagi nomi `type.text` da |
 | Namuna olish obyekti | - | "Toshkent shahar, Chilonzor tumani, 9-mavze, 12-uy" | `subject.display` |
@@ -150,12 +148,10 @@ Misollar: [rad etilgan namuna olish dalolatnomasi](ServiceRequest-example-public
 
 ### Identifikatorlar {#identifiers}
 
-<!-- CORE-RELEASE #227 -->
-
 | Raqam | NamingSystem | Element |
 | :--- | :--- | :--- |
 | Namuna olish dalolatnomasi raqami | [sanitary-sampling-act](NamingSystem-sanitary-sampling-act-number-system.html) | `ServiceRequest.identifier` |
-| Namuna raqami (QR kod) | [sanitary-sample](NamingSystem-sanitary-sample-number-system.html) | `Specimen.identifier` |
+| Namuna raqami (QR kod) | [sanitary-sample](https://dhp.uz/fhir/core/NamingSystem-uzb-sanitary-sample-number.html) | `Specimen.identifier` |
 | Laboratoriyada ro'yxatga olish raqami | [public-health-lab-accession](NamingSystem-sanitary-lab-accession-number-system.html) | `Specimen.accessionIdentifier` |
 | Natija ID si | [public-health-lab-result](NamingSystem-sanitary-lab-result-number-system.html) | `Observation.identifier` |
 | Bayonnoma raqami | [public-health-lab-report](NamingSystem-sanitary-lab-report-number-system.html) | `DiagnosticReport.identifier` |

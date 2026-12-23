@@ -87,7 +87,7 @@ The [JihozMed inventory number](NamingSystem-jihozmed-inventory-number-system.ht
 
 #### Adding the device details
 
-Add the UzASBO number, the names, the availability status, the manufacturer data, the department and the manufacturer's country. The manufacturer's country uses the UZ Core `manufacturerCountry` property, which the platform can search on:
+Add the UzASBO number, the names, the availability status, the manufacturer data, the department, the manufacturer's country and the country of manufacture. The two countries use the UZ Core `manufacturerCountry` and `countryOfOrigin` properties; the platform can search on the manufacturer's country:
 
 ```json
 {
@@ -127,6 +127,12 @@ Add the UzASBO number, the names, the availability status, the manufacturer data
       "code": "manufacturer-country"
     } ] },
     "valueCodeableConcept": { "coding": [ { "system": "urn:iso:std:iso:3166", "code": "LT" } ] }
+  }, {
+    "type": { "coding": [ {
+      "system": "https://terminology.dhp.uz/fhir/core/CodeSystem/device-property-type-cs",
+      "code": "country-of-origin"
+    } ] },
+    "valueCodeableConcept": { "coding": [ { "system": "urn:iso:std:iso:3166", "code": "LT" } ] }
   } ]
 }
 ```
@@ -137,16 +143,11 @@ JihozMed has three device states. "In working condition" is sent as `available` 
 
 The remaining JihozMed fields go in this guide's extensions. The funding source takes a code from the [funding source](ValueSet-acquisition-funding-source-vs.html) value set, which includes the UZ Core financing source codes. JihozMed converts its own funding source values to these codes before sending, and leaves the extension out when the card has none:
 
-<!-- CORE-RELEASE #228 -->
-
 ```json
 {
   "resourceType": "Device",
   "meta": { "profile": ["https://dhp.uz/fhir/integrations/StructureDefinition/medical-equipment-device"] },
   "extension": [ {
-    "url": "https://dhp.uz/fhir/integrations/StructureDefinition/device-country-of-origin",
-    "valueCodeableConcept": { "coding": [ { "system": "urn:iso:std:iso:3166", "code": "LT" } ] }
-  }, {
     "url": "https://dhp.uz/fhir/integrations/StructureDefinition/device-installation-date",
     "valueDateTime": "2018-05-10"
   }, {

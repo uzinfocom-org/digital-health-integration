@@ -63,11 +63,9 @@ graph LR
 
 Каждая проба - это [Public Health Laboratory Specimen](StructureDefinition-public-health-lab-specimen.html). Если акт передаётся, он указывает пробу в `specimen`, а проба ссылается на него в `request`. При приёме пробы лаборатория добавляет свой регистрационный номер и время приёма.
 
-<!-- CORE-RELEASE #227 -->
-
 | Информация | Набор значений или система | Пример | Элемент |
 | :--- | :--- | :--- | :--- |
-| Номер пробы (QR-код) | [NamingSystem](NamingSystem-sanitary-sample-number-system.html) | `247-1` | `identifier` |
+| Номер пробы (QR-код) | [NamingSystem](https://dhp.uz/fhir/core/NamingSystem-uzb-sanitary-sample-number.html) | `247-1` | `identifier` |
 | Статус | [SpecimenStatusVS](https://dhp.uz/fhir/core/ValueSet-specimen-status-vs.html) | `available` | `status` |
 | Наименование пробы | [Substance names](ValueSet-substance-names-vs.html) | `substance-names-cs#sbnam-0031-00001` (Водопроводная сеть (кран потребителя)) | `type`, наименование в ЛИС СЭС - в `type.text` |
 | Объект отбора проб | - | "Toshkent shahar, Chilonzor tumani, 9-mavze, 12-uy" | `subject.display` |
@@ -150,12 +148,10 @@ graph LR
 
 ### Идентификаторы {#identifiers}
 
-<!-- CORE-RELEASE #227 -->
-
 | Номер | NamingSystem | Элемент |
 | :--- | :--- | :--- |
 | Номер акта отбора проб | [sanitary-sampling-act](NamingSystem-sanitary-sampling-act-number-system.html) | `ServiceRequest.identifier` |
-| Номер пробы (QR-код) | [sanitary-sample](NamingSystem-sanitary-sample-number-system.html) | `Specimen.identifier` |
+| Номер пробы (QR-код) | [sanitary-sample](https://dhp.uz/fhir/core/NamingSystem-uzb-sanitary-sample-number.html) | `Specimen.identifier` |
 | Регистрационный номер в лаборатории | [public-health-lab-accession](NamingSystem-sanitary-lab-accession-number-system.html) | `Specimen.accessionIdentifier` |
 | ID результата | [public-health-lab-result](NamingSystem-sanitary-lab-result-number-system.html) | `Observation.identifier` |
 | Номер протокола | [public-health-lab-report](NamingSystem-sanitary-lab-report-number-system.html) | `DiagnosticReport.identifier` |

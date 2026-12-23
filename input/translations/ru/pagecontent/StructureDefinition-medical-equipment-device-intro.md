@@ -89,7 +89,7 @@ GET [base]/Device?type=https://terminology.dhp.uz/fhir/integrations/CodeSystem/d
 
 #### Добавление сведений об оборудовании
 
-Добавьте номер UzASBO, наименования, статус доступности, данные производителя, отделение и страну производителя. Страна производителя передаётся в свойстве UZ Core `manufacturerCountry`, по которому платформа умеет искать:
+Добавьте номер UzASBO, наименования, статус доступности, данные производителя, отделение, страну производителя и страну производства. Обе страны передаются в свойствах UZ Core `manufacturerCountry` и `countryOfOrigin`; платформа умеет искать по стране производителя:
 
 ```json
 {
@@ -129,6 +129,12 @@ GET [base]/Device?type=https://terminology.dhp.uz/fhir/integrations/CodeSystem/d
       "code": "manufacturer-country"
     } ] },
     "valueCodeableConcept": { "coding": [ { "system": "urn:iso:std:iso:3166", "code": "LT" } ] }
+  }, {
+    "type": { "coding": [ {
+      "system": "https://terminology.dhp.uz/fhir/core/CodeSystem/device-property-type-cs",
+      "code": "country-of-origin"
+    } ] },
+    "valueCodeableConcept": { "coding": [ { "system": "urn:iso:std:iso:3166", "code": "LT" } ] }
   } ]
 }
 ```
@@ -139,16 +145,11 @@ GET [base]/Device?type=https://terminology.dhp.uz/fhir/integrations/CodeSystem/d
 
 Остальные поля JihozMed передаются в расширениях этого руководства. Источник финансирования берёт код из набора значений [источников финансирования](ValueSet-acquisition-funding-source-vs.html), который включает коды источников финансирования UZ Core. JihozMed переводит свои значения источника финансирования в эти коды перед отправкой и не передаёт расширение, если у карточки его нет:
 
-<!-- CORE-RELEASE #228 -->
-
 ```json
 {
   "resourceType": "Device",
   "meta": { "profile": ["https://dhp.uz/fhir/integrations/StructureDefinition/medical-equipment-device"] },
   "extension": [ {
-    "url": "https://dhp.uz/fhir/integrations/StructureDefinition/device-country-of-origin",
-    "valueCodeableConcept": { "coding": [ { "system": "urn:iso:std:iso:3166", "code": "LT" } ] }
-  }, {
     "url": "https://dhp.uz/fhir/integrations/StructureDefinition/device-installation-date",
     "valueDateTime": "2018-05-10"
   }, {

@@ -24,8 +24,6 @@ Profile: [MedicalEquipmentDevice](StructureDefinition-medical-equipment-device.h
 
 Example: [example-medical-equipment-device-colonoscope](Device-example-medical-equipment-device-colonoscope.html)
 
-<!-- CORE-RELEASE #228 -->
-
 | Information to record | Value set | Example code | Stored in |
 | :--- | :--- | :--- | :--- |
 | JihozMed inventory number (`inventory_number`) | [NamingSystem](NamingSystem-jihozmed-inventory-number-system.html) | system `https://dhp.uz/fhir/core/sid/prd/uz/device/jihozmed`, value `10001922` | `identifier[jihozmed]` |
@@ -45,7 +43,7 @@ Example: [example-medical-equipment-device-colonoscope](Device-example-medical-e
 | Organization holding the device (`organization`) | - | reference to [Organization](#supporting-resources) | `owner` |
 | Department (`responsible_person_department`) | - | reference to [Location](#recording-the-department-location) | `location` |
 | Country of the manufacturer company (`manufacturer_country`) | [ISO 3166](https://dhp.uz/fhir/core/en/ValueSet-iso-3166-2-vs.html) | `urn:iso:std:iso:3166#LT` | `property[manufacturerCountry].valueCodeableConcept` |
-| Country of manufacture (`manufacture_country`) | [ISO 3166](https://dhp.uz/fhir/core/en/ValueSet-iso-3166-2-vs.html) | `urn:iso:std:iso:3166#LT` | `extension[countryOfOrigin]` |
+| Country of manufacture (`manufacture_country`) | [ISO 3166](https://dhp.uz/fhir/core/en/ValueSet-iso-3166-2-vs.html) | `urn:iso:std:iso:3166#LT` | `property[countryOfOrigin].valueCodeableConcept` |
 | Installation date (`installation_date`) | - | `2018-05-10` | `extension[installationDate]` |
 | Warranty end date (`warranty_period`) | - | `2023-01-01` | `extension[warrantyDate]` |
 | Price (`equipment_price`) | - | `7431127` UZS | `extension[price]` |

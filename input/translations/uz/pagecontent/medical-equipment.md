@@ -26,8 +26,6 @@ Profil: [MedicalEquipmentDevice](StructureDefinition-medical-equipment-device.ht
 
 Misol: [example-medical-equipment-device-colonoscope](Device-example-medical-equipment-device-colonoscope.html)
 
-<!-- CORE-RELEASE #228 -->
-
 | Qayd etiladigan ma'lumot | Ma'lumotnoma | Misol kodi | Qayerda saqlanadi |
 | :--- | :--- | :--- | :--- |
 | JihozMed inventar raqami (`inventory_number`) | [NamingSystem](NamingSystem-jihozmed-inventory-number-system.html) | tizim `https://dhp.uz/fhir/core/sid/prd/uz/device/jihozmed`, qiymat `10001922` | `identifier[jihozmed]` |
@@ -47,7 +45,7 @@ Misol: [example-medical-equipment-device-colonoscope](Device-example-medical-equ
 | Uskunani balansida saqlovchi tashkilot (`organization`) | - | [Organization](#supporting-resources) ga havola | `owner` |
 | Bo'lim (`responsible_person_department`) | - | [Location](#recording-the-department-location) ga havola | `location` |
 | Ishlab chiqaruvchi kompaniya mamlakati (`manufacturer_country`) | [ISO 3166](https://dhp.uz/fhir/core/uz/ValueSet-iso-3166-2-vs.html) | `urn:iso:std:iso:3166#LT` | `property[manufacturerCountry].valueCodeableConcept` |
-| Ishlab chiqarilgan mamlakat (`manufacture_country`) | [ISO 3166](https://dhp.uz/fhir/core/uz/ValueSet-iso-3166-2-vs.html) | `urn:iso:std:iso:3166#LT` | `extension[countryOfOrigin]` |
+| Ishlab chiqarilgan mamlakat (`manufacture_country`) | [ISO 3166](https://dhp.uz/fhir/core/uz/ValueSet-iso-3166-2-vs.html) | `urn:iso:std:iso:3166#LT` | `property[countryOfOrigin].valueCodeableConcept` |
 | O'rnatilgan sana (`installation_date`) | - | `2018-05-10` | `extension[installationDate]` |
 | Kafolat tugash sanasi (`warranty_period`) | - | `2023-01-01` | `extension[warrantyDate]` |
 | Narx (`equipment_price`) | - | `7431127` UZS | `extension[price]` |

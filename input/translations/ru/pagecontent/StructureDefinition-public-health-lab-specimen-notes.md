@@ -35,8 +35,6 @@ If-Match: W/"2"
 
 ### Связанные разделы
 
-<!-- CORE-RELEASE #227 -->
-
 - [UZ Core Specimen](https://dhp.uz/fhir/core/ru/StructureDefinition-uz-core-specimen.html) &middot; [UZ Core Location](https://dhp.uz/fhir/core/ru/StructureDefinition-uz-core-location.html)
 - [Public Health Laboratory ServiceRequest](StructureDefinition-public-health-lab-servicerequest.html) &middot; [Public Health Laboratory Result Observation](StructureDefinition-public-health-lab-result-observation.html) &middot; [Public Health Laboratory DiagnosticReport](StructureDefinition-public-health-lab-diagnosticreport.html)
-- [Substance names](ValueSet-substance-names-vs.html) &middot; [Номер пробы](NamingSystem-sanitary-sample-number-system.html) &middot; [Регистрационный номер пробы в лаборатории](NamingSystem-sanitary-lab-accession-number-system.html)
+- [Substance names](ValueSet-substance-names-vs.html) &middot; [Номер пробы](https://dhp.uz/fhir/core/NamingSystem-uzb-sanitary-sample-number.html) &middot; [Регистрационный номер пробы в лаборатории](NamingSystem-sanitary-lab-accession-number-system.html)
