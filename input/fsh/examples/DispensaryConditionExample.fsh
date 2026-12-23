@@ -38,7 +38,7 @@ Usage: #example
 
 * language = #uz
 * identifier.system = "https://dhp.uz/fhir/core/sid/doc/uz/dispensary-registration/dmed"
-* identifier.value = "72414"
+* identifier.value = "72414-dispensary"
 * status = #active
 * type[serviceType] = $episode-of-care-type#chr-0130-0001 "Dispanser kuzatuvi"
 * diagnosis[0].condition = Reference(Condition/example-dispensary-condition)

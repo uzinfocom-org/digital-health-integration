@@ -14,7 +14,7 @@
 
 #### Несовместимые изменения
 
-[Формы 003](form-003-mapping.html), [027](form-027-mapping.html), [066](form-066-mapping.html), [066-1](form-066-1-mapping.html), [096](form-096-mapping.html) и [097](form-097-mapping.html) передают идентификатор госпитализации в отдельной [системе](NamingSystem-medical-record-number-system.html) для каждой медицинской информационной системы, потому что идентификаторы в них могут совпасть. DMED передаёт его в системе `https://dhp.uz/fhir/core/sid/doc/uz/medical-record-number/dmed` вместо `https://dhp.uz/fhir/core/sid/doc/uz/medical-record-number`.
+[Формы 003](form-003-mapping.html), [027](form-027-mapping.html), [066](form-066-mapping.html), [066-1](form-066-1-mapping.html), [096](form-096-mapping.html) и [097](form-097-mapping.html) передают идентификатор госпитализации в отдельной [системе](NamingSystem-medical-record-number-system.html) для каждой медицинской информационной системы, потому что идентификаторы в них могут совпасть. DMED передаёт его в системе [`https://dhp.uz/fhir/core/sid/doc/uz/medical-record-number/dmed`](NamingSystem-medical-record-number-dmed-system.html) вместо `https://dhp.uz/fhir/core/sid/doc/uz/medical-record-number`.
 
 ### Версия 0.15.0
 
