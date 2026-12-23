@@ -2,17 +2,17 @@
 
 #### Added
 
-[Eligibility Part Revision](StructureDefinition-eligibility-part-revision.html) is a new internal extension that the DHP preferential hospitalization service writes on the resources it builds. Other systems should not set it and can ignore it.
+[Eligibility Part Revision](StructureDefinition-eligibility-part-revision.html) is a new internal extension that the DHP preferential hospitalization service writes on the resources it builds, so that the Form 066 document uses only up-to-date ones. Other systems should not set it and can ignore it.
 
-[Medical equipment classification](CodeSystem-device-classification-cs.html) is a new code system of 718 codes for `Device.type`, and [Funding source](CodeSystem-acquisition-funding-source-cs.html) one for how a device was paid for.
+[Medical equipment classification](CodeSystem-device-classification-cs.html) is a new code system of 718 codes in three levels for `Device.type`, and [Funding source](CodeSystem-acquisition-funding-source-cs.html) one for how a device was paid for.
 
-[Medical Equipment Device](StructureDefinition-medical-equipment-device.html) carries medical equipment cards from the JihozMed system, as in the [video colonoscope example](Device-example-medical-equipment-device-colonoscope.html). Find and update a Device by its [card UUID](NamingSystem-jihozmed-card-uuid-system.html), since the inventory numbers can change.
+[Medical Equipment Device](StructureDefinition-medical-equipment-device.html) carries medical equipment cards from the JihozMed system to the Supplies component, as in the [video colonoscope example](Device-example-medical-equipment-device-colonoscope.html). Find and update a Device by its [card UUID](NamingSystem-jihozmed-card-uuid-system.html), since the inventory numbers can change. New extensions carry the installation and warranty dates, the price and the funding source.
 
 [Public health inspection types](ValueSet-public-health-inspection-type-vs.html), [research types](ValueSet-public-health-research-type-vs.html), [sampling act templates](ValueSet-public-health-sampling-act-template-vs.html), [laboratory departments](ValueSet-public-health-lab-department-vs.html) and [report types](ValueSet-public-health-lab-report-type-vs.html) are new value sets for a public health laboratory order and its report.
 
 [Public health laboratory compliance status](CodeSystem-public-health-lab-compliance-status-cs.html) is a new code system for whether a result meets the norm, with a [ConceptMap](ConceptMap-public-health-lab-compliance-status-to-interpretation.html) to Observation interpretation codes.
 
-[Public Health Laboratory DiagnosticReport](StructureDefinition-public-health-lab-diagnosticreport.html), [ServiceRequest](StructureDefinition-public-health-lab-servicerequest.html), [Specimen](StructureDefinition-public-health-lab-specimen.html) and [Result Observation](StructureDefinition-public-health-lab-result-observation.html) carry LIS SES testing of water, air, soil and food from the sampling act to the approved report, as in the [drinking water example](DiagnosticReport-example-public-health-lab-diagnosticreport.html).
+[Public Health Laboratory DiagnosticReport](StructureDefinition-public-health-lab-diagnosticreport.html), [ServiceRequest](StructureDefinition-public-health-lab-servicerequest.html), [Specimen](StructureDefinition-public-health-lab-specimen.html) and [Result Observation](StructureDefinition-public-health-lab-result-observation.html) carry LIS SES testing of water, air, soil and food from the sampling act to the approved report, as in the [drinking water example](DiagnosticReport-example-public-health-lab-diagnosticreport.html). Each indicator is a component of the sample result. Another example shows a [sampling act](ServiceRequest-example-public-health-lab-servicerequest-revoked.html) that the laboratory rejected.
 
 [Public health laboratory indicator](CodeSystem-public-health-lab-indicator-cs.html) lists 3,005 LIS SES indicators in Uzbek, Russian and English. A [ConceptMap](ConceptMap-public-health-lab-indicator-to-standard.html) maps 326 of them to SNOMED CT and 76 to LOINC.
 
@@ -32,7 +32,7 @@ The guide depends on [UZ Core 0.16.0](https://dhp.uz/fhir/core/changelog.html).
 
 [Form 003](form-003-mapping.html), [027](form-027-mapping.html), [066](form-066-mapping.html), [066-1](form-066-1-mapping.html), [096](form-096-mapping.html) and [097](form-097-mapping.html) now send the hospitalization identifier in a separate [system](NamingSystem-medical-record-number-system.html) for each medical information system, because the numbers can coincide. DMED sends it in `https://dhp.uz/fhir/core/sid/doc/uz/medical-record-number/dmed` instead of `https://dhp.uz/fhir/core/sid/doc/uz/medical-record-number`.
 
-[UZ Core Encounter](https://dhp.uz/fhir/core/en/StructureDefinition-uz-core-encounter.html) now requires exactly one national class, and an end time when the status is `discharged`, `completed` or `discontinued`. This applies to [Ambulance Encounter](StructureDefinition-ambulance-encounter.html), [Cancer Encounter](StructureDefinition-cancer-encounter.html), [Hepatitis Encounter](StructureDefinition-hepatitis-encounter.html) and [UZ Core Encounter 066](StructureDefinition-uz-core-encounter-066.html) and to every other encounter in this guide. If an end time was never recorded, send `data-absent-reason` on `actualPeriod.end`.
+[UZ Core Encounter](https://dhp.uz/fhir/core/en/StructureDefinition-uz-core-encounter.html) now requires exactly one national class, and an end time when the status is `discharged`, `completed` or `discontinued`. This applies to [Ambulance Encounter](StructureDefinition-ambulance-encounter.html), [Cancer Encounter](StructureDefinition-cancer-encounter.html), [Hepatitis Encounter](StructureDefinition-hepatitis-encounter.html) and [UZ Core Encounter 066](StructureDefinition-uz-core-encounter-066.html) and to every other encounter in this guide. If an end time was never recorded, send `data-absent-reason` on `actualPeriod.end`. The examples and JSON samples now follow both rules.
 
 #### Documentation
 
