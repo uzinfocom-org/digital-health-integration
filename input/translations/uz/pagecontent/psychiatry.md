@@ -81,9 +81,10 @@ Tashrif tibbiyot xodimi tomonidan qayd etilgan tibbiy tashrifni ifodalaydi va be
 | Qayd etiladigan ma'lumot | Qiymatlar to'plami | Kod namunasi | Saqlanadi |
 | :--- | :--- | :--- | :--- |
 | Tashrif holati | Encounter Status | `completed` | `status` |
+| Tashrif klassi | [EncounterClassVS](https://dhp.uz/fhir/core/ValueSet-encounter-class-vs.html) | `v3-ActCode#AMB` (ambulator) | `class[dhpClass]` |
 | Bemor | - | [UZCorePatient](https://dhp.uz/fhir/core/StructureDefinition/uz-core-patient)ga havola | `subject` |
 | Kuzatuv epizodi | - | [PsychiatryEpisodeOfCare](StructureDefinition-psychiatry-episode-of-care.html)ga havola | `episodeOfCare` |
-| Haqiqiy tashrif davri | - | `2026-08-15` dan boshlanadi | `actualPeriod` |
+| Haqiqiy tashrif davri | - | boshlanishi va tugashi `2026-08-15` | `actualPeriod` |
 | Ishtirokchi turi | Participant Type | `ATND` | `participant.type` |
 | Tashrifdagi amaliyotchi | - | [UZCorePractitionerRole](https://dhp.uz/fhir/core/StructureDefinition/uz-core-practitioner-role)ga havola | `participant.actor` |
 | Tashrif turi | - | `mserv-0001-00004` (Davolash xizmatlari) | `type` |

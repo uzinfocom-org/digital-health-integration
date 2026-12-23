@@ -103,6 +103,7 @@ Encounter tibbiyot xodimi tomonidan qayd etilgan tibbiy tashrifni ifodalaydi va 
 | Qayd etiladigan ma'lumot | Value set | Misol kodi | Saqlanadi |
 | :--- | :--- | :--- | :--- |
 | Tashrif holati | Encounter Status | `completed` | `status` |
+| Tashrif klassi | [EncounterClassVS](https://dhp.uz/fhir/core/ValueSet-encounter-class-vs.html) | `v3-ActCode#AMB` (ambulator) | `class[dhpClass]` |
 | Bemor | - | [UZCorePatient](https://dhp.uz/fhir/core/StructureDefinition/uz-core-patient) ga reference | `subject` |
 | Tibbiy yordam epizodi | - | [NarcologyEpisodeOfCare](StructureDefinition-narcology-episode-of-care.html) ga reference | `episodeOfCare` |
 | Tashrif davri | - | `2026-03-10T10:00:00Z` – `2026-03-10T11:00:00Z` | `actualPeriod` |

@@ -153,6 +153,7 @@ Description: "Donor visit in which the donor answered the questionnaire and the 
 Usage: #example
 * language = #uz
 * status = #completed
+* class[dhpClass] = $v3-ActCode#AMB "Ambulator"
 * type[nationalType] = $encounter-type-cs#mserv-0001-00002 "Diagnostika"
 * subject = Reference(Patient/example-donor-questionnaire-patient)
 * actualPeriod.start = "2026-11-13T09:15:00+05:00"

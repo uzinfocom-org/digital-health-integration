@@ -112,7 +112,7 @@ Misol: [relatedperson-01](RelatedPerson-relatedperson-01.html), u oila a'zosini 
 
 ### Yordamchi resurslar {#supporting-resources}
 
-Bu resurslar yuqoridagi yozuvlar tomonidan havola qilinadi. `subject` UZ Core Patient bilan cheklangan; tibbiyot xodimlariga havolalar profillanmagan, `contributor` / `custodian` esa PractitionerRole, Organization yoki CareTeam ni ham qabul qiladi.
+Bu resurslar yuqoridagi yozuvlar tomonidan havola qilinadi. `subject` UZ Core Patient bilan cheklangan; tibbiyot xodimlariga havolalar profillanmagan, `contributor` / `custodian` esa PractitionerRole, Organization yoki [UZ Core CareTeam](https://dhp.uz/fhir/core/StructureDefinition-uz-core-careteam.html) ni ham qabul qiladi.
 
 | Resurs | Qanday havola qilinadi | Misol | Rol |
 | :--- | :--- | :--- | :--- |

@@ -6,11 +6,11 @@ The elements below must always be present (mandatory) or must be supported when 
 
 #### Each Ambulance Encounter Must Have
 
-Every Ambulance Encounter must carry exactly one call card number among its identifiers, with its system, and a status, a national encounter type, a subject - the [Patient](https://dhp.uz/fhir/core/en/StructureDefinition-uz-core-patient.html) the team was called to, a service provider - the ambulance organization responsible for the call, the actual period from the start to the end of the call, and exactly one location - the place the team was called to. When admission details are sent, they must include the discharge disposition. Every participant must name its actor.
+Every Ambulance Encounter must carry exactly one call card number among its identifiers, with its system, and a status, exactly one class from the UZ Core value set, a national encounter type, a subject - the [Patient](https://dhp.uz/fhir/core/en/StructureDefinition-uz-core-patient.html) the team was called to, a service provider - the ambulance organization responsible for the call, the actual period from the start to the end of the call (the end is required once the call is completed), and exactly one location - the place the team was called to. When admission details are sent, they must include the discharge disposition. Every participant must name its actor.
 
 #### Each Ambulance Encounter Must Support
 
-- the class (emergency) and the priority of the call;
+- the priority of the call;
 - the patient's status during the call (for example, conscious / unconscious);
 - the participants - the practitioners or practitioner roles of the ambulance team, and related persons - with their role;
 - the reason for the call, with the medical reason as an ICD-10 code or a reference to a Condition, Observation, Procedure or DiagnosticReport;
@@ -26,7 +26,7 @@ The examples below go from the smallest encounter the server will accept to a co
 
 #### The smallest encounter you should send
 
-Seven elements carry the whole record: the call card number in `identifier`, the `status`, the national encounter `type`, the `subject`, the `serviceProvider`, the `actualPeriod` and the `location`. The encounter type comes from a local code system, so its `display` is in Uzbek, matching the resource `language`:
+Eight elements carry the whole record: the call card number in `identifier`, the `status`, the `class` (`EMER`, emergency), the national encounter `type`, the `subject`, the `serviceProvider`, the `actualPeriod` and the `location`. The encounter type comes from a local code system, so its `display` is in Uzbek, matching the resource `language`:
 
 ```json
 {
@@ -39,6 +39,9 @@ Seven elements carry the whole record: the call card number in `identifier`, the
     { "system": "https://dhp.uz/fhir/core/sid/doc/uz/ambulance-call-card", "value": "01.CM5742/26" }
   ],
   "status": "completed",
+  "class": [
+    { "coding": [ { "system": "http://terminology.hl7.org/CodeSystem/v3-ActCode", "code": "EMER", "display": "Tez yordam (03)" } ] }
+  ],
   "type": [
     {
       "coding": [
@@ -61,7 +64,7 @@ Seven elements carry the whole record: the call card number in `identifier`, the
 
 #### A complete call
 
-The full record adds the class and priority, the patient's status, the ambulance team in `participant`, the reason for the call and the diagnosis. `reason.use` holds the reason for the call from the ambulance call reasons; `reason.value` and `diagnosis.condition` are `CodeableReference`s, so a code goes under `concept` and a reference to a Condition would go under `reference`:
+The full record adds the priority, the patient's status, the ambulance team in `participant`, the reason for the call and the diagnosis. `reason.use` holds the reason for the call from the ambulance call reasons; `reason.value` and `diagnosis.condition` are `CodeableReference`s, so a code goes under `concept` and a reference to a Condition would go under `reference`:
 
 ```json
 {
@@ -160,6 +163,9 @@ When the team takes the patient somewhere, add `admission`. `admitSource` says w
     { "system": "https://dhp.uz/fhir/core/sid/doc/uz/ambulance-call-card", "value": "01.CM5743/26" }
   ],
   "status": "completed",
+  "class": [
+    { "coding": [ { "system": "http://terminology.hl7.org/CodeSystem/v3-ActCode", "code": "EMER", "display": "Tez yordam (03)" } ] }
+  ],
   "type": [
     {
       "coding": [

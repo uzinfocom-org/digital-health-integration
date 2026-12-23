@@ -103,6 +103,7 @@ Encounter представляет медицинский визит, зарег
 | Информация для записи | Value set | Пример кода | Хранится в |
 | :--- | :--- | :--- | :--- |
 | Статус приёма | Encounter Status | `completed` | `status` |
+| Класс приёма | [EncounterClassVS](https://dhp.uz/fhir/core/ValueSet-encounter-class-vs.html) | `v3-ActCode#AMB` (амбулаторный) | `class[dhpClass]` |
 | Пациент | - | ссылка на [UZCorePatient](https://dhp.uz/fhir/core/StructureDefinition/uz-core-patient) | `subject` |
 | Эпизод оказания помощи | - | ссылка на [NarcologyEpisodeOfCare](StructureDefinition-narcology-episode-of-care.html) | `episodeOfCare` |
 | Период приёма | - | `2026-03-10T10:00:00Z` – `2026-03-10T11:00:00Z` | `actualPeriod` |

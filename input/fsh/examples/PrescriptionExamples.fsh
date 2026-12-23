@@ -644,6 +644,7 @@ Usage: #example
 Title: "Example UZ Core Encounter - Appointment"
 Description: "Outpatient appointment at which the doctor started the treatment course."
 * status = #completed
+* class[dhpClass] = $v3-ActCode#AMB "ambulatory"
 * type[nationalType] = $encounter-type-cs#mserv-0001-00004 "Treatment services"
 * subject = Reference(example-prescription-patient)
 * participant.type = $v3-ParticipationType#ATND "attender"

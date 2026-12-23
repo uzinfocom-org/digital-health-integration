@@ -112,7 +112,7 @@
 
 ### Вспомогательные ресурсы {#supporting-resources}
 
-На эти ресурсы ссылаются записи выше. `subject` ограничен профилем UZ Core Patient; ссылки на медицинских работников не профилированы, а `contributor` / `custodian` также допускают PractitionerRole, Organization или CareTeam.
+На эти ресурсы ссылаются записи выше. `subject` ограничен профилем UZ Core Patient; ссылки на медицинских работников не профилированы, а `contributor` / `custodian` также допускают PractitionerRole, Organization или [UZ Core CareTeam](https://dhp.uz/fhir/core/StructureDefinition-uz-core-careteam.html).
 
 | Ресурс | Как указывается | Пример | Роль |
 | :--- | :--- | :--- | :--- |

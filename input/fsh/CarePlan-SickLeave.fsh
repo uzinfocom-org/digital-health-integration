@@ -26,10 +26,10 @@ Description: "FHIR R5 CarePlan profile representing a Sick Leave case (LN lifecy
 * period 0..1 MS
 
 * contributor 0..* MS
-* contributor only Reference(UZCorePractitioner or UZCorePractitionerRole or UZCoreOrganization or CareTeam)
+* contributor only Reference(UZCorePractitioner or UZCorePractitionerRole or UZCoreOrganization or UZCoreCareTeam)
 
 * custodian 0..1 MS
-* custodian only Reference(UZCorePractitioner or UZCorePractitionerRole or UZCoreOrganization or CareTeam)
+* custodian only Reference(UZCorePractitioner or UZCorePractitionerRole or UZCoreOrganization or UZCoreCareTeam)
 
 * addresses ^slicing.discriminator.type = #value
 * addresses ^slicing.discriminator.path = "concept.coding.system"

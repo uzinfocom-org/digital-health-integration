@@ -8,11 +8,11 @@ Quyidagi elementlar har doim mavjud bo'lishi (majburiy) yoki ma'lumot mavjud bo'
 
 #### Har bir Ambulance Encounter quyidagilarga ega bo'lishi shart
 
-Har bir Ambulance Encounter identifikatorlari orasida tizimi bilan aynan bitta chaqiruv kartasi raqami, shuningdek status, milliy chaqiruv turi, subject - brigada chaqirilgan [Patient](https://dhp.uz/fhir/core/uz/StructureDefinition-uz-core-patient.html), serviceProvider - chaqiruv uchun mas'ul TTY tashkiloti, chaqiruv boshlanishidan tugashigacha bo'lgan haqiqiy davr va aynan bitta location - brigada chaqirilgan joyni olib yurishi kerak. admission ma'lumotlari yuborilsa, ular natijani (dischargeDisposition) o'z ichiga olishi shart. Har bir ishtirokchi uchun actor ko'rsatilishi shart.
+Har bir Ambulance Encounter identifikatorlari orasida tizimi bilan aynan bitta chaqiruv kartasi raqami, shuningdek status, UZ Core qiymatlar to'plamidan aynan bitta klass, milliy chaqiruv turi, subject - brigada chaqirilgan [Patient](https://dhp.uz/fhir/core/uz/StructureDefinition-uz-core-patient.html), serviceProvider - chaqiruv uchun mas'ul TTY tashkiloti, chaqiruv boshlanishidan tugashigacha bo'lgan haqiqiy davr (chaqiruv yakunlanganda tugash vaqti majburiy) va aynan bitta location - brigada chaqirilgan joyni olib yurishi kerak. admission ma'lumotlari yuborilsa, ular natijani (dischargeDisposition) o'z ichiga olishi shart. Har bir ishtirokchi uchun actor ko'rsatilishi shart.
 
 #### Har bir Ambulance Encounter quyidagilarni qo'llab-quvvatlashi shart
 
-- chaqiruv klassi (shoshilinch) va ustuvorligi;
+- chaqiruv ustuvorligi;
 - chaqiruv vaqtidagi bemor holati (masalan, hushida / hushsiz);
 - ishtirokchilar - TTY brigadasining tibbiyot xodimlari yoki lavozimlari, shuningdek qarindoshlar - roli bilan;
 - chaqiruv sababi va tibbiy sabab - XKT-10 kodi yoki Condition, Observation, Procedure yoki DiagnosticReport ga havola sifatida;
@@ -28,7 +28,7 @@ Quyidagi misollar server qabul qiladigan eng kichik chaqiruvdan to'liq chaqiruvg
 
 #### Yuborish kerak bo'lgan eng kichik chaqiruv
 
-Butun yozuv yettita elementga tayanadi: `identifier` dagi chaqiruv kartasi raqami, `status`, milliy chaqiruv `type`i, `subject`, `serviceProvider`, `actualPeriod` va `location`. Chaqiruv turi mahalliy kod tizimidan olinadi, shuning uchun uning `display` qiymati resurs `language`iga mos ravishda o'zbek tilida:
+Butun yozuv sakkizta elementga tayanadi: `identifier` dagi chaqiruv kartasi raqami, `status`, `class` (`EMER`, shoshilinch), milliy chaqiruv `type`i, `subject`, `serviceProvider`, `actualPeriod` va `location`. Chaqiruv turi mahalliy kod tizimidan olinadi, shuning uchun uning `display` qiymati resurs `language`iga mos ravishda o'zbek tilida:
 
 ```json
 {
@@ -41,6 +41,9 @@ Butun yozuv yettita elementga tayanadi: `identifier` dagi chaqiruv kartasi raqam
     { "system": "https://dhp.uz/fhir/core/sid/doc/uz/ambulance-call-card", "value": "01.CM5742/26" }
   ],
   "status": "completed",
+  "class": [
+    { "coding": [ { "system": "http://terminology.hl7.org/CodeSystem/v3-ActCode", "code": "EMER", "display": "Tez yordam (03)" } ] }
+  ],
   "type": [
     {
       "coding": [
@@ -63,7 +66,7 @@ Butun yozuv yettita elementga tayanadi: `identifier` dagi chaqiruv kartasi raqam
 
 #### To'liq chaqiruv
 
-To'liq yozuv klass va ustuvorlik, bemor holati, `participant` dagi TTY brigadasi, chaqiruv sababi va tashxisni qo'shadi. `reason.use` TTY chaqiruv sabablari ro'yxatidan chaqiruv sababini saqlaydi; `reason.value` va `diagnosis.condition` `CodeableReference` turida, shuning uchun kod `concept` ostiga, Condition ga havola esa `reference` ostiga yoziladi:
+To'liq yozuv ustuvorlik, bemor holati, `participant` dagi TTY brigadasi, chaqiruv sababi va tashxisni qo'shadi. `reason.use` TTY chaqiruv sabablari ro'yxatidan chaqiruv sababini saqlaydi; `reason.value` va `diagnosis.condition` `CodeableReference` turida, shuning uchun kod `concept` ostiga, Condition ga havola esa `reference` ostiga yoziladi:
 
 ```json
 {
@@ -162,6 +165,9 @@ Brigada bemorni olib borganda `admission` ni qo'shing. `admitSource` bemor qayer
     { "system": "https://dhp.uz/fhir/core/sid/doc/uz/ambulance-call-card", "value": "01.CM5743/26" }
   ],
   "status": "completed",
+  "class": [
+    { "coding": [ { "system": "http://terminology.hl7.org/CodeSystem/v3-ActCode", "code": "EMER", "display": "Tez yordam (03)" } ] }
+  ],
   "type": [
     {
       "coding": [

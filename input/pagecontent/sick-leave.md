@@ -110,7 +110,7 @@ Example: [relatedperson-01](RelatedPerson-relatedperson-01.html), linked from th
 
 ### Supporting resources
 
-These resources are referenced by the records above. The `subject` is constrained to UZ Core Patient; the practitioner references are not profiled, and `contributor` / `custodian` also accept PractitionerRole, Organization or CareTeam.
+These resources are referenced by the records above. The `subject` is constrained to UZ Core Patient; the practitioner references are not profiled, and `contributor` / `custodian` also accept PractitionerRole, Organization or [UZ Core CareTeam](https://dhp.uz/fhir/core/StructureDefinition-uz-core-careteam.html).
 
 | Resource | Referenced as | Example | Role |
 | :--- | :--- | :--- | :--- |

@@ -91,9 +91,10 @@ The encounter represents the medical visit recorded by the healthcare provider a
 | Information to record | Value set | Example code | Stored in |
 | :--- | :--- | :--- | :--- |
 | Encounter status | Encounter Status | `completed` | `status` |
+| Encounter class | [EncounterClassVS](https://dhp.uz/fhir/core/ValueSet-encounter-class-vs.html) | `v3-ActCode#AMB` (ambulatory) | `class[dhpClass]` |
 | Patient | - | reference to [UZCorePatient](https://dhp.uz/fhir/core/StructureDefinition/uz-core-patient) | `subject` |
 | Episode of care | - | reference to [PsychiatryEpisodeOfCare](StructureDefinition-psychiatry-episode-of-care.html) | `episodeOfCare` |
-| Actual encounter period | - | starts `2026-08-15` | `actualPeriod` |
+| Actual encounter period | - | starts and ends `2026-08-15` | `actualPeriod` |
 | Participant type | Participant Type | `ATND` | `participant.type` |
 | Encounter practitioner | - | reference to [UZCorePractitionerRole](https://dhp.uz/fhir/core/StructureDefinition/uz-core-practitioner-role) | `participant.actor` |
 | Encounter type | - | `mserv-0001-00004` (Treatment services) | `type` |

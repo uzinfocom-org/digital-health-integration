@@ -81,6 +81,7 @@ Description: "Treatment encounter in which the registered recipient is assessed 
 Usage: #example
 * language = #uz
 * status = #in-progress
+* class[dhpClass] = $v3-ActCode#IMP "Statsionar"
 * type[nationalType] = $encounter-type-cs#mserv-0001-00004 "Davolash"
 * subject = Reference(Patient/example-patient-john)
 * actualPeriod.start = "2026-11-11T10:00:00+05:00"

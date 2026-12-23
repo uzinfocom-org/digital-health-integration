@@ -35,7 +35,7 @@ POST [base]/Encounter
 }
 ```
 
-**Update** (for example, to set `status` to `completed` and add the outcome when the call ends) - PUT the full resource back:
+**Update** (for example, to set `status` to `completed` and add `actualPeriod.end` and the outcome when the call ends) - PUT the full resource back:
 
 ```
 PUT [base]/Encounter/[id]

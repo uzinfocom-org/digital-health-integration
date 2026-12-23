@@ -59,6 +59,7 @@ Description: "Registration encounter for the recipient in the blood system."
 Usage: #example
 * language = #uz
 * status = #in-progress
+* class[dhpClass] = $v3-ActCode#IMP "Statsionar"
 * type[nationalType] = encounter-type-cs#mserv-0001-00004
 * subject = Reference(Patient/example-patient-john)
 * actualPeriod.start = "2026-09-25T11:00:00+05:00"

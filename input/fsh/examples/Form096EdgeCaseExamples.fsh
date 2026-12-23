@@ -52,6 +52,8 @@ Usage: #inline
 * class = $v3-ActCode#IMP
 * type = $encounter-type-cs#mserv-0001-00004
 * subject = Reference(urn:uuid:09600002-1111-2222-3333-444444444444)
+* actualPeriod.start = "2026-08-16T08:20:00+05:00"
+* actualPeriod.end = "2026-08-18T15:00:00+05:00"
 * serviceProvider = Reference(urn:uuid:09600004-1111-2222-3333-444444444444)
 
 Instance: example-form-096-author-without-role
@@ -102,6 +104,8 @@ Usage: #inline
 * class = $v3-ActCode#IMP
 * type = $encounter-type-cs#mserv-0001-00004
 * subject = Reference(urn:uuid:09600002-1111-2222-3333-444444444444)
+* actualPeriod.start = "2026-08-16T08:20:00+05:00"
+* actualPeriod.end = "2026-08-18T15:00:00+05:00"
 * serviceProvider = Reference(urn:uuid:09600004-1111-2222-3333-444444444444)
 
 Instance: example-form-096-antepartum-stillbirth
@@ -165,6 +169,8 @@ Usage: #inline
 * class = $v3-ActCode#IMP
 * type = $encounter-type-cs#mserv-0001-00004
 * subject = Reference(urn:uuid:09600002-1111-2222-3333-444444444444)
+* actualPeriod.start = "2026-08-16T08:20:00+05:00"
+* actualPeriod.end = "2026-08-18T15:00:00+05:00"
 * serviceProvider = Reference(urn:uuid:09600004-1111-2222-3333-444444444444)
 
 Instance: patient-096-antepartum-stillborn
@@ -267,6 +273,8 @@ Usage: #inline
 * class = $v3-ActCode#IMP
 * type = $encounter-type-cs#mserv-0001-00004
 * subject = Reference(urn:uuid:09600002-1111-2222-3333-444444444444)
+* actualPeriod.start = "2026-08-16T08:20:00+05:00"
+* actualPeriod.end = "2026-08-18T15:00:00+05:00"
 * serviceProvider = Reference(urn:uuid:09600004-1111-2222-3333-444444444444)
 
 Instance: patient-096-intrapartum-stillborn

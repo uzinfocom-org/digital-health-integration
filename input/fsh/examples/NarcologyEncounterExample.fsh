@@ -5,6 +5,7 @@ Description: "Narcology visit at which Salim's harmful stimulant use was confirm
 Usage: #example
 
 * status = #completed "Completed"
+* class[dhpClass] = $v3-ActCode#AMB "ambulatory"
 * subject = Reference(example-salim)
 * participant.type = $v3-ParticipationType#ATND "attender"
 * type[nationalType] = encounter-type-cs#mserv-0001-00004 "Treatment services"

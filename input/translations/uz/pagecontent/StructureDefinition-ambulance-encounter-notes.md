@@ -37,7 +37,7 @@ POST [base]/Encounter
 }
 ```
 
-**Yangilash** (masalan, chaqiruv tugaganda `status` ni `completed` ga o'zgartirish va natijani qo'shish uchun) - to'liq resursni PUT qiling:
+**Yangilash** (masalan, chaqiruv tugaganda `status` ni `completed` ga o'zgartirish, `actualPeriod.end` va natijani qo'shish uchun) - to'liq resursni PUT qiling:
 
 ```
 PUT [base]/Encounter/[id]

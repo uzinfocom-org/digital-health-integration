@@ -8,11 +8,11 @@ Ambulance Encounter фиксирует один вызов скорой меди
 
 #### Каждый Ambulance Encounter должен иметь
 
-Каждый Ambulance Encounter должен содержать среди идентификаторов ровно один номер карты вызова с его системой, а также status, национальный тип вызова, subject - [Patient](https://dhp.uz/fhir/core/ru/StructureDefinition-uz-core-patient.html), к которому была вызвана бригада, serviceProvider - организацию СМП, ответственную за вызов, фактический период от начала до окончания вызова и ровно одно location - место, куда была вызвана бригада. Если передаются сведения admission, они должны включать исход (dischargeDisposition). Для каждого участника должен быть указан actor.
+Каждый Ambulance Encounter должен содержать среди идентификаторов ровно один номер карты вызова с его системой, а также status, ровно один класс из набора значений UZ Core, национальный тип вызова, subject - [Patient](https://dhp.uz/fhir/core/ru/StructureDefinition-uz-core-patient.html), к которому была вызвана бригада, serviceProvider - организацию СМП, ответственную за вызов, фактический период от начала до окончания вызова (окончание обязательно, когда вызов завершён) и ровно одно location - место, куда была вызвана бригада. Если передаются сведения admission, они должны включать исход (dischargeDisposition). Для каждого участника должен быть указан actor.
 
 #### Каждый Ambulance Encounter должен поддерживать
 
-- класс (экстренный) и приоритет вызова;
+- приоритет вызова;
 - состояние пациента во время вызова (например, в сознании / без сознания);
 - участников - медицинских работников или их должности в бригаде СМП, а также родственников - с их ролью;
 - повод вызова и медицинскую причину в виде кода МКБ-10 или ссылки на Condition, Observation, Procedure или DiagnosticReport;
@@ -28,7 +28,7 @@ Ambulance Encounter фиксирует один вызов скорой меди
 
 #### Минимальный вызов, который следует отправлять
 
-Вся запись держится на семи элементах: номер карты вызова в `identifier`, `status`, национальный `type` вызова, `subject`, `serviceProvider`, `actualPeriod` и `location`. Тип вызова берётся из локальной кодовой системы, поэтому его `display` указан на узбекском языке в соответствии с `language` ресурса:
+Вся запись держится на восьми элементах: номер карты вызова в `identifier`, `status`, `class` (`EMER`, экстренный), национальный `type` вызова, `subject`, `serviceProvider`, `actualPeriod` и `location`. Тип вызова берётся из локальной кодовой системы, поэтому его `display` указан на узбекском языке в соответствии с `language` ресурса:
 
 ```json
 {
@@ -41,6 +41,9 @@ Ambulance Encounter фиксирует один вызов скорой меди
     { "system": "https://dhp.uz/fhir/core/sid/doc/uz/ambulance-call-card", "value": "01.CM5742/26" }
   ],
   "status": "completed",
+  "class": [
+    { "coding": [ { "system": "http://terminology.hl7.org/CodeSystem/v3-ActCode", "code": "EMER", "display": "Tez yordam (03)" } ] }
+  ],
   "type": [
     {
       "coding": [
@@ -63,7 +66,7 @@ Ambulance Encounter фиксирует один вызов скорой меди
 
 #### Полный вызов
 
-Полная запись добавляет класс и приоритет, состояние пациента, бригаду СМП в `participant`, повод вызова и диагноз. `reason.use` содержит повод вызова из справочника поводов вызова СМП; `reason.value` и `diagnosis.condition` имеют тип `CodeableReference`, поэтому код указывается в `concept`, а ссылка на Condition - в `reference`:
+Полная запись добавляет приоритет, состояние пациента, бригаду СМП в `participant`, повод вызова и диагноз. `reason.use` содержит повод вызова из справочника поводов вызова СМП; `reason.value` и `diagnosis.condition` имеют тип `CodeableReference`, поэтому код указывается в `concept`, а ссылка на Condition - в `reference`:
 
 ```json
 {
@@ -162,6 +165,9 @@ Ambulance Encounter фиксирует один вызов скорой меди
     { "system": "https://dhp.uz/fhir/core/sid/doc/uz/ambulance-call-card", "value": "01.CM5743/26" }
   ],
   "status": "completed",
+  "class": [
+    { "coding": [ { "system": "http://terminology.hl7.org/CodeSystem/v3-ActCode", "code": "EMER", "display": "Tez yordam (03)" } ] }
+  ],
   "type": [
     {
       "coding": [

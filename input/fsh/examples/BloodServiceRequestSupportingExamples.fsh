@@ -5,6 +5,7 @@ Description: "Ongoing donor visit shared by the laboratory order examples."
 Usage: #example
 * language = #uz
 * status = #in-progress
+* class[dhpClass] = $v3-ActCode#AMB "Ambulator"
 * type[nationalType] = $encounter-type-cs#mserv-0001-00002 "Diagnostika"
 * subject = Reference(Patient/example-salim)
 * actualPeriod.start = "2026-11-10T09:00:00+05:00"

@@ -104,6 +104,7 @@ The encounter represents the medical visit recorded by the healthcare provider a
 | Information to record | Value set | Example code | Stored in |
 | :--- | :--- | :--- | :--- |
 | Encounter status | Encounter Status | `completed` | `status` |
+| Encounter class | [EncounterClassVS](https://dhp.uz/fhir/core/ValueSet-encounter-class-vs.html) | `v3-ActCode#AMB` (ambulatory) | `class[dhpClass]` |
 | Patient | - | reference to [UZCorePatient](https://dhp.uz/fhir/core/StructureDefinition/uz-core-patient) | `subject` |
 | Episode of care | - | reference to [NarcologyEpisodeOfCare](StructureDefinition-narcology-episode-of-care.html) | `episodeOfCare` |
 | Actual encounter period | - | `2026-03-10T10:00:00Z` – `2026-03-10T11:00:00Z` | `actualPeriod` |

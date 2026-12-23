@@ -81,9 +81,10 @@
 | Информация для записи | Набор значений | Пример кода | Хранится в |
 | :--- | :--- | :--- | :--- |
 | Статус визита | Encounter Status | `completed` | `status` |
+| Класс визита | [EncounterClassVS](https://dhp.uz/fhir/core/ValueSet-encounter-class-vs.html) | `v3-ActCode#AMB` (амбулаторный) | `class[dhpClass]` |
 | Пациент | - | ссылка на [UZCorePatient](https://dhp.uz/fhir/core/StructureDefinition/uz-core-patient) | `subject` |
 | Эпизод наблюдения | - | ссылка на [PsychiatryEpisodeOfCare](StructureDefinition-psychiatry-episode-of-care.html) | `episodeOfCare` |
-| Фактический период визита | - | начинается `2026-08-15` | `actualPeriod` |
+| Фактический период визита | - | начало и окончание `2026-08-15` | `actualPeriod` |
 | Тип участника | Participant Type | `ATND` | `participant.type` |
 | Практикующий специалист визита | - | ссылка на [UZCorePractitionerRole](https://dhp.uz/fhir/core/StructureDefinition/uz-core-practitioner-role) | `participant.actor` |
 | Тип визита | - | `mserv-0001-00004` (Лечебные услуги) | `type` |

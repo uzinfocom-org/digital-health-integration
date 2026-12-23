@@ -251,6 +251,10 @@
         "subject": {
           "reference": "urn:uuid:09600009-1111-2222-3333-444444444444"
         },
+        "actualPeriod": {
+          "start": "2026-08-16",
+          "end": "2026-08-18T15:00:00+05:00"
+        },
         "serviceProvider": {
           "reference": "urn:uuid:09600004-1111-2222-3333-444444444444"
         },
