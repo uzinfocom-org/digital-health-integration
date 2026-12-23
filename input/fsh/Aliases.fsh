@@ -168,6 +168,11 @@ Alias: $mimetypes = http://hl7.org/fhir/ValueSet/mimetypes
 Alias: $drs-vs = http://hl7.org/fhir/ValueSet/document-reference-status
 Alias: $position-and-profession-cs = https://terminology.dhp.uz/fhir/core/CodeSystem/position-and-profession-cs
 Alias: $diagnostic-report-status-vs = https://terminology.dhp.uz/fhir/core/ValueSet/diagnostic-report-status-vs
+Alias: $is-emiz = https://dhp.uz/fhir/core/sid/doc/uz/is-emiz
+Alias: $is-emiz-temp-patient = https://dhp.uz/fhir/core/sid/pid/uz/is-emiz-temp
+Alias: $condition-code-vs = https://terminology.dhp.uz/fhir/core/ValueSet/condition-code-vs
+Alias: $event-status = http://hl7.org/fhir/event-status
+Alias: $adverse-event-actuality = http://hl7.org/fhir/adverse-event-actuality
 
 Alias: $specimen-role = http://hl7.org/fhir/specimen-role
 
@@ -304,6 +309,7 @@ Alias: $dmed-administration-id = https://dhp.uz/fhir/core/sid/doc/uz/dmed-admini
 Alias: $dmed-administration-method-cs = https://terminology.dhp.uz/fhir/integrations/CodeSystem/dmed-administration-method-cs
 Alias: $dmed-dispense-id = https://dhp.uz/fhir/core/sid/doc/uz/dmed-dispense
 Alias: $dmed-medication-id = https://dhp.uz/fhir/core/sid/prd/uz/dmed-medication
+Alias: $dmed-notification-id = https://dhp.uz/fhir/core/sid/doc/uz/dmed-notification
 Alias: $dmed-prescription-id = https://dhp.uz/fhir/core/sid/doc/uz/dmed-prescription
 Alias: $dmed-prescription-route-cs = https://terminology.dhp.uz/fhir/integrations/CodeSystem/dmed-prescription-route-cs
 Alias: $dmed-prescription-source = https://dhp.uz/fhir/source/dmed
