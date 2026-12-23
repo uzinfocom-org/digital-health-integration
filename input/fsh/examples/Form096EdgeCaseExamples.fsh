@@ -47,7 +47,7 @@ InstanceOf: UZCoreEncounter
 Usage: #inline
 * language = #en
 * status = #completed
-* identifier.system = "https://dhp.uz/fhir/core/sid/doc/uz/medical-record-number"
+* identifier.system = "https://dhp.uz/fhir/core/sid/doc/uz/medical-record-number/dmed"
 * identifier.value = "20911"
 * class = $v3-ActCode#IMP
 * type = $encounter-type-cs#mserv-0001-00004
@@ -97,7 +97,7 @@ InstanceOf: UZCoreEncounter
 Usage: #inline
 * language = #en
 * status = #completed
-* identifier.system = "https://dhp.uz/fhir/core/sid/doc/uz/medical-record-number"
+* identifier.system = "https://dhp.uz/fhir/core/sid/doc/uz/medical-record-number/dmed"
 * identifier.value = "20912"
 * class = $v3-ActCode#IMP
 * type = $encounter-type-cs#mserv-0001-00004
@@ -160,7 +160,7 @@ InstanceOf: UZCoreEncounter
 Usage: #inline
 * language = #en
 * status = #completed
-* identifier.system = "https://dhp.uz/fhir/core/sid/doc/uz/medical-record-number"
+* identifier.system = "https://dhp.uz/fhir/core/sid/doc/uz/medical-record-number/dmed"
 * identifier.value = "20913"
 * class = $v3-ActCode#IMP
 * type = $encounter-type-cs#mserv-0001-00004
@@ -262,7 +262,7 @@ InstanceOf: UZCoreEncounter
 Usage: #inline
 * language = #en
 * status = #completed
-* identifier.system = "https://dhp.uz/fhir/core/sid/doc/uz/medical-record-number"
+* identifier.system = "https://dhp.uz/fhir/core/sid/doc/uz/medical-record-number/dmed"
 * identifier.value = "20914"
 * class = $v3-ActCode#IMP
 * type = $encounter-type-cs#mserv-0001-00004

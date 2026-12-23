@@ -282,7 +282,7 @@
         "id": "maternal-intrapartum",
         "identifier": [
           {
-            "system": "https://dhp.uz/fhir/core/sid/doc/uz/medical-record-number",
+            "system": "https://dhp.uz/fhir/core/sid/doc/uz/medical-record-number/dmed",
             "value": "20933"
           }
         ],
@@ -473,7 +473,7 @@
         "id": "infant-intrapartum",
         "identifier": [
           {
-            "system": "https://dhp.uz/fhir/core/sid/doc/uz/medical-record-number",
+            "system": "https://dhp.uz/fhir/core/sid/doc/uz/medical-record-number/dmed",
             "value": "20934"
           }
         ],

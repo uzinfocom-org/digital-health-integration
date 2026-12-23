@@ -49,7 +49,7 @@ Add a concept here when a form first maps it, add the form to "Also in" when it 
 
 | Concept | Labels (uz / ru) | FHIR path | Code / value set | Reference | Also in | Notes |
 |---|---|---|---|---|---|---|
-| Inpatient record number | Kasallik tarixi raqami, Tibbiy karta raqami, Bemor ro'yxat raqami / Номер истории болезни | Encounter.identifier | `https://dhp.uz/fhir/core/sid/doc/uz/medical-record-number` | 066 | 027, 066-1, 096, 097 | Drift: 066-1 also maps "Tibbiy bayonnoma №" and 096 maps "Tibbiy karta raqami" to Patient healthCardId; check whether they mean the record number. |
+| Inpatient record number | Kasallik tarixi raqami, Tibbiy karta raqami, Bemor ro'yxat raqami / Номер истории болезни | Encounter.identifier | `https://dhp.uz/fhir/core/sid/doc/uz/medical-record-number/{mis}` | 066 | 027, 066-1, 096, 097 | Drift: 066-1 also maps "Tibbiy bayonnoma №" and 096 maps "Tibbiy karta raqami" to Patient healthCardId; check whether they mean the record number. |
 | Admission date and time | Yotqizilgan sanasi va vaqti, Qabul qilingan sana / Дата и время госпитализации | Encounter.actualPeriod.start | - | 066 | 003, 027, 066-1, 096, 111 | |
 | Discharge date and time | Chiqarilgan sanasi va vaqti / Дата и время выписки | Encounter.actualPeriod.end | - | 066 | 003, 027, 066-1, 096 | |
 | Visit type | Bemor turi / Тип пациента | Encounter.class | v3-ActCode `IMP` "inpatient encounter", `AMB` "ambulatory" | 027 | - | Bound to recur. |

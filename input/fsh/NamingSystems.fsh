@@ -73,13 +73,14 @@ Usage: #definition
 * name = "UzbekistanMedicalRecordNumberSystem"
 * status = #active
 * kind = #identifier
-* date = "2026-12-08"
+* date = "2026-12-23"
 * responsible = "Uzinfocom"
-* description = "This system identifies an inpatient stay. The DMED mapping uses the value of hospitalization.id. Each value must identify a single stay across the DHP, including across sending systems and organizations. Inpatient Forms 003, 027, 066, 066-1, 096 and 097 send it in Encounter.identifier, and Form 027 also in the hospitalization ServiceRequest.identifier, so documents about one stay carry the same value. The printed card number can be shared by different stays and is excluded from this system."
+* description = "This system identifies an inpatient stay. The value is the hospitalization identifier as the medical information system stores it, with no prefix; the DMED mapping uses the value of hospitalization.id. Each medical information system numbers stays on its own, so the system URI is scoped by it: the base URI and the code of that system, as https://dhp.uz/fhir/core/sid/doc/uz/medical-record-number/dmed for DMED. Inpatient Forms 003, 027, 066, 066-1, 096 and 097 send it in Encounter.identifier, and Form 027 also in the hospitalization ServiceRequest.identifier, so documents about one stay carry the same value. The printed card number can be shared by different stays and is excluded from this system."
 * jurisdiction = urn:iso:std:iso:3166#UZ "Uzbekistan"
 * uniqueId[0].type = #uri
 * uniqueId[=].value = "https://dhp.uz/fhir/core/sid/doc/uz/medical-record-number"
 * uniqueId[=].preferred = true
+* uniqueId[=].comment = "This is the base URI. In practice, append the code of the medical information system: https://dhp.uz/fhir/core/sid/doc/uz/medical-record-number/{mis}"
 
 Instance: medical-case-number-system
 InstanceOf: NamingSystem

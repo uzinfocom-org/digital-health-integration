@@ -12,6 +12,10 @@
 
 Новое внутреннее расширение [Eligibility Part Revision](StructureDefinition-eligibility-part-revision.html): сервис льготной госпитализации DHP ставит его на собранные им ресурсы, по одной метке на каждую часть исходных данных, чтобы документ формы 066 собирался только из актуальных ресурсов. Другим системам не нужно его ставить, и его можно не учитывать.
 
+#### Несовместимые изменения
+
+[Формы 003](form-003-mapping.html), [027](form-027-mapping.html), [066](form-066-mapping.html), [066-1](form-066-1-mapping.html), [096](form-096-mapping.html) и [097](form-097-mapping.html) передают идентификатор госпитализации в отдельной [системе](NamingSystem-medical-record-number-system.html) для каждой медицинской информационной системы, потому что идентификаторы в них могут совпасть. DMED передаёт его в системе `https://dhp.uz/fhir/core/sid/doc/uz/medical-record-number/dmed` вместо `https://dhp.uz/fhir/core/sid/doc/uz/medical-record-number`.
+
 ### Версия 0.15.0
 
 #### Добавлено

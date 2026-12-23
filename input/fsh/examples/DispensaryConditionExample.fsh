@@ -5,6 +5,8 @@ Description: "Acute myocardial infarction recorded for Salim when he was placed 
 Usage: #example
 
 * language = #uz
+* identifier.system = "https://dhp.uz/fhir/core/sid/doc/uz/dispensary-registration/dmed"
+* identifier.value = "72414-dispensary-diagnosis"
 * extension[diseaseCourse].valueCodeableConcept = $sct#424124008 "Sudden onset AND/OR short duration"
 * clinicalStatus = $condition-clinical#active "Active"
 * verificationStatus = $condition-ver-status#confirmed "Confirmed"
@@ -19,6 +21,8 @@ Description: "Hypertension recorded for Salim when DMED sent `disease_nature` = 
 Usage: #example
 
 * language = #uz
+* identifier.system = "https://dhp.uz/fhir/core/sid/doc/uz/dispensary-registration/dmed"
+* identifier.value = "72415-dispensary-diagnosis"
 * extension[episodicity].valueCodeableConcept = dispensary-disease-nature-cs#chr-0128-0005 "Joriy yilda birinchi marta aniqlangan"
 * clinicalStatus = $condition-clinical#active "Active"
 * verificationStatus = $condition-ver-status#confirmed "Confirmed"
@@ -33,6 +37,8 @@ Description: "Salim's active dispensary observation after acute myocardial infar
 Usage: #example
 
 * language = #uz
+* identifier.system = "https://dhp.uz/fhir/core/sid/doc/uz/dispensary-registration/dmed"
+* identifier.value = "72414"
 * status = #active
 * type[serviceType] = $episode-of-care-type#chr-0130-0001 "Dispanser kuzatuvi"
 * diagnosis[0].condition = Reference(Condition/example-dispensary-condition)

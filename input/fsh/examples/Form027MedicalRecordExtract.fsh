@@ -405,7 +405,7 @@ InstanceOf: UZCoreServiceRequest
 Usage: #inline
 * language = #en
 // Hospitalization identifier; the inpatient Encounter for this referral carries the same value.
-* identifier.system = "https://dhp.uz/fhir/core/sid/doc/uz/medical-record-number"
+* identifier.system = "https://dhp.uz/fhir/core/sid/doc/uz/medical-record-number/dmed"
 * identifier.value = "20844"
 * status = #active
 * intent = #order

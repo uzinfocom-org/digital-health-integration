@@ -12,6 +12,10 @@
 
 [Substance names](ValueSet-substance-names-vs.html) binds the sample type in `Specimen.type`. It combines SNOMED CT substances, with Uzbek and Russian [translations](CodeSystem-substance-names-snomed-cs.html), and the national [Substance name](CodeSystem-substance-names-cs.html) codes.
 
+#### Breaking changes
+
+[Form 003](form-003-mapping.html), [027](form-027-mapping.html), [066](form-066-mapping.html), [066-1](form-066-1-mapping.html), [096](form-096-mapping.html) and [097](form-097-mapping.html) send the hospitalization identifier in a separate [system](NamingSystem-medical-record-number-system.html) for each medical information system, because their identifiers can coincide. DMED sends it in `https://dhp.uz/fhir/core/sid/doc/uz/medical-record-number/dmed` instead of `https://dhp.uz/fhir/core/sid/doc/uz/medical-record-number`.
+
 ### Version 0.15.0
 
 #### Added

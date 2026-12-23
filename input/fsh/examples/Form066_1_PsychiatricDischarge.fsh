@@ -312,7 +312,7 @@ InstanceOf: UZCoreEncounter066
 Usage: #inline
 * language = #en
 * status = #completed
-* identifier[0].system = "https://dhp.uz/fhir/core/sid/doc/uz/medical-record-number"
+* identifier[0].system = "https://dhp.uz/fhir/core/sid/doc/uz/medical-record-number/dmed"
 * identifier[=].value = "20618" // Hospitalization identifier
 * class = $v3-ActCode#IMP "inpatient encounter"
 * type = $encounter-type-cs#mserv-0001-00004 // Treatment

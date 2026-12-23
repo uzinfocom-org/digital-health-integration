@@ -12,6 +12,10 @@
 
 Yangi ichki [Eligibility Part Revision](StructureDefinition-eligibility-part-revision.html) kengaytmasi qo'shildi: DHP imtiyozli gospitalizatsiya servisi uni o'zi yig'gan resurslarga har bir manba ma'lumotlar qismi uchun bitta belgi sifatida qo'yadi, shunda 066-shakl hujjati faqat dolzarb resurslardan yig'iladi. Boshqa tizimlar uni qo'ymasligi kerak va uni e'tiborsiz qoldirishi mumkin.
 
+#### Buzuvchi o'zgarishlar
+
+[003](form-003-mapping.html), [027](form-027-mapping.html), [066](form-066-mapping.html), [066-1](form-066-1-mapping.html), [096](form-096-mapping.html) va [097](form-097-mapping.html)-shakllar gospitalizatsiya identifikatorini har bir tibbiy axborot tizimi uchun alohida [tizimda](NamingSystem-medical-record-number-system.html) uzatadi, chunki ulardagi identifikatorlar bir xil bo'lib qolishi mumkin. DMED uni `https://dhp.uz/fhir/core/sid/doc/uz/medical-record-number` o'rniga `https://dhp.uz/fhir/core/sid/doc/uz/medical-record-number/dmed` tizimida uzatadi.
+
 ### Versiya 0.15.0
 
 #### Qo'shildi
