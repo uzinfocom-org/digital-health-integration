@@ -1,4 +1,4 @@
-Public Health Laboratory Specimen is one sample of water, air, soil or food that a sanitary-epidemiological service (SES) employee took at a sampling object and a public health laboratory examines. It builds on [UZ Core Specimen](https://dhp.uz/fhir/core/en/StructureDefinition-uz-core-specimen.html). The sample belongs to the sampling object, a [UZ Core Location](https://dhp.uz/fhir/core/en/StructureDefinition-uz-core-location.html), not to a patient, and points to its sampling act, a [Public Health Laboratory ServiceRequest](StructureDefinition-public-health-lab-servicerequest.html). [Public Health Laboratory](public-health-laboratory.html) shows how the four profiles fit together.
+Public Health Laboratory Specimen is one sample of water, air, soil or food that a sanitary-epidemiological service (SES) employee took at a sampling object and a public health laboratory examines. It builds on [UZ Core Specimen](https://dhp.uz/fhir/core/en/StructureDefinition-uz-core-specimen.html). The sample belongs to the sampling object, a [UZ Core Location](https://dhp.uz/fhir/core/en/StructureDefinition-uz-core-location.html), not to a patient, and can point to its sampling act, a [Public Health Laboratory ServiceRequest](StructureDefinition-public-health-lab-servicerequest.html). [Public Health Laboratory](public-health-laboratory.html) shows how the four profiles fit together.
 
 ### Mandatory and Must Support data elements
 
@@ -6,10 +6,11 @@ The elements below must always be present (mandatory) or must be supported when 
 
 #### Each Public Health Laboratory Specimen Must Have
 
-Each sample has the sample number (`identifier`), a `status`, the sample name (`type`) from [Substance names](ValueSet-substance-names-vs.html), the sampling object (`subject`), the sampling act (`request`), and the time the sample was taken (`collection.collectedDateTime`).
+Each sample has the sample number (`identifier`), a `status`, the sample name (`type`) from [Substance names](ValueSet-substance-names-vs.html), the sampling object (`subject`), and the time the sample was taken (`collection.collectedDateTime`).
 
 #### Each Public Health Laboratory Specimen Must Support
 
+- the sampling act, if it is sent to DHP (`request`);
 - the registration number the laboratory gives the act on receipt (`accessionIdentifier`), with the SES in `assigner`, and the time it was received (`receivedTime`);
 - the status: `available` when taken or received, `unavailable` when rejected;
 - the LIS SES sample name in `type.text`;
@@ -37,7 +38,6 @@ The sample number uses the fixed [public health sample number](NamingSystem-sani
     "code": "sbnam-0031-00001"
   } ] },
   "subject": { "display": "[object address]" },
-  "request": [ { "reference": "ServiceRequest/[id]" } ],
   "collection": { "collectedDateTime": "2026-12-01T09:30:00+05:00" }
 }
 ```
@@ -80,7 +80,7 @@ On receipt, the laboratory adds its registration number and the time received. E
 }
 ```
 
-When the laboratory rejects the sample, set `status` to `unavailable` and revoke the sampling act.
+When the laboratory rejects the sample, set `status` to `unavailable` and, if the sampling act was sent to DHP, revoke it.
 
 #### The identifier slice {#identifier-slices}
 

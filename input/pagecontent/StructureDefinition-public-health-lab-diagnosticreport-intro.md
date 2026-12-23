@@ -1,4 +1,4 @@
-Public Health Laboratory DiagnosticReport is the examination report (protocol) of one sample in the LIS SES: it lists the sample result, with each indicator as a component, and carries the conclusion of the public health doctor who confirmed them. It builds on [UZ Core DiagnosticReport](https://dhp.uz/fhir/core/en/StructureDefinition-uz-core-diagnostic-report.html). The report belongs to the sampling object, a [UZ Core Location](https://dhp.uz/fhir/core/en/StructureDefinition-uz-core-location.html), and links the [sampling act](StructureDefinition-public-health-lab-servicerequest.html), the [sample](StructureDefinition-public-health-lab-specimen.html) and its [indicator results](StructureDefinition-public-health-lab-result-observation.html). [Public Health Laboratory](public-health-laboratory.html) shows how the four profiles fit together.
+Public Health Laboratory DiagnosticReport is the examination report (protocol) of one sample in the LIS SES: it lists the sample result, with each indicator as a component, and carries the conclusion of the public health doctor who confirmed them. It builds on [UZ Core DiagnosticReport](https://dhp.uz/fhir/core/en/StructureDefinition-uz-core-diagnostic-report.html). The report belongs to the sampling object, a [UZ Core Location](https://dhp.uz/fhir/core/en/StructureDefinition-uz-core-location.html), and links the [sampling act](StructureDefinition-public-health-lab-servicerequest.html) if it is sent, the [sample](StructureDefinition-public-health-lab-specimen.html) and its [indicator results](StructureDefinition-public-health-lab-result-observation.html). [Public Health Laboratory](public-health-laboratory.html) shows how the four profiles fit together.
 
 ### Mandatory and Must Support data elements
 
@@ -6,10 +6,11 @@ The elements below must always be present (mandatory) or must be supported when 
 
 #### Each Public Health Laboratory DiagnosticReport Must Have
 
-Each report has the report number (`identifier`), the sampling act (`basedOn`), a `status`, the category `LAB` and a research type category from [Public health research types](ValueSet-public-health-research-type-vs.html), the report type (`code`), the sampling object (`subject`), the time the public health doctor confirmed it (`issued`), the SES laboratory (`performer`), the public health doctor (`resultsInterpreter`), the sample (`specimen`) and the sample result (`result`).
+Each report has the report number (`identifier`), a `status`, the category `LAB` and a research type category from [Public health research types](ValueSet-public-health-research-type-vs.html), the report type (`code`), the sampling object (`subject`), the time the public health doctor confirmed it (`issued`), the SES laboratory (`performer`), the public health doctor (`resultsInterpreter`), the sample (`specimen`) and the sample result (`result`).
 
 #### Each Public Health Laboratory DiagnosticReport Must Support
 
+- the sampling act, if it is sent to DHP (`basedOn`);
 - the status: `final` once the public health doctor confirms; a confirmed result is not corrected in the LIS SES;
 - the report type from [Public health laboratory report types](ValueSet-public-health-lab-report-type-vs.html), with the LIS SES journal template name in `code.text`;
 - when the sample was taken (`effectiveDateTime`);
@@ -28,7 +29,6 @@ The report number uses the fixed [public health laboratory report number](Naming
   "resourceType": "DiagnosticReport",
   "meta": { "profile": ["https://dhp.uz/fhir/integrations/StructureDefinition/public-health-lab-diagnosticreport"] },
   "identifier": [ { "system": "https://dhp.uz/fhir/core/sid/doc/uz/sanitary-lab-report", "value": "247-26" } ],
-  "basedOn": [ { "reference": "ServiceRequest/[id]" } ],
   "status": "final",
   "category": [
     { "coding": [ { "system": "http://terminology.hl7.org/CodeSystem/v2-0074", "code": "LAB" } ] },
@@ -84,7 +84,7 @@ Water, air, soil and food reports use the UZ Core [lab report types](https://dhp
 }
 ```
 
-Send the report, its results and the updated sampling act together in a transaction Bundle, and set the sampling act to `completed` once the public health doctor confirms the report.
+Send the report and its results together in a transaction Bundle. If you send the sampling act to DHP, set it to `completed` once the public health doctor confirms the report and include it in the same Bundle.
 
 #### The identifier slice {#identifier-slices}
 

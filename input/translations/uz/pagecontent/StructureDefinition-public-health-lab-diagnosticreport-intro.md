@@ -1,6 +1,6 @@
 > **Mashina tarjimasi, inson tomonidan tekshirilishi zarur.** Ushbu sahifa ingliz tilidan sun'iy intellekt yordamida avtomatik tarjima qilingan va hali muharrir tomonidan tekshirilmagan. Har qanday nomuvofiqlikda asl inglizcha versiya ustuvor hisoblanadi.
 
-Public Health Laboratory DiagnosticReport - SEX LIS dagi bitta namunani tekshirish bayonnomasi: u namuna natijasiga havola qiladi, unda har bir ko'rsatkich alohida component, va ularni tasdiqlagan sanitariya vrachining xulosasini o'z ichiga oladi. Profil [UZ Core DiagnosticReport](https://dhp.uz/fhir/core/uz/StructureDefinition-uz-core-diagnostic-report.html) asosida tuzilgan. Bayonnoma namuna olish obyektiga, [UZ Core Location](https://dhp.uz/fhir/core/uz/StructureDefinition-uz-core-location.html), tegishli va [namuna olish dalolatnomasi](StructureDefinition-public-health-lab-servicerequest.html), [namuna](StructureDefinition-public-health-lab-specimen.html) hamda uning [ko'rsatkichlar natijalari](StructureDefinition-public-health-lab-result-observation.html)ni bog'laydi. To'rtta profil qanday bog'lanishi [Public Health Laboratory](public-health-laboratory.html) sahifasida ko'rsatilgan.
+Public Health Laboratory DiagnosticReport - SEX LIS dagi bitta namunani tekshirish bayonnomasi: u namuna natijasiga havola qiladi, unda har bir ko'rsatkich alohida component, va ularni tasdiqlagan sanitariya vrachining xulosasini o'z ichiga oladi. Profil [UZ Core DiagnosticReport](https://dhp.uz/fhir/core/uz/StructureDefinition-uz-core-diagnostic-report.html) asosida tuzilgan. Bayonnoma namuna olish obyektiga, [UZ Core Location](https://dhp.uz/fhir/core/uz/StructureDefinition-uz-core-location.html), tegishli va [namuna olish dalolatnomasi](StructureDefinition-public-health-lab-servicerequest.html) (agar u yuborilsa), [namuna](StructureDefinition-public-health-lab-specimen.html) hamda uning [ko'rsatkichlar natijalari](StructureDefinition-public-health-lab-result-observation.html)ni bog'laydi. To'rtta profil qanday bog'lanishi [Public Health Laboratory](public-health-laboratory.html) sahifasida ko'rsatilgan.
 
 ### Majburiy va Must Support ma'lumot elementlari
 
@@ -8,10 +8,11 @@ Quyidagi elementlar har doim mavjud bo'lishi (majburiy) yoki ma'lumot mavjud bo'
 
 #### Har bir Public Health Laboratory DiagnosticReport quyidagilarga ega bo'lishi shart
 
-Har bir bayonnomada bayonnoma raqami (`identifier`), namuna olish dalolatnomasi (`basedOn`), `status`, `LAB` kategoriyasi va [Public health research types](ValueSet-public-health-research-type-vs.html) dan tadqiqot turi kategoriyasi, bayonnoma turi (`code`), namuna olish obyekti (`subject`), sanitariya vrachi tasdiqlagan vaqt (`issued`), SEX laboratoriyasi (`performer`), sanitariya vrachi (`resultsInterpreter`), namuna (`specimen`) va namuna natijasi (`result`) bo'ladi.
+Har bir bayonnomada bayonnoma raqami (`identifier`), `status`, `LAB` kategoriyasi va [Public health research types](ValueSet-public-health-research-type-vs.html) dan tadqiqot turi kategoriyasi, bayonnoma turi (`code`), namuna olish obyekti (`subject`), sanitariya vrachi tasdiqlagan vaqt (`issued`), SEX laboratoriyasi (`performer`), sanitariya vrachi (`resultsInterpreter`), namuna (`specimen`) va namuna natijasi (`result`) bo'ladi.
 
 #### Har bir Public Health Laboratory DiagnosticReport quyidagilarni qo'llab-quvvatlashi shart
 
+- namuna olish dalolatnomasi, agar u DHP ga yuborilsa (`basedOn`);
 - holat: sanitariya vrachi tasdiqlagandan keyin `final`; tasdiqlangan natija SEX LIS da tuzatilmaydi;
 - [Public health laboratory report types](ValueSet-public-health-lab-report-type-vs.html) dan bayonnoma turi, SEX LIS jurnal shabloni nomi `code.text` da;
 - namuna olingan vaqt (`effectiveDateTime`);
@@ -30,7 +31,6 @@ Bayonnoma raqami qat'iy belgilangan [sanitariya laboratoriyasi bayonnoma raqami]
   "resourceType": "DiagnosticReport",
   "meta": { "profile": ["https://dhp.uz/fhir/integrations/StructureDefinition/public-health-lab-diagnosticreport"] },
   "identifier": [ { "system": "https://dhp.uz/fhir/core/sid/doc/uz/sanitary-lab-report", "value": "247-26" } ],
-  "basedOn": [ { "reference": "ServiceRequest/[id]" } ],
   "status": "final",
   "category": [
     { "coding": [ { "system": "http://terminology.hl7.org/CodeSystem/v2-0074", "code": "LAB" } ] },
@@ -86,7 +86,7 @@ Suv, havo, tuproq va oziq-ovqat bayonnomalari UZ Core [laboratoriya hisobotlari 
 }
 ```
 
-Bayonnoma, uning natijalari va yangilangan namuna olish dalolatnomasini bitta tranzaksiya Bundle da yuboring va sanitariya vrachi bayonnomani tasdiqlagandan keyin namuna olish dalolatnomasini `completed` ga o'rnating.
+Bayonnoma va uning natijalarini bitta tranzaksiya Bundle da yuboring. Agar namuna olish dalolatnomasini DHP ga yuborsangiz, sanitariya vrachi bayonnomani tasdiqlagandan keyin uni `completed` ga o'rnating va shu Bundle ga qo'shing.
 
 #### Identifikator slaysi {#identifier-slices}
 

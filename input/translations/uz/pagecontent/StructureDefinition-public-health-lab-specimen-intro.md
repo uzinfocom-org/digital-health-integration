@@ -1,6 +1,6 @@
 > **Mashina tarjimasi, inson tomonidan tekshirilishi zarur.** Ushbu sahifa ingliz tilidan sun'iy intellekt yordamida avtomatik tarjima qilingan va hali muharrir tomonidan tekshirilmagan. Har qanday nomuvofiqlikda asl inglizcha versiya ustuvor hisoblanadi.
 
-Public Health Laboratory Specimen - sanitariya-epidemiologiya xizmati (SEX) xodimi obyektda olgan va sanitariya laboratoriyasi tekshiradigan bitta suv, havo, tuproq yoki oziq-ovqat namunasi. Profil [UZ Core Specimen](https://dhp.uz/fhir/core/uz/StructureDefinition-uz-core-specimen.html) asosida tuzilgan. Namuna bemorga emas, namuna olish obyektiga, [UZ Core Location](https://dhp.uz/fhir/core/uz/StructureDefinition-uz-core-location.html), tegishli va o'z namuna olish dalolatnomasiga, [Public Health Laboratory ServiceRequest](StructureDefinition-public-health-lab-servicerequest.html), havola qiladi. To'rtta profil qanday bog'lanishi [Public Health Laboratory](public-health-laboratory.html) sahifasida ko'rsatilgan.
+Public Health Laboratory Specimen - sanitariya-epidemiologiya xizmati (SEX) xodimi obyektda olgan va sanitariya laboratoriyasi tekshiradigan bitta suv, havo, tuproq yoki oziq-ovqat namunasi. Profil [UZ Core Specimen](https://dhp.uz/fhir/core/uz/StructureDefinition-uz-core-specimen.html) asosida tuzilgan. Namuna bemorga emas, namuna olish obyektiga, [UZ Core Location](https://dhp.uz/fhir/core/uz/StructureDefinition-uz-core-location.html), tegishli va o'z namuna olish dalolatnomasiga, [Public Health Laboratory ServiceRequest](StructureDefinition-public-health-lab-servicerequest.html), havola qilishi mumkin. To'rtta profil qanday bog'lanishi [Public Health Laboratory](public-health-laboratory.html) sahifasida ko'rsatilgan.
 
 ### Majburiy va Must Support ma'lumot elementlari
 
@@ -8,10 +8,11 @@ Quyidagi elementlar har doim mavjud bo'lishi (majburiy) yoki ma'lumot mavjud bo'
 
 #### Har bir Public Health Laboratory Specimen quyidagilarga ega bo'lishi shart
 
-Har bir namunada namuna raqami (`identifier`), `status`, [Substance names](ValueSet-substance-names-vs.html) dan namuna nomi (`type`), namuna olish obyekti (`subject`), namuna olish dalolatnomasi (`request`) va namuna olingan vaqt (`collection.collectedDateTime`) bo'ladi.
+Har bir namunada namuna raqami (`identifier`), `status`, [Substance names](ValueSet-substance-names-vs.html) dan namuna nomi (`type`), namuna olish obyekti (`subject`) va namuna olingan vaqt (`collection.collectedDateTime`) bo'ladi.
 
 #### Har bir Public Health Laboratory Specimen quyidagilarni qo'llab-quvvatlashi shart
 
+- namuna olish dalolatnomasi, agar u DHP ga yuborilsa (`request`);
 - laboratoriya dalolatnomani qabul qilishda beradigan ro'yxatga olish raqami (`accessionIdentifier`), `assigner` da SES bilan, va qabul qilingan vaqt (`receivedTime`);
 - holat: olinganda yoki qabul qilinganda `available`, rad etilganda `unavailable`;
 - `type.text` dagi SEX LIS namuna nomi;
@@ -39,7 +40,6 @@ Namuna raqami, idishdagi QR kod, qat'iy belgilangan [namuna raqami](NamingSystem
     "code": "sbnam-0031-00001"
   } ] },
   "subject": { "display": "[obyekt manzili]" },
-  "request": [ { "reference": "ServiceRequest/[id]" } ],
   "collection": { "collectedDateTime": "2026-12-01T09:30:00+05:00" }
 }
 ```
@@ -82,7 +82,7 @@ Qabul qilishda laboratoriya o'z ro'yxatga olish raqamini va qabul qilingan vaqtn
 }
 ```
 
-Laboratoriya namunani rad etganda `status` ni `unavailable` ga o'rnating va namuna olish dalolatnomasini bekor qiling.
+Laboratoriya namunani rad etganda `status` ni `unavailable` ga o'rnating, namuna olish dalolatnomasi DHP ga yuborilgan bo'lsa, uni ham bekor qiling.
 
 #### Identifikator slaysi {#identifier-slices}
 

@@ -1,4 +1,4 @@
-Public Health Laboratory Result Observation is the result of the examination of one sample of water, air, soil or food in a public health laboratory of the LIS SES. Each indicator measured in the sample, such as residual chlorine or nitrates in drinking water, is a `component` of this Observation. It builds on [UZ Core Observation](https://dhp.uz/fhir/core/en/StructureDefinition-uz-core-observation.html). The result belongs to the sampling object, a [UZ Core Location](https://dhp.uz/fhir/core/en/StructureDefinition-uz-core-location.html), points to the [sampling act](StructureDefinition-public-health-lab-servicerequest.html) and the [sample](StructureDefinition-public-health-lab-specimen.html), and is listed in the [report](StructureDefinition-public-health-lab-diagnosticreport.html) of that sample. [Public Health Laboratory](public-health-laboratory.html) shows how the four profiles fit together.
+Public Health Laboratory Result Observation is the result of the examination of one sample of water, air, soil or food in a public health laboratory of the LIS SES. Each indicator measured in the sample, such as residual chlorine or nitrates in drinking water, is a `component` of this Observation. It builds on [UZ Core Observation](https://dhp.uz/fhir/core/en/StructureDefinition-uz-core-observation.html). The result belongs to the sampling object, a [UZ Core Location](https://dhp.uz/fhir/core/en/StructureDefinition-uz-core-location.html), points to the [sample](StructureDefinition-public-health-lab-specimen.html) and, if it is sent, the [sampling act](StructureDefinition-public-health-lab-servicerequest.html), and is listed in the [report](StructureDefinition-public-health-lab-diagnosticreport.html) of that sample. [Public Health Laboratory](public-health-laboratory.html) shows how the four profiles fit together.
 
 ### Mandatory and Must Support data elements
 
@@ -6,10 +6,11 @@ The elements below must always be present (mandatory) or must be supported when 
 
 #### Each Public Health Laboratory Result Observation Must Have
 
-Each result has the LIS SES result ID (`identifier`), a `status`, the category `laboratory` and a research type category from [Public health research types](ValueSet-public-health-research-type-vs.html) (food, air, soil or water), the examination (`code`), the sampling object (`subject`), the sampling act (`basedOn`), the sample (`specimen`), the time the public health doctor confirmed it (`issued`), the laboratory (`performer`) and at least one indicator (`component`).
+Each result has the LIS SES result ID (`identifier`), a `status`, the category `laboratory` and a research type category from [Public health research types](ValueSet-public-health-research-type-vs.html) (food, air, soil or water), the examination (`code`), the sampling object (`subject`), the sample (`specimen`), the time the public health doctor confirmed it (`issued`), the laboratory (`performer`) and at least one indicator (`component`).
 
 #### Each Public Health Laboratory Result Observation Must Support
 
+- the sampling act, if it is sent to DHP (`basedOn`);
 - the status: `final` once the public health doctor confirms; a confirmed result is not corrected in the LIS SES;
 - the name of the examination in `code.text`: the LIS SES has no separate field for it and builds it from the inspection type and the sample name, such as "Suvni tekshirish: Suv ta'minoti tarmog'i (iste'molchi krani)";
 - when the sample was taken (`effectiveDateTime`) and the laboratory technician, as a second `performer`;
@@ -54,7 +55,6 @@ The result ID uses the fixed [public health laboratory result number](NamingSyst
   ],
   "code": { "text": "Suvni tekshirish: Suv ta'minoti tarmog'i (iste'molchi krani)" },
   "subject": { "display": "[object address]" },
-  "basedOn": [ { "reference": "ServiceRequest/[id]" } ],
   "specimen": { "reference": "Specimen/[id]" },
   "issued": "2026-12-02T16:00:00+05:00",
   "performer": [ { "reference": "Organization/[id]" } ],

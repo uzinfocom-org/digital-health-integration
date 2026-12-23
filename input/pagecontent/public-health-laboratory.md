@@ -6,7 +6,7 @@ Public health laboratory testing is about a place, not a person. Every resource 
 
 | Step | Resource | Profile |
 | :--- | :--- | :--- |
-| [Draw up the sampling act](#sampling-act) | ServiceRequest | [Public Health Laboratory ServiceRequest](StructureDefinition-public-health-lab-servicerequest.html) |
+| [Draw up the sampling act](#sampling-act) (optional) | ServiceRequest | [Public Health Laboratory ServiceRequest](StructureDefinition-public-health-lab-servicerequest.html) |
 | [Take and receive the samples](#samples) | Specimen | [Public Health Laboratory Specimen](StructureDefinition-public-health-lab-specimen.html) |
 | [Record the sample result](#results) | Observation | [Public Health Laboratory Result Observation](StructureDefinition-public-health-lab-result-observation.html) |
 | [Confirm the report](#report) | DiagnosticReport | [Public Health Laboratory DiagnosticReport](StructureDefinition-public-health-lab-diagnosticreport.html) |
@@ -39,6 +39,8 @@ graph LR
 
 The SES employee who takes the samples draws up a sampling act, a [Public Health Laboratory ServiceRequest](StructureDefinition-public-health-lab-servicerequest.html) addressed to the SES laboratory. It is `active` while the samples are in the laboratory and becomes `completed` once the public health doctor confirms the report.
 
+Sending the act to DHP is optional. If the LIS SES keeps it, leave out `Specimen.request`, `Observation.basedOn` and `DiagnosticReport.basedOn`; the sample, its result and the report stay linked to each other.
+
 | Information to record | Value set or system | Example | Stored in |
 | :--- | :--- | :--- | :--- |
 | Act number | [NamingSystem](NamingSystem-sanitary-sampling-act-number-system.html) | system `https://dhp.uz/fhir/core/sid/doc/uz/sanitary-sampling-act`, value `247` | `identifier` |
@@ -57,7 +59,7 @@ Example: [drinking water sampling act](ServiceRequest-example-public-health-lab-
 
 ### Taking and receiving the samples {#samples}
 
-Each sample is a [Public Health Laboratory Specimen](StructureDefinition-public-health-lab-specimen.html) listed in the act's `specimen` and pointing back to it in `request`. When the laboratory receives the sample, it adds its registration number and the time of receipt.
+Each sample is a [Public Health Laboratory Specimen](StructureDefinition-public-health-lab-specimen.html). If the act is sent, it lists the sample in `specimen` and the sample points back to it in `request`. When the laboratory receives the sample, it adds its registration number and the time of receipt.
 
 <!-- CORE-RELEASE #227 -->
 
@@ -67,7 +69,7 @@ Each sample is a [Public Health Laboratory Specimen](StructureDefinition-public-
 | Status | [SpecimenStatusVS](https://dhp.uz/fhir/core/ValueSet-specimen-status-vs.html) | `available` | `status` |
 | Sample name | [Substance names](ValueSet-substance-names-vs.html) | `substance-names-cs#sbnam-0031-00001` (Water supply network (consumer tap)) | `type`, with the LIS SES name in `type.text` |
 | Sampling object | - | "Toshkent shahar, Chilonzor tumani, 9-mavze, 12-uy" | `subject.display` |
-| Sampling act | - | reference to the [sampling act](#sampling-act) | `request` |
+| Sampling act | - | reference to the [sampling act](#sampling-act), if it is sent | `request` |
 | Who took the sample | - | public health doctor assistant | `collection.collector` |
 | When it was taken | - | `2026-12-01T09:30:00+05:00` | `collection.collectedDateTime` |
 | Quantity | - | `1 L` | `collection.quantity` |
@@ -91,7 +93,7 @@ The result of one sample is a [Public Health Laboratory Result Observation](Stru
 | Research type | [Public health research types](ValueSet-public-health-research-type-vs.html) | `SNOMED CT#11713004` (Water) | `category[researchType]` |
 | Examination | - | "Suvni tekshirish: Suv ta'minoti tarmog'i (iste'molchi krani)" | `code.text` |
 | Sampling object | - | "Toshkent shahar, Chilonzor tumani, 9-mavze, 12-uy" | `subject.display` |
-| Sampling act and sample | - | references to the [sampling act](#sampling-act) and the [sample](#samples) | `basedOn`, `specimen` |
+| Sampling act and sample | - | references to the [sampling act](#sampling-act), if it is sent, and the [sample](#samples) | `basedOn`, `specimen` |
 | When the sample was taken | - | `2026-12-01T09:30:00+05:00` | `effectiveDateTime` |
 | When the result was confirmed | - | `2026-12-02T16:00:00+05:00` | `issued` |
 | Laboratory and technician | - | SES laboratory and laboratory technician | `performer` |
@@ -118,20 +120,20 @@ The report of one sample is a [Public Health Laboratory DiagnosticReport](Struct
 | Research type | [Public health research types](ValueSet-public-health-research-type-vs.html) | `SNOMED CT#11713004` (Water) | `category[researchType]` |
 | Report type | [Public health laboratory report types](ValueSet-public-health-lab-report-type-vs.html) | `lab-report-types-cs#lab-rep-132` (Numerical Protocol for Drinking Water Testing) | `code`, with the journal template name in `code.text` |
 | Sampling object | - | "Toshkent shahar, Chilonzor tumani, 9-mavze, 12-uy" | `subject.display` |
-| Sampling act, sample and result | - | references to the [sampling act](#sampling-act), the [sample](#samples) and the [result](#results) | `basedOn`, `specimen`, `result` |
+| Sampling act, sample and result | - | references to the [sampling act](#sampling-act), if it is sent, the [sample](#samples) and the [result](#results) | `basedOn`, `specimen`, `result` |
 | When the sample was taken | - | `2026-12-01T09:30:00+05:00` | `effectiveDateTime` |
 | When the doctor confirmed the report | - | `2026-12-02T17:30:00+05:00` | `issued` |
 | Laboratory | - | SES laboratory | `performer` |
 | Public health doctor | - | public health doctor for communal hygiene | `resultsInterpreter` |
 | Conclusion | text | "Namuna qoldiq xlor bo'yicha O'z DSt 950:2011 talablariga mos emas: qoldiq xlor me'yordan past. Nitratlar me'yor doirasida." | `conclusion` |
 
-Report types for water, air, soil and food come from UZ Core. Send the report, its results and the sampling act set to `completed` together in a transaction Bundle. A report the public health doctor has confirmed is not corrected in the LIS SES.
+Report types for water, air, soil and food come from UZ Core. Send the report and its results together in a transaction Bundle, with the sampling act set to `completed` if you send it. A report the public health doctor has confirmed is not corrected in the LIS SES.
 
 Example: [drinking water report](DiagnosticReport-example-public-health-lab-diagnosticreport.html).
 
 ### Rejecting a sample {#rejection}
 
-When the laboratory rejects the samples on receipt, the sampling act and each sample change status, and no results or report are sent.
+When the laboratory rejects the samples on receipt, each sample changes status, as does the sampling act if it was sent, and no results or report are sent.
 
 | Information to record | Value set or system | Example | Stored in |
 | :--- | :--- | :--- | :--- |

@@ -1,6 +1,6 @@
 > **Машинный перевод, требуется проверка человеком.** Эта страница автоматически переведена с английского языка с помощью искусственного интеллекта и пока не проверена редактором. При любых расхождениях приоритет имеет оригинальная англоязычная версия.
 
-Public Health Laboratory Specimen - это одна проба воды, воздуха, почвы или пищевых продуктов, которую сотрудник санитарно-эпидемиологической службы (СЭС) отобрал на объекте и которую исследует санитарная лаборатория. Профиль основан на [UZ Core Specimen](https://dhp.uz/fhir/core/ru/StructureDefinition-uz-core-specimen.html). Проба относится к объекту отбора проб, [UZ Core Location](https://dhp.uz/fhir/core/ru/StructureDefinition-uz-core-location.html), а не к пациенту, и ссылается на свой акт отбора проб, [Public Health Laboratory ServiceRequest](StructureDefinition-public-health-lab-servicerequest.html). Как четыре профиля связаны между собой, показано на странице [Public Health Laboratory](public-health-laboratory.html).
+Public Health Laboratory Specimen - это одна проба воды, воздуха, почвы или пищевых продуктов, которую сотрудник санитарно-эпидемиологической службы (СЭС) отобрал на объекте и которую исследует санитарная лаборатория. Профиль основан на [UZ Core Specimen](https://dhp.uz/fhir/core/ru/StructureDefinition-uz-core-specimen.html). Проба относится к объекту отбора проб, [UZ Core Location](https://dhp.uz/fhir/core/ru/StructureDefinition-uz-core-location.html), а не к пациенту, и может ссылаться на свой акт отбора проб, [Public Health Laboratory ServiceRequest](StructureDefinition-public-health-lab-servicerequest.html). Как четыре профиля связаны между собой, показано на странице [Public Health Laboratory](public-health-laboratory.html).
 
 ### Обязательные и поддерживаемые (Must Support) элементы данных
 
@@ -8,10 +8,11 @@ Public Health Laboratory Specimen - это одна проба воды, воз�
 
 #### Каждый Public Health Laboratory Specimen должен содержать
 
-Каждая проба содержит номер пробы (`identifier`), `status`, наименование пробы (`type`) из [Substance names](ValueSet-substance-names-vs.html), объект отбора проб (`subject`), акт отбора проб (`request`) и время отбора пробы (`collection.collectedDateTime`).
+Каждая проба содержит номер пробы (`identifier`), `status`, наименование пробы (`type`) из [Substance names](ValueSet-substance-names-vs.html), объект отбора проб (`subject`) и время отбора пробы (`collection.collectedDateTime`).
 
 #### Каждый Public Health Laboratory Specimen должен поддерживать
 
+- акт отбора проб, если он передаётся в DHP (`request`);
 - регистрационный номер, который лаборатория присваивает акту при приёме (`accessionIdentifier`), с СЭС в `assigner`,, и время приёма (`receivedTime`);
 - статус: `available` при отборе или приёме, `unavailable` при отклонении;
 - наименование пробы в ЛИС СЭС в `type.text`;
@@ -39,7 +40,6 @@ Public Health Laboratory Specimen - это одна проба воды, воз�
     "code": "sbnam-0031-00001"
   } ] },
   "subject": { "display": "[адрес объекта]" },
-  "request": [ { "reference": "ServiceRequest/[id]" } ],
   "collection": { "collectedDateTime": "2026-12-01T09:30:00+05:00" }
 }
 ```
@@ -82,7 +82,7 @@ Public Health Laboratory Specimen - это одна проба воды, воз�
 }
 ```
 
-Если лаборатория отклоняет пробу, установите `status` в `unavailable` и отзовите акт отбора проб.
+Если лаборатория отклоняет пробу, установите `status` в `unavailable`, а если акт отбора проб передан в DHP, отзовите и его.
 
 #### Срез идентификатора {#identifier-slices}
 

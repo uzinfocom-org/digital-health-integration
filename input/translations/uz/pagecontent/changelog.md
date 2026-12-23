@@ -12,10 +12,6 @@
 
 Yangi ichki [Eligibility Part Revision](StructureDefinition-eligibility-part-revision.html) kengaytmasi qo'shildi: DHP imtiyozli gospitalizatsiya servisi uni o'zi yig'gan resurslarga har bir manba ma'lumotlar qismi uchun bitta belgi sifatida qo'yadi, shunda 066-shakl hujjati faqat dolzarb resurslardan yig'iladi. Boshqa tizimlar uni qo'ymasligi kerak va uni e'tiborsiz qoldirishi mumkin.
 
-#### O'zgartirildi
-
-* [Public Health Laboratory DiagnosticReport](StructureDefinition-public-health-lab-diagnosticreport.html) va [Public Health Laboratory Result Observation](StructureDefinition-public-health-lab-result-observation.html) profillarida `basedOn` maydonining minimal kardinaliteti 1 dan 0 ga kamaytirildi. [Public Health Laboratory Specimen](StructureDefinition-public-health-lab-specimen.html) profilida `request` maydonining minimal kardinaliteti 1 dan 0 ga kamaytirildi. Bu maydonlar PublicHealthLabServiceRequest'ga havola qiladi.
-
 ### Versiya 0.15.0
 
 #### Qo'shildi

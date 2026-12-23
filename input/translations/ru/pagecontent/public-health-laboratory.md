@@ -8,7 +8,7 @@
 
 | Шаг | Ресурс | Профиль |
 | :--- | :--- | :--- |
-| [Составить акт отбора проб](#sampling-act) | ServiceRequest | [Public Health Laboratory ServiceRequest](StructureDefinition-public-health-lab-servicerequest.html) |
+| [Составить акт отбора проб](#sampling-act) (необязательно) | ServiceRequest | [Public Health Laboratory ServiceRequest](StructureDefinition-public-health-lab-servicerequest.html) |
 | [Отобрать и принять пробы](#samples) | Specimen | [Public Health Laboratory Specimen](StructureDefinition-public-health-lab-specimen.html) |
 | [Записать результат пробы](#results) | Observation | [Public Health Laboratory Result Observation](StructureDefinition-public-health-lab-result-observation.html) |
 | [Подтвердить протокол](#report) | DiagnosticReport | [Public Health Laboratory DiagnosticReport](StructureDefinition-public-health-lab-diagnosticreport.html) |
@@ -41,6 +41,8 @@ graph LR
 
 Сотрудник СЭС, отбирающий пробы, составляет акт отбора проб - [Public Health Laboratory ServiceRequest](StructureDefinition-public-health-lab-servicerequest.html), адресованный лаборатории СЭС. Акт находится в статусе `active`, пока пробы в лаборатории, и переходит в `completed` после подтверждения протокола санитарным врачом.
 
+Передавать акт в DHP необязательно. Если он остаётся в ЛИС СЭС, не заполняйте `Specimen.request`, `Observation.basedOn` и `DiagnosticReport.basedOn`: проба, её результат и протокол остаются связанными между собой.
+
 | Информация | Набор значений или система | Пример | Элемент |
 | :--- | :--- | :--- | :--- |
 | Номер акта | [NamingSystem](NamingSystem-sanitary-sampling-act-number-system.html) | система `https://dhp.uz/fhir/core/sid/doc/uz/sanitary-sampling-act`, значение `247` | `identifier` |
@@ -59,7 +61,7 @@ graph LR
 
 ### Отбор и приём проб {#samples}
 
-Каждая проба - это [Public Health Laboratory Specimen](StructureDefinition-public-health-lab-specimen.html), указанный в `specimen` акта и ссылающийся на него в `request`. При приёме пробы лаборатория добавляет свой регистрационный номер и время приёма.
+Каждая проба - это [Public Health Laboratory Specimen](StructureDefinition-public-health-lab-specimen.html). Если акт передаётся, он указывает пробу в `specimen`, а проба ссылается на него в `request`. При приёме пробы лаборатория добавляет свой регистрационный номер и время приёма.
 
 <!-- CORE-RELEASE #227 -->
 
@@ -69,7 +71,7 @@ graph LR
 | Статус | [SpecimenStatusVS](https://dhp.uz/fhir/core/ValueSet-specimen-status-vs.html) | `available` | `status` |
 | Наименование пробы | [Substance names](ValueSet-substance-names-vs.html) | `substance-names-cs#sbnam-0031-00001` (Водопроводная сеть (кран потребителя)) | `type`, наименование в ЛИС СЭС - в `type.text` |
 | Объект отбора проб | - | "Toshkent shahar, Chilonzor tumani, 9-mavze, 12-uy" | `subject.display` |
-| Акт отбора проб | - | ссылка на [акт отбора проб](#sampling-act) | `request` |
+| Акт отбора проб | - | ссылка на [акт отбора проб](#sampling-act), если он передаётся | `request` |
 | Кто отобрал пробу | - | помощник санитарного врача | `collection.collector` |
 | Когда отобрана | - | `2026-12-01T09:30:00+05:00` | `collection.collectedDateTime` |
 | Количество | - | `1 L` | `collection.quantity` |
@@ -93,7 +95,7 @@ graph LR
 | Вид исследования | [Public health research types](ValueSet-public-health-research-type-vs.html) | `SNOMED CT#11713004` (Water) | `category[researchType]` |
 | Исследование | - | "Suvni tekshirish: Suv ta'minoti tarmog'i (iste'molchi krani)" | `code.text` |
 | Объект отбора проб | - | "Toshkent shahar, Chilonzor tumani, 9-mavze, 12-uy" | `subject.display` |
-| Акт отбора проб и проба | - | ссылки на [акт отбора проб](#sampling-act) и [пробу](#samples) | `basedOn`, `specimen` |
+| Акт отбора проб и проба | - | ссылки на [акт отбора проб](#sampling-act), если он передаётся, и [пробу](#samples) | `basedOn`, `specimen` |
 | Когда отобрана проба | - | `2026-12-01T09:30:00+05:00` | `effectiveDateTime` |
 | Когда результат подтверждён | - | `2026-12-02T16:00:00+05:00` | `issued` |
 | Лаборатория и лаборант | - | лаборатория СЭС и лаборант | `performer` |
@@ -120,20 +122,20 @@ graph LR
 | Вид исследования | [Public health research types](ValueSet-public-health-research-type-vs.html) | `SNOMED CT#11713004` (Water) | `category[researchType]` |
 | Тип протокола | [Public health laboratory report types](ValueSet-public-health-lab-report-type-vs.html) | `lab-report-types-cs#lab-rep-132` (Числовой протокол проверки питьевой воды) | `code`, название шаблона журнала - в `code.text` |
 | Объект отбора проб | - | "Toshkent shahar, Chilonzor tumani, 9-mavze, 12-uy" | `subject.display` |
-| Акт отбора проб, проба и результат | - | ссылки на [акт отбора проб](#sampling-act), [пробу](#samples) и [результат](#results) | `basedOn`, `specimen`, `result` |
+| Акт отбора проб, проба и результат | - | ссылки на [акт отбора проб](#sampling-act), если он передаётся, [пробу](#samples) и [результат](#results) | `basedOn`, `specimen`, `result` |
 | Когда отобрана проба | - | `2026-12-01T09:30:00+05:00` | `effectiveDateTime` |
 | Когда врач подтвердил протокол | - | `2026-12-02T17:30:00+05:00` | `issued` |
 | Лаборатория | - | лаборатория СЭС | `performer` |
 | Санитарный врач | - | санитарный врач по коммунальной гигиене | `resultsInterpreter` |
 | Заключение | текст | "Namuna qoldiq xlor bo'yicha O'z DSt 950:2011 talablariga mos emas: qoldiq xlor me'yordan past. Nitratlar me'yor doirasida." | `conclusion` |
 
-Типы протоколов для воды, воздуха, почвы и пищевых продуктов берутся из UZ Core. Передавайте протокол, его результаты и акт отбора проб со статусом `completed` вместе в транзакционном Bundle. Протокол, подтверждённый санитарным врачом, в ЛИС СЭС не исправляется.
+Типы протоколов для воды, воздуха, почвы и пищевых продуктов берутся из UZ Core. Передавайте протокол и его результаты вместе в транзакционном Bundle, а если передаёте акт отбора проб, включите и его со статусом `completed`. Протокол, подтверждённый санитарным врачом, в ЛИС СЭС не исправляется.
 
 Пример: [протокол исследования питьевой воды](DiagnosticReport-example-public-health-lab-diagnosticreport.html).
 
 ### Отклонение пробы {#rejection}
 
-Если лаборатория отклоняет пробы при приёме, меняется статус акта отбора проб и каждой пробы, а результаты и протокол не передаются.
+Если лаборатория отклоняет пробы при приёме, меняется статус каждой пробы и акта отбора проб, если он был передан, а результаты и протокол не передаются.
 
 | Информация | Набор значений или система | Пример | Элемент |
 | :--- | :--- | :--- | :--- |

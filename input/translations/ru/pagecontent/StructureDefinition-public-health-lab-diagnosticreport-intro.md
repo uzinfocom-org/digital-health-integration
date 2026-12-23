@@ -1,6 +1,6 @@
 > **Машинный перевод, требуется проверка человеком.** Эта страница автоматически переведена с английского языка с помощью искусственного интеллекта и пока не проверена редактором. При любых расхождениях приоритет имеет оригинальная англоязычная версия.
 
-Public Health Laboratory DiagnosticReport - это протокол исследования одной пробы в ЛИС СЭС: он ссылается на результат пробы, где каждый показатель - отдельный component, и содержит заключение санитарного врача, подтвердившего их. Профиль основан на [UZ Core DiagnosticReport](https://dhp.uz/fhir/core/ru/StructureDefinition-uz-core-diagnostic-report.html). Протокол относится к объекту отбора проб, [UZ Core Location](https://dhp.uz/fhir/core/ru/StructureDefinition-uz-core-location.html), и связывает [акт отбора проб](StructureDefinition-public-health-lab-servicerequest.html), [пробу](StructureDefinition-public-health-lab-specimen.html) и её [результаты по показателям](StructureDefinition-public-health-lab-result-observation.html). Как четыре профиля связаны между собой, показано на странице [Public Health Laboratory](public-health-laboratory.html).
+Public Health Laboratory DiagnosticReport - это протокол исследования одной пробы в ЛИС СЭС: он ссылается на результат пробы, где каждый показатель - отдельный component, и содержит заключение санитарного врача, подтвердившего их. Профиль основан на [UZ Core DiagnosticReport](https://dhp.uz/fhir/core/ru/StructureDefinition-uz-core-diagnostic-report.html). Протокол относится к объекту отбора проб, [UZ Core Location](https://dhp.uz/fhir/core/ru/StructureDefinition-uz-core-location.html), и связывает [акт отбора проб](StructureDefinition-public-health-lab-servicerequest.html) (если он передаётся), [пробу](StructureDefinition-public-health-lab-specimen.html) и её [результаты по показателям](StructureDefinition-public-health-lab-result-observation.html). Как четыре профиля связаны между собой, показано на странице [Public Health Laboratory](public-health-laboratory.html).
 
 ### Обязательные и поддерживаемые (Must Support) элементы данных
 
@@ -8,10 +8,11 @@ Public Health Laboratory DiagnosticReport - это протокол исслед
 
 #### Каждый Public Health Laboratory DiagnosticReport должен содержать
 
-Каждый протокол содержит номер протокола (`identifier`), акт отбора проб (`basedOn`), `status`, категорию `LAB` и категорию вида исследования из [Public health research types](ValueSet-public-health-research-type-vs.html), тип протокола (`code`), объект отбора проб (`subject`), время подтверждения санитарным врачом (`issued`), лабораторию СЭС (`performer`), санитарного врача (`resultsInterpreter`), пробу (`specimen`) и результат пробы (`result`).
+Каждый протокол содержит номер протокола (`identifier`), `status`, категорию `LAB` и категорию вида исследования из [Public health research types](ValueSet-public-health-research-type-vs.html), тип протокола (`code`), объект отбора проб (`subject`), время подтверждения санитарным врачом (`issued`), лабораторию СЭС (`performer`), санитарного врача (`resultsInterpreter`), пробу (`specimen`) и результат пробы (`result`).
 
 #### Каждый Public Health Laboratory DiagnosticReport должен поддерживать
 
+- акт отбора проб, если он передаётся в DHP (`basedOn`);
 - статус: `final` после подтверждения санитарным врачом; подтверждённый результат в ЛИС СЭС не исправляется;
 - тип протокола из [Public health laboratory report types](ValueSet-public-health-lab-report-type-vs.html) с названием шаблона журнала ЛИС СЭС в `code.text`;
 - время отбора пробы (`effectiveDateTime`);
@@ -30,7 +31,6 @@ Public Health Laboratory DiagnosticReport - это протокол исслед
   "resourceType": "DiagnosticReport",
   "meta": { "profile": ["https://dhp.uz/fhir/integrations/StructureDefinition/public-health-lab-diagnosticreport"] },
   "identifier": [ { "system": "https://dhp.uz/fhir/core/sid/doc/uz/sanitary-lab-report", "value": "247-26" } ],
-  "basedOn": [ { "reference": "ServiceRequest/[id]" } ],
   "status": "final",
   "category": [
     { "coding": [ { "system": "http://terminology.hl7.org/CodeSystem/v2-0074", "code": "LAB" } ] },
@@ -86,7 +86,7 @@ Public Health Laboratory DiagnosticReport - это протокол исслед
 }
 ```
 
-Передавайте протокол, его результаты и обновлённый акт отбора проб вместе в транзакционном Bundle и установите акт отбора проб в `completed` после подтверждения протокола санитарным врачом.
+Передавайте протокол и его результаты вместе в транзакционном Bundle. Если вы передаёте акт отбора проб в DHP, установите его в `completed` после подтверждения протокола санитарным врачом и включите в тот же Bundle.
 
 #### Срез идентификатора {#identifier-slices}
 

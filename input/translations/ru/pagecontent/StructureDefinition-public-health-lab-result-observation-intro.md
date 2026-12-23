@@ -1,6 +1,6 @@
 > **Машинный перевод, требуется проверка человеком.** Эта страница автоматически переведена с английского языка с помощью искусственного интеллекта и пока не проверена редактором. При любых расхождениях приоритет имеет оригинальная англоязычная версия.
 
-Public Health Laboratory Result Observation - это результат исследования одной пробы воды, воздуха, почвы или пищевых продуктов в санитарной лаборатории ЛИС СЭС. Каждый показатель, измеренный в пробе, например остаточный хлор или нитраты в питьевой воде, - отдельный `component` этого Observation. Профиль основан на [UZ Core Observation](https://dhp.uz/fhir/core/ru/StructureDefinition-uz-core-observation.html). Результат относится к объекту отбора проб, [UZ Core Location](https://dhp.uz/fhir/core/ru/StructureDefinition-uz-core-location.html), ссылается на [акт отбора проб](StructureDefinition-public-health-lab-servicerequest.html) и [пробу](StructureDefinition-public-health-lab-specimen.html) и указывается в [протоколе](StructureDefinition-public-health-lab-diagnosticreport.html) этой пробы. Страница [Public Health Laboratory](public-health-laboratory.html) показывает, как связаны четыре профиля.
+Public Health Laboratory Result Observation - это результат исследования одной пробы воды, воздуха, почвы или пищевых продуктов в санитарной лаборатории ЛИС СЭС. Каждый показатель, измеренный в пробе, например остаточный хлор или нитраты в питьевой воде, - отдельный `component` этого Observation. Профиль основан на [UZ Core Observation](https://dhp.uz/fhir/core/ru/StructureDefinition-uz-core-observation.html). Результат относится к объекту отбора проб, [UZ Core Location](https://dhp.uz/fhir/core/ru/StructureDefinition-uz-core-location.html), ссылается на [акт отбора проб](StructureDefinition-public-health-lab-servicerequest.html) (если он передаётся) и [пробу](StructureDefinition-public-health-lab-specimen.html) и указывается в [протоколе](StructureDefinition-public-health-lab-diagnosticreport.html) этой пробы. Страница [Public Health Laboratory](public-health-laboratory.html) показывает, как связаны четыре профиля.
 
 ### Обязательные и поддерживаемые (Must Support) элементы данных
 
@@ -8,10 +8,11 @@ Public Health Laboratory Result Observation - это результат иссл
 
 #### Каждый Public Health Laboratory Result Observation должен содержать
 
-Каждый результат содержит идентификатор результата в ЛИС СЭС (`identifier`), `status`, категорию `laboratory` и категорию типа исследования из [Public health research types](ValueSet-public-health-research-type-vs.html) (пищевые продукты, воздух, почва или вода), исследование (`code`), объект отбора проб (`subject`), акт отбора проб (`basedOn`), пробу (`specimen`), время подтверждения санитарным врачом (`issued`), лабораторию (`performer`) и хотя бы один показатель (`component`).
+Каждый результат содержит идентификатор результата в ЛИС СЭС (`identifier`), `status`, категорию `laboratory` и категорию типа исследования из [Public health research types](ValueSet-public-health-research-type-vs.html) (пищевые продукты, воздух, почва или вода), исследование (`code`), объект отбора проб (`subject`), пробу (`specimen`), время подтверждения санитарным врачом (`issued`), лабораторию (`performer`) и хотя бы один показатель (`component`).
 
 #### Каждый Public Health Laboratory Result Observation должен поддерживать
 
+- акт отбора проб, если он передаётся в DHP (`basedOn`);
 - статус: `final` после подтверждения санитарным врачом; подтверждённый результат в ЛИС СЭС не исправляется;
 - название исследования в `code.text`: отдельного поля для него в ЛИС СЭС нет, ЛИС СЭС формирует его из типа исследования и наименования пробы, например «Suvni tekshirish: Suv ta'minoti tarmog'i (iste'molchi krani)»;
 - время отбора пробы (`effectiveDateTime`) и лаборанта как второй `performer`;
@@ -56,7 +57,6 @@ Public Health Laboratory Result Observation - это результат иссл
   ],
   "code": { "text": "Suvni tekshirish: Suv ta'minoti tarmog'i (iste'molchi krani)" },
   "subject": { "display": "[адрес объекта]" },
-  "basedOn": [ { "reference": "ServiceRequest/[id]" } ],
   "specimen": { "reference": "Specimen/[id]" },
   "issued": "2026-12-02T16:00:00+05:00",
   "performer": [ { "reference": "Organization/[id]" } ],

@@ -12,10 +12,6 @@
 
 [Substance names](ValueSet-substance-names-vs.html) binds the sample type in `Specimen.type`. It combines SNOMED CT substances, with Uzbek and Russian [translations](CodeSystem-substance-names-snomed-cs.html), and the national [Substance name](CodeSystem-substance-names-cs.html) codes.
 
-#### Changed
-
-* [Public Health Laboratory DiagnosticReport](StructureDefinition-public-health-lab-diagnosticreport.html) and [Public Health Laboratory Result Observation](StructureDefinition-public-health-lab-result-observation.html): lowered the minimum cardinality of `basedOn` from 1 to 0. [Public Health Laboratory Specimen](StructureDefinition-public-health-lab-specimen.html): lowered the minimum cardinality of `request` from 1 to 0. These fields reference PublicHealthLabServiceRequest.
-
 ### Version 0.15.0
 
 #### Added

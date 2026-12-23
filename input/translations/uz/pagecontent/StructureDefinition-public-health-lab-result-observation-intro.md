@@ -1,6 +1,6 @@
 > **Mashina tarjimasi, inson tomonidan tekshirilishi zarur.** Ushbu sahifa ingliz tilidan sun'iy intellekt yordamida avtomatik tarjima qilingan va hali muharrir tomonidan tekshirilmagan. Har qanday nomuvofiqlikda asl inglizcha versiya ustuvor hisoblanadi.
 
-Public Health Laboratory Result Observation - SEX LIS ning sanitariya laboratoriyasida suv, havo, tuproq yoki oziq-ovqat mahsulotining bitta namunasini tekshirish natijasi. Namunada o'lchangan har bir ko'rsatkich, masalan ichimlik suvidagi qoldiq xlor yoki nitratlar, shu Observation ning alohida `component` i. Profil [UZ Core Observation](https://dhp.uz/fhir/core/uz/StructureDefinition-uz-core-observation.html) asosida qurilgan. Natija namuna olish obyektiga, [UZ Core Location](https://dhp.uz/fhir/core/uz/StructureDefinition-uz-core-location.html) ga tegishli, [namuna olish dalolatnomasi](StructureDefinition-public-health-lab-servicerequest.html) va [namuna](StructureDefinition-public-health-lab-specimen.html) ga havola qiladi hamda shu namunaning [bayonnomasi](StructureDefinition-public-health-lab-diagnosticreport.html) da ko'rsatiladi. [Public Health Laboratory](public-health-laboratory.html) sahifasi to'rtta profil qanday bog'langanini ko'rsatadi.
+Public Health Laboratory Result Observation - SEX LIS ning sanitariya laboratoriyasida suv, havo, tuproq yoki oziq-ovqat mahsulotining bitta namunasini tekshirish natijasi. Namunada o'lchangan har bir ko'rsatkich, masalan ichimlik suvidagi qoldiq xlor yoki nitratlar, shu Observation ning alohida `component` i. Profil [UZ Core Observation](https://dhp.uz/fhir/core/uz/StructureDefinition-uz-core-observation.html) asosida qurilgan. Natija namuna olish obyektiga, [UZ Core Location](https://dhp.uz/fhir/core/uz/StructureDefinition-uz-core-location.html) ga tegishli, [namuna olish dalolatnomasi](StructureDefinition-public-health-lab-servicerequest.html) (agar u yuborilsa) va [namuna](StructureDefinition-public-health-lab-specimen.html) ga havola qiladi hamda shu namunaning [bayonnomasi](StructureDefinition-public-health-lab-diagnosticreport.html) da ko'rsatiladi. [Public Health Laboratory](public-health-laboratory.html) sahifasi to'rtta profil qanday bog'langanini ko'rsatadi.
 
 ### Majburiy va Must Support ma'lumot elementlari
 
@@ -8,10 +8,11 @@ Quyidagi elementlar har doim mavjud bo'lishi (majburiy) yoki ma'lumot mavjud bo'
 
 #### Har bir Public Health Laboratory Result Observation quyidagilarga ega bo'lishi shart
 
-Har bir natijada SEX LIS dagi natija ID si (`identifier`), `status`, `laboratory` kategoriyasi va [Public health research types](ValueSet-public-health-research-type-vs.html) dan tadqiqot turi kategoriyasi (oziq-ovqat, havo, tuproq yoki suv), tekshiruv (`code`), namuna olish obyekti (`subject`), namuna olish dalolatnomasi (`basedOn`), namuna (`specimen`), sanitariya vrachi tasdiqlagan vaqt (`issued`), laboratoriya (`performer`) va kamida bitta ko'rsatkich (`component`) bo'ladi.
+Har bir natijada SEX LIS dagi natija ID si (`identifier`), `status`, `laboratory` kategoriyasi va [Public health research types](ValueSet-public-health-research-type-vs.html) dan tadqiqot turi kategoriyasi (oziq-ovqat, havo, tuproq yoki suv), tekshiruv (`code`), namuna olish obyekti (`subject`), namuna (`specimen`), sanitariya vrachi tasdiqlagan vaqt (`issued`), laboratoriya (`performer`) va kamida bitta ko'rsatkich (`component`) bo'ladi.
 
 #### Har bir Public Health Laboratory Result Observation quyidagilarni qo'llab-quvvatlashi shart
 
+- namuna olish dalolatnomasi, agar u DHP ga yuborilsa (`basedOn`);
 - holat: sanitariya vrachi tasdiqlagandan keyin `final`; tasdiqlangan natija SEX LIS da tuzatilmaydi;
 - tekshiruv nomi `code.text` da: SEX LIS da buning uchun alohida maydon yo'q, SEX LIS uni tekshiruv turi va namuna nomidan tuzadi, masalan "Suvni tekshirish: Suv ta'minoti tarmog'i (iste'molchi krani)";
 - namuna olingan vaqt (`effectiveDateTime`) va laborant, ikkinchi `performer` sifatida;
@@ -56,7 +57,6 @@ Natija ID si [sanitariya laboratoriyasi natija raqami](NamingSystem-sanitary-lab
   ],
   "code": { "text": "Suvni tekshirish: Suv ta'minoti tarmog'i (iste'molchi krani)" },
   "subject": { "display": "[obyekt manzili]" },
-  "basedOn": [ { "reference": "ServiceRequest/[id]" } ],
   "specimen": { "reference": "Specimen/[id]" },
   "issued": "2026-12-02T16:00:00+05:00",
   "performer": [ { "reference": "Organization/[id]" } ],

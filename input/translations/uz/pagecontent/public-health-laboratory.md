@@ -8,7 +8,7 @@ Sanitariya-laboratoriya tekshiruvi insonga emas, joyga tegishli. Har bir resurs 
 
 | Bosqich | Resurs | Profil |
 | :--- | :--- | :--- |
-| [Namuna olish dalolatnomasini tuzish](#sampling-act) | ServiceRequest | [Public Health Laboratory ServiceRequest](StructureDefinition-public-health-lab-servicerequest.html) |
+| [Namuna olish dalolatnomasini tuzish](#sampling-act) (ixtiyoriy) | ServiceRequest | [Public Health Laboratory ServiceRequest](StructureDefinition-public-health-lab-servicerequest.html) |
 | [Namunalarni olish va qabul qilish](#samples) | Specimen | [Public Health Laboratory Specimen](StructureDefinition-public-health-lab-specimen.html) |
 | [Namuna natijasini qayd etish](#results) | Observation | [Public Health Laboratory Result Observation](StructureDefinition-public-health-lab-result-observation.html) |
 | [Bayonnomani tasdiqlash](#report) | DiagnosticReport | [Public Health Laboratory DiagnosticReport](StructureDefinition-public-health-lab-diagnosticreport.html) |
@@ -41,6 +41,8 @@ graph LR
 
 Namunalarni oladigan SEX xodimi SEX laboratoriyasiga yo'naltirilgan namuna olish dalolatnomasini - [Public Health Laboratory ServiceRequest](StructureDefinition-public-health-lab-servicerequest.html) ni tuzadi. Namunalar laboratoriyada bo'lganda dalolatnoma `active` holatida bo'ladi, sanitariya vrachi bayonnomani tasdiqlagandan keyin esa `completed` ga o'tadi.
 
+Dalolatnomani DHP ga yuborish ixtiyoriy. Agar u SEX LIS da qolsa, `Specimen.request`, `Observation.basedOn` va `DiagnosticReport.basedOn` ni to'ldirmang: namuna, uning natijasi va bayonnoma o'zaro bog'langan holda qoladi.
+
 | Qayd etiladigan ma'lumot | Qiymatlar to'plami yoki tizim | Misol | Element |
 | :--- | :--- | :--- | :--- |
 | Dalolatnoma raqami | [NamingSystem](NamingSystem-sanitary-sampling-act-number-system.html) | tizim `https://dhp.uz/fhir/core/sid/doc/uz/sanitary-sampling-act`, qiymat `247` | `identifier` |
@@ -59,7 +61,7 @@ Misol: [ichimlik suvidan namuna olish dalolatnomasi](ServiceRequest-example-publ
 
 ### Namunalarni olish va qabul qilish {#samples}
 
-Har bir namuna - dalolatnomaning `specimen` elementida ko'rsatilgan va `request` da unga havola qiluvchi [Public Health Laboratory Specimen](StructureDefinition-public-health-lab-specimen.html). Namunani qabul qilganda laboratoriya o'z ro'yxatga olish raqamini va qabul qilingan vaqtni qo'shadi.
+Har bir namuna - [Public Health Laboratory Specimen](StructureDefinition-public-health-lab-specimen.html). Agar dalolatnoma yuborilsa, u namunani `specimen` da ko'rsatadi, namuna esa `request` da unga havola qiladi. Namunani qabul qilganda laboratoriya o'z ro'yxatga olish raqamini va qabul qilingan vaqtni qo'shadi.
 
 <!-- CORE-RELEASE #227 -->
 
@@ -69,7 +71,7 @@ Har bir namuna - dalolatnomaning `specimen` elementida ko'rsatilgan va `request`
 | Holat | [SpecimenStatusVS](https://dhp.uz/fhir/core/ValueSet-specimen-status-vs.html) | `available` | `status` |
 | Namuna nomi | [Substance names](ValueSet-substance-names-vs.html) | `substance-names-cs#sbnam-0031-00001` (Suv ta'minoti tarmog'i (iste'molchi krani)) | `type`, SEX LIS dagi nomi `type.text` da |
 | Namuna olish obyekti | - | "Toshkent shahar, Chilonzor tumani, 9-mavze, 12-uy" | `subject.display` |
-| Namuna olish dalolatnomasi | - | [namuna olish dalolatnomasi](#sampling-act) ga havola | `request` |
+| Namuna olish dalolatnomasi | - | [namuna olish dalolatnomasi](#sampling-act) ga havola, agar u yuborilsa | `request` |
 | Namunani kim olgan | - | sanitariya vrachi yordamchisi | `collection.collector` |
 | Qachon olingan | - | `2026-12-01T09:30:00+05:00` | `collection.collectedDateTime` |
 | Miqdori | - | `1 L` | `collection.quantity` |
@@ -93,7 +95,7 @@ Bitta namunaning natijasi - [Public Health Laboratory Result Observation](Struct
 | Tadqiqot turi | [Public health research types](ValueSet-public-health-research-type-vs.html) | `SNOMED CT#11713004` (Water) | `category[researchType]` |
 | Tekshiruv | - | "Suvni tekshirish: Suv ta'minoti tarmog'i (iste'molchi krani)" | `code.text` |
 | Namuna olish obyekti | - | "Toshkent shahar, Chilonzor tumani, 9-mavze, 12-uy" | `subject.display` |
-| Namuna olish dalolatnomasi va namuna | - | [namuna olish dalolatnomasi](#sampling-act) va [namuna](#samples) ga havolalar | `basedOn`, `specimen` |
+| Namuna olish dalolatnomasi va namuna | - | [namuna olish dalolatnomasi](#sampling-act) (agar u yuborilsa) va [namuna](#samples) ga havolalar | `basedOn`, `specimen` |
 | Namuna qachon olingan | - | `2026-12-01T09:30:00+05:00` | `effectiveDateTime` |
 | Natija qachon tasdiqlangan | - | `2026-12-02T16:00:00+05:00` | `issued` |
 | Laboratoriya va laborant | - | SEX laboratoriyasi va laborant | `performer` |
@@ -120,20 +122,20 @@ Bitta namunaning bayonnomasi - namuna natijasini ko'rsatadigan va sanitariya vra
 | Tadqiqot turi | [Public health research types](ValueSet-public-health-research-type-vs.html) | `SNOMED CT#11713004` (Water) | `category[researchType]` |
 | Bayonnoma turi | [Public health laboratory report types](ValueSet-public-health-lab-report-type-vs.html) | `lab-report-types-cs#lab-rep-132` (Ichimlik suvini tekshirish bo'yicha sonli bayonnoma) | `code`, jurnal shablonining nomi `code.text` da |
 | Namuna olish obyekti | - | "Toshkent shahar, Chilonzor tumani, 9-mavze, 12-uy" | `subject.display` |
-| Namuna olish dalolatnomasi, namuna va natija | - | [namuna olish dalolatnomasi](#sampling-act), [namuna](#samples) va [natija](#results) ga havolalar | `basedOn`, `specimen`, `result` |
+| Namuna olish dalolatnomasi, namuna va natija | - | [namuna olish dalolatnomasi](#sampling-act) (agar u yuborilsa), [namuna](#samples) va [natija](#results) ga havolalar | `basedOn`, `specimen`, `result` |
 | Namuna qachon olingan | - | `2026-12-01T09:30:00+05:00` | `effectiveDateTime` |
 | Vrach bayonnomani qachon tasdiqlagan | - | `2026-12-02T17:30:00+05:00` | `issued` |
 | Laboratoriya | - | SEX laboratoriyasi | `performer` |
 | Sanitariya vrachi | - | kommunal gigiena bo'yicha sanitariya vrachi | `resultsInterpreter` |
 | Xulosa | matn | "Namuna qoldiq xlor bo'yicha O'z DSt 950:2011 talablariga mos emas: qoldiq xlor me'yordan past. Nitratlar me'yor doirasida." | `conclusion` |
 
-Suv, havo, tuproq va oziq-ovqat uchun bayonnoma turlari UZ Core dan olinadi. Bayonnoma, uning natijalari va `completed` holatidagi namuna olish dalolatnomasini bitta tranzaksiya Bundle da yuboring. Sanitariya vrachi tasdiqlagan bayonnoma SEX LIS da tuzatilmaydi.
+Suv, havo, tuproq va oziq-ovqat uchun bayonnoma turlari UZ Core dan olinadi. Bayonnoma va uning natijalarini bitta tranzaksiya Bundle da yuboring, namuna olish dalolatnomasini yuborsangiz, uni ham `completed` holatida shu Bundle ga qo'shing. Sanitariya vrachi tasdiqlagan bayonnoma SEX LIS da tuzatilmaydi.
 
 Misol: [ichimlik suvi bayonnomasi](DiagnosticReport-example-public-health-lab-diagnosticreport.html).
 
 ### Namunani rad etish {#rejection}
 
-Laboratoriya namunalarni qabul qilishda rad etganda namuna olish dalolatnomasi va har bir namunaning holati o'zgaradi, natijalar va bayonnoma esa yuborilmaydi.
+Laboratoriya namunalarni qabul qilishda rad etganda har bir namunaning holati, namuna olish dalolatnomasi yuborilgan bo'lsa, uning ham holati o'zgaradi, natijalar va bayonnoma esa yuborilmaydi.
 
 | Qayd etiladigan ma'lumot | Qiymatlar to'plami yoki tizim | Misol | Element |
 | :--- | :--- | :--- | :--- |
