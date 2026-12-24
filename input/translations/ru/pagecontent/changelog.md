@@ -1,3 +1,9 @@
+### В разработке
+
+#### Добавлено
+
+[Опросник раннего выявления цереброваскулярной патологии, версия 2](Questionnaire-CerebrovascularScreeningQuestionnaireV2.html) содержит возраст, десять факторов риска, сумму баллов до 18 и [категорию риска](CodeSystem-cerebrovascular-risk-category-v2-cs.html) с новыми порогами. Ответы кодируются новыми справочниками [наследственности](CodeSystem-cerebrovascular-heredity-cs.html), [употребления табака](CodeSystem-cerebrovascular-tobacco-use-cs.html), [частоты стресса](CodeSystem-cerebrovascular-stress-frequency-cs.html) и [питания](CodeSystem-cerebrovascular-diet-cs.html) и SNOMED CT там, где в нем есть то же понятие, ответы да/нет - кодами `v2-0532`. У опросника свой канонический URL, потому что `QuestionnaireResponse.questionnaire` передается без версии: ответы по прежней форме по-прежнему ссылаются на [версию 1](Questionnaire-CerebrovascularScreeningQuestionnaire.html). [Пример ответа](QuestionnaireResponse-example-cerebrovascular-screening-v2-questionnaire-response.html) показывает заполненный ответ.
+
 ### Версия 0.16.1
 
 #### Изменено

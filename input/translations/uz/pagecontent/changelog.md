@@ -1,3 +1,9 @@
+### Ishlab chiqilmoqda
+
+#### Qo'shildi
+
+[Tserebrovaskulyar patologiyani erta aniqlash so'rovnomasi, 2-versiya](Questionnaire-CerebrovascularScreeningQuestionnaireV2.html) yosh, o'nta xavf omili, 18 gacha xavf ballari yig'indisi va yangi chegaralarga ega [xavf kategoriyasi](CodeSystem-cerebrovascular-risk-category-v2-cs.html)ni o'z ichiga oladi. Javoblar yangi [irsiyat](CodeSystem-cerebrovascular-heredity-cs.html), [tamaki iste'moli](CodeSystem-cerebrovascular-tobacco-use-cs.html), [stress chastotasi](CodeSystem-cerebrovascular-stress-frequency-cs.html) va [ovqatlanish](CodeSystem-cerebrovascular-diet-cs.html) kod tizimlari va SNOMED CT da xuddi shu tushuncha bo'lsa SNOMED CT bilan, ha/yo'q javoblari esa `v2-0532` kodlari bilan kodlanadi. So'rovnomaning o'z kanonik URL manzili bor, chunki `QuestionnaireResponse.questionnaire` versiyasiz yuboriladi: oldingi shakl bo'yicha javoblar avvalgidek [1-versiyaga](Questionnaire-CerebrovascularScreeningQuestionnaire.html) havola qiladi. [Javob namunasi](QuestionnaireResponse-example-cerebrovascular-screening-v2-questionnaire-response.html) to'ldirilgan javobni ko'rsatadi.
+
 ### Versiya 0.16.1
 
 #### O'zgartirildi

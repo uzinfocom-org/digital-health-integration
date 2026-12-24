@@ -1,3 +1,9 @@
+### In development
+
+#### Added
+
+[Cerebrovascular disease screening questionnaire, version 2](Questionnaire-CerebrovascularScreeningQuestionnaireV2.html) has age, ten risk factors, a risk point total up to 18 and a [risk category](CodeSystem-cerebrovascular-risk-category-v2-cs.html) with new thresholds. Its answers are coded with the new [heredity](CodeSystem-cerebrovascular-heredity-cs.html), [tobacco use](CodeSystem-cerebrovascular-tobacco-use-cs.html), [stress frequency](CodeSystem-cerebrovascular-stress-frequency-cs.html) and [diet](CodeSystem-cerebrovascular-diet-cs.html) code systems and SNOMED CT where it has the same concept, and yes/no answers with `v2-0532`. It has its own canonical URL, because `QuestionnaireResponse.questionnaire` is sent without a version: responses to the previous form keep referencing [version 1](Questionnaire-CerebrovascularScreeningQuestionnaire.html). An [example response](QuestionnaireResponse-example-cerebrovascular-screening-v2-questionnaire-response.html) shows a completed response.
+
 ### Version 0.16.1
 
 #### Changed
