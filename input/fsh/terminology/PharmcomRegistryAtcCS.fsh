@@ -10,6 +10,7 @@ Description: "ATC codes of the Pharmaceutical Committee drug registry that are n
 // B02AB10, C02BC02, J03AX and N06BX23.
 * #A02DA "Carminative drugs"
 * #A03AD51 "Papaverine in combination with other drugs"
+* #A11BA03 "Multivitamins"
 * #A11DB01 "Thiamine (vitamin B1) and pyridoxine (vitamin B6)"
 * #B02AB10 "Gabexate mesilate"
 * #B03AC01 "Dextriferron"

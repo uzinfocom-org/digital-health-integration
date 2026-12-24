@@ -4,6 +4,8 @@
 
 [Donor deferral reasons](CodeSystem-donor-deferral-reason-cs.html) now include positive and inconclusive test results for brucellosis (`donrsn-0001-00043`, `donrsn-0001-00044`) and malaria (`donrsn-0001-00045`, `donrsn-0001-00046`).
 
+The [Pharmaceutical Committee registry ATC map](ConceptMap-pharmcom-registry-atc-to-who-atc-cm.html) maps registry code A11BA03, which is not in WHO ATC 2026, to A11BA "Multivitamins, plain".
+
 ### Version 0.16.1
 
 #### Changed

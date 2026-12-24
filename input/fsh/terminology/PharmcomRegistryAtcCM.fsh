@@ -19,6 +19,10 @@ Description: "Maps the outdated ATC codes of the Pharmaceutical Committee drug r
 * group[=].element[=].target[+].code = #A03AD
 * group[=].element[=].target[=].display = "Papaverine and derivatives"
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
+* group[=].element[+].code = #A11BA03
+* group[=].element[=].target[+].code = #A11BA
+* group[=].element[=].target[=].display = "Multivitamins, plain"
+* group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #A11DB01
 * group[=].element[=].target[+].code = #A11DB
 * group[=].element[=].target[=].display = "Vitamin B1 in combination with vitamin B6 and/or vitamin B12"
