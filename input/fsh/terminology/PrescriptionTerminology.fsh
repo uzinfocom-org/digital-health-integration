@@ -119,77 +119,278 @@ Description: "Source statuses used by the DMED Prescription workflow."
 * ^experimental = true
 * include codes from system DMEDPrescriptionStatusCS
 
-CodeSystem: DMEDPrescriptionRouteCS
-Id: dmed-prescription-route-cs
-Title: "DMED prescription route"
-Description: "DMED prescription routes of administration, with the Russian names DMED shows."
-* insert OriginalCodeSystemDraft(dmed-prescription-route-cs)
+CodeSystem: DMEDPrescriptionRouteAirtableCS
+Id: dmed-prescription-route-airtable-cs
+Title: "DMED prescription route by airtable_id"
+Description: "DMED prescription routes of administration, coded by their DMED `airtable_id`, which is the same on every DMED environment, with the Russian names DMED shows and the Uzbek and English names where DMED has them."
+* insert OriginalCodeSystemDraft(dmed-prescription-route-airtable-cs)
 * ^language = #ru
-* #1 "Пероральный"
-* #3 "Внутримышечный"
-* #4 "Окулярный"
-* #38 "Внутривенный"
-* #56 "Вагинальный"
-* #87 "Наружный"
-* #128 "Ректальный"
-* #158 "Субконъюнктивальный"
-* #162 "Местный"
-* #169 "В переднюю камеру глаза"
-* #435 "Ингаляционный"
-* #610 "Назальный"
-* #789 "Внутриматочный"
-* #2742 "Ушной"
-* #3865 "Инъекционно"
-* #3866 "Подкожный"
-* #3867 "Внутриартериальный"
-* #3868 "Внутрикожный"
-* #3869 "Инстилляция"
-* #3870 "Конъюнктивальный"
-* #3871 "Энтеральный"
-* #3872 "Интраназальный"
-* #3873 "Внутрисуставный"
-* #3874 "Внутриполостное"
-* #3875 "Парентеральный"
-* #3876 "Для регионарной и инфильтрационной анестезии"
-* #3877 "Внутрисосудистый"
-* #3878 "Интравагинально"
-* #3879 "Эпидуральный"
-* #3880 "Спинальная анестезия"
-* #3881 "Эндотрахеально"
-* #3882 "Внутрь простаты"
-* #3883 "Трансдермальный"
-* #3884 "Сублингвальный"
-* #3885 "Инфильтрация"
-* #3886 "Интравитреальный"
-* #3887 "Ввдение в пазухи"
-* #3888 "Через трахею"
-* #3889 "Подъязычный"
-* #3890 "Интрацервикальный"
-* #3891 "Ретробульбарный"
-* #3892 "Суборахноидальное"
-* #3893 "Глазные и ушные"
-* #3894 "Глазные"
-* #3895 "Парабульбарное"
-* #3896 "Ингаляционное"
-* #3897 "Капельно"
-* #3898 "Регионарная анестезия"
-* #3899 "Под язычное"
-* #3900 "Интратекальный"
-* #3901 "Интратрахеально"
-* #3902 "Внутрь"
-* #3903 "Ректальное"
-* #3904 "Внутриглазное"
-* #3905 "Интравитральное"
-* #3906 "Парентеральное введение"
+* #recyhaMKmgwbuYqSU "Пероральный"
+  * ^designation[0].language = #uz
+  * ^designation[=].value = "Ogʼiz orqali"
+  * ^designation[+].language = #en
+  * ^designation[=].value = "Oral"
+* #recFG57sekPMDR8Ua "Внутримышечный"
+  * ^designation[0].language = #uz
+  * ^designation[=].value = "Mushak ichiga"
+  * ^designation[+].language = #en
+  * ^designation[=].value = "Intramuscular"
+* #rec9jUQ8TsRgsFzYY "Окулярный"
+  * ^designation[0].language = #uz
+  * ^designation[=].value = "Koʼzga"
+  * ^designation[+].language = #en
+  * ^designation[=].value = "Ocular"
+* #recxfNjqgndi8WFFa "Внутривенный"
+  * ^designation[0].language = #uz
+  * ^designation[=].value = "Vena ichiga"
+  * ^designation[+].language = #en
+  * ^designation[=].value = "Intravenous"
+* #reco6wyVl423QVDwV "Вагинальный"
+  * ^designation[0].language = #uz
+  * ^designation[=].value = "Vaginal"
+  * ^designation[+].language = #en
+  * ^designation[=].value = "Vaginal"
+* #recC7owtOJkeQ3DJB "Наружный"
+  * ^designation[0].language = #uz
+  * ^designation[=].value = "Sirtga"
+  * ^designation[+].language = #en
+  * ^designation[=].value = "External"
+* #recq9nsLk6ZDCdiGs "Ректальный"
+  * ^designation[0].language = #uz
+  * ^designation[=].value = "Rektal"
+  * ^designation[+].language = #en
+  * ^designation[=].value = "Rectal"
+* #recaRm80qkEAElsnl "Субконъюнктивальный"
+  * ^designation[0].language = #uz
+  * ^designation[=].value = "Subkonyunktival"
+  * ^designation[+].language = #en
+  * ^designation[=].value = "Subconjunctival"
+* #recKu4o9O9a1I50sF "Местный"
+  * ^designation[0].language = #uz
+  * ^designation[=].value = "Mahalliy"
+  * ^designation[+].language = #en
+  * ^designation[=].value = "Topical"
+* #rechWv8AB6c2Dyc6e "В переднюю камеру глаза"
+  * ^designation[0].language = #uz
+  * ^designation[=].value = "Koʼzning oldingi kamerasiga"
+  * ^designation[+].language = #en
+  * ^designation[=].value = "Into the anterior chamber of the eye"
+* #recsnbCC4xsZXg2r9 "Ингаляционный"
+  * ^designation[0].language = #uz
+  * ^designation[=].value = "Ingalyatsion yuborish"
+  * ^designation[+].language = #en
+  * ^designation[=].value = "Inhalational"
+* #rec5xPvTDtMv8zQqr "Назальный"
+  * ^designation[0].language = #uz
+  * ^designation[=].value = "Nazal"
+  * ^designation[+].language = #en
+  * ^designation[=].value = "Nasal"
+* #recJexrkutFmMwooO "Внутриматочный"
+  * ^designation[0].language = #uz
+  * ^designation[=].value = "Bachadon ichiga"
+  * ^designation[+].language = #en
+  * ^designation[=].value = "Intrauterine"
+* #recqVyWn3zV1xgk4I "Ушной"
+  * ^designation[0].language = #uz
+  * ^designation[=].value = "Quloq uchun"
+  * ^designation[+].language = #en
+  * ^designation[=].value = "Auricular (or Otic)"
+* #reclbeicW3rQifjfe "Инъекционно"
+  * ^designation[0].language = #uz
+  * ^designation[=].value = "Inyeksiya orqali"
+  * ^designation[+].language = #en
+  * ^designation[=].value = "Injected"
+* #recOIeKkDxOoAnWcg "Подкожный"
+  * ^designation[0].language = #uz
+  * ^designation[=].value = "Teri orasiga"
+  * ^designation[+].language = #en
+  * ^designation[=].value = "Subcutaneous"
+* #rec2pct6Z3l0fPLiu "Внутриартериальный"
+  * ^designation[0].language = #uz
+  * ^designation[=].value = "Аrteriya ichiga"
+  * ^designation[+].language = #en
+  * ^designation[=].value = "Intra-arterial"
+* #recVzfnFAtkZHwh36 "Внутрикожный"
+  * ^designation[0].language = #uz
+  * ^designation[=].value = "Teri ichiga"
+  * ^designation[+].language = #en
+  * ^designation[=].value = "Intradermal"
+* #rec9Mm8BlvCIpnxww "Инстилляция"
+  * ^designation[0].language = #uz
+  * ^designation[=].value = "instilatsiya"
+  * ^designation[+].language = #en
+  * ^designation[=].value = "instillation"
+* #recBlhLE5OlRYdI6P "Конъюнктивальный"
+  * ^designation[0].language = #uz
+  * ^designation[=].value = "Konyuktivaga"
+  * ^designation[+].language = #en
+  * ^designation[=].value = "Conjuctival"
+* #rec36Czmcx8CHRGDg "Энтеральный"
+  * ^designation[0].language = #uz
+  * ^designation[=].value = "Enteral"
+  * ^designation[+].language = #en
+  * ^designation[=].value = "Enteral"
+* #reclWojYDLyY0EYWV "Интраназальный"
+  * ^designation[0].language = #uz
+  * ^designation[=].value = "Intranasalis"
+  * ^designation[+].language = #en
+  * ^designation[=].value = "Intranasal"
+* #recFZoEAbQXiSEy1e "Внутрисуставный"
+  * ^designation[0].language = #uz
+  * ^designation[=].value = "Boʼgʼim ichiga"
+  * ^designation[+].language = #en
+  * ^designation[=].value = "Intra-articular"
+* #rec7u5OEU897k0Fla "Внутриполостное"
+  * ^designation[0].language = #uz
+  * ^designation[=].value = "Bo'shliq ichiga"
+  * ^designation[+].language = #en
+  * ^designation[=].value = "Intracavitary"
+* #recCZs7cVK9YP1XGV "Парентеральный"
+  * ^designation[0].language = #uz
+  * ^designation[=].value = "Parenteral"
+  * ^designation[+].language = #en
+  * ^designation[=].value = "Parenteral"
+* #recXOYVXtAuEtUNj1 "Для регионарной и инфильтрационной анестезии"
+  * ^designation[0].language = #uz
+  * ^designation[=].value = "Mintaqaviy va infiltratsion behushlik uchun"
+  * ^designation[+].language = #en
+  * ^designation[=].value = "For regional and infiltration anesthesia"
+* #reckZUb98ZlY119cP "Внутрисосудистый"
+  * ^designation[0].language = #uz
+  * ^designation[=].value = "Qon-tomir ichiga"
+  * ^designation[+].language = #en
+  * ^designation[=].value = "Intravascular"
+* #rec4ZIM1r5OKJVaf0 "Интравагинально"
+  * ^designation[0].language = #uz
+  * ^designation[=].value = "Intravaginal"
+  * ^designation[+].language = #en
+  * ^designation[=].value = "Intravaginally"
+* #recpMKOzSjG5I8CWs "Эпидуральный"
+  * ^designation[0].language = #uz
+  * ^designation[=].value = "Epidural"
+  * ^designation[+].language = #en
+  * ^designation[=].value = "Epidural"
+* #recL13tZmyxLIpfaY "Спинальная анестезия"
+  * ^designation[0].language = #uz
+  * ^designation[=].value = "Orqa miya behushligi"
+  * ^designation[+].language = #en
+  * ^designation[=].value = "Spinal anesthesia"
+* #recVGcLDGihE5Anaj "Эндотрахеально"
+  * ^designation[0].language = #uz
+  * ^designation[=].value = "Edotraxeal"
+  * ^designation[+].language = #en
+  * ^designation[=].value = "Endotracheal"
+* #recQughR9BPwraddo "Внутрь простаты"
+  * ^designation[0].language = #uz
+  * ^designation[=].value = "Prostata beziga"
+  * ^designation[+].language = #en
+  * ^designation[=].value = "Intraprostatic"
+* #recFhq8ll3kkuoDtP "Трансдермальный"
+  * ^designation[0].language = #uz
+  * ^designation[=].value = "Transdermal"
+  * ^designation[+].language = #en
+  * ^designation[=].value = "Transdermal"
+* #reccf6vtsejqOHU5B "Сублингвальный"
+  * ^designation[0].language = #uz
+  * ^designation[=].value = "Sublingval"
+  * ^designation[+].language = #en
+  * ^designation[=].value = "Sublingual"
+* #recesAcIpKjVynQPL "Инфильтрация"
+  * ^designation[0].language = #uz
+  * ^designation[=].value = "Infilьtratsiya"
+  * ^designation[+].language = #en
+  * ^designation[=].value = "Infiltration"
+* #recFmahNnJHAe8GHt "Интравитреальный"
+  * ^designation[0].language = #uz
+  * ^designation[=].value = "Intravitreal"
+  * ^designation[+].language = #en
+  * ^designation[=].value = "Intravitreal"
+* #reclF1W1TNvIAlAAT "Ввдение в пазухи"
+  * ^designation[0].language = #uz
+  * ^designation[=].value = "Bo‘shliqlarga kiritish"
+  * ^designation[+].language = #en
+  * ^designation[=].value = "Intrusion into the sinuses"
+* #recYRGKTamchcluGl "Через трахею"
+  * ^designation[0].language = #uz
+  * ^designation[=].value = "Traxeya orqali yuborish"
+  * ^designation[+].language = #en
+  * ^designation[=].value = "Transtracheal"
+* #recFgiKsZy2DreAix "Подъязычный"
+  * ^designation[0].language = #uz
+  * ^designation[=].value = "Til ostiga"
+  * ^designation[+].language = #en
+  * ^designation[=].value = "Sublingual"
+* #rec9gS9wLFRjETHzZ "Интрацервикальный"
+  * ^designation[0].language = #uz
+  * ^designation[=].value = "Intratservikal"
+  * ^designation[+].language = #en
+  * ^designation[=].value = "Intracervical"
+* #recJ4du5XIospwg52 "Ретробульбарный"
+  * ^designation[0].language = #uz
+  * ^designation[=].value = "Retrobulьbar"
+  * ^designation[+].language = #en
+  * ^designation[=].value = "Retrobulbar"
+* #recyP7zZjT3Fz1jlZ "Суборахноидальное"
+  * ^designation[0].language = #uz
+  * ^designation[=].value = "Subaraxnoidal"
+  * ^designation[+].language = #en
+  * ^designation[=].value = "Subarachnoid"
+* #recwGueshFmn2P7xR "Глазные и ушные"
+  * ^designation[0].language = #uz
+  * ^designation[=].value = "Ko'z va quloqga tomizish uchun"
+  * ^designation[+].language = #en
+  * ^designation[=].value = "Eye and ear"
+* #recXSzPBWxiIZqCKe "Глазные"
+  * ^designation[0].language = #uz
+  * ^designation[=].value = "Ko'z"
+  * ^designation[+].language = #en
+  * ^designation[=].value = "Ocular"
+* #recr1bgvzwum0peWb "Парабульбарное"
+  * ^designation[0].language = #uz
+  * ^designation[=].value = "Parabulbar"
+  * ^designation[+].language = #en
+  * ^designation[=].value = "Retrobuldar"
+* #reczuiTVjSzgPEJAw "Ингаляционное"
+* #receqfbLX3WWMi12A "Капельно"
+  * ^designation[0].language = #uz
+  * ^designation[=].value = "Tomchilab"
+  * ^designation[+].language = #en
+  * ^designation[=].value = "Droplet"
+* #recQjgGdcxTNd5hGP "Регионарная анестезия"
+* #recirBfrs1XZnypOI "Под язычное"
+* #rec7kJcI4QYMDgR5d "Интратекальный"
+  * ^designation[0].language = #uz
+  * ^designation[=].value = "Intratekal"
+  * ^designation[+].language = #en
+  * ^designation[=].value = "Intrathecal"
+* #recW1kiG0QShEgreu "Интратрахеально"
+  * ^designation[0].language = #uz
+  * ^designation[=].value = "Traxeya ichiga"
+  * ^designation[+].language = #en
+  * ^designation[=].value = "Intratratracheally"
+* #rec6ohznrctGXD1xF "Внутрь"
+* #recGQACihoahwit9Y "Ректальное"
+* #recPSUm2onPwKscJ6 "Внутриглазное"
+  * ^designation[0].language = #uz
+  * ^designation[=].value = "Ko'z ichiga"
+  * ^designation[+].language = #en
+  * ^designation[=].value = "Intraocular"
+* #recqAxqg8eMcniANV "Интравитральное"
+* #rec6J52KlaE6w1ZcU "Парентеральное введение"
+* #recUmmmoMcLWZLn16 "Внутривенное введение"
+  * ^designation[0].language = #uz
+  * ^designation[=].value = "Vena ichiga yuborish"
+  * ^designation[+].language = #en
+  * ^designation[=].value = "Intravenous administration"
 
-ValueSet: DMEDPrescriptionRouteVS
-Id: dmed-prescription-route-vs
-Title: "DMED prescription route"
-Description: "All DMED prescription routes of administration."
-* insert IntegrationsValueSet(dmed-prescription-route-vs)
+ValueSet: DMEDPrescriptionRouteAirtableVS
+Id: dmed-prescription-route-airtable-vs
+Title: "DMED prescription route by airtable_id"
+Description: "All DMED prescription routes of administration, coded by their DMED `airtable_id`."
+* insert IntegrationsValueSet(dmed-prescription-route-airtable-vs)
 * ^status = #draft
 * ^experimental = true
-* include codes from system DMEDPrescriptionRouteCS
+* include codes from system DMEDPrescriptionRouteAirtableCS
 
 CodeSystem: DMEDAdministrationMethodCS
 Id: dmed-administration-method-cs

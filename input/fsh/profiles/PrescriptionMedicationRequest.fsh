@@ -75,7 +75,7 @@ Description: "Electronic prescription created in DMED."
 * dosageInstruction.route MS
 * dosageInstruction.route ^comment = "The route that the DMED prescription route to FHIR route ConceptMap gives for the DMED route. Left out when the DMED route names a method rather than a route; the DMED code is then in `method`."
 * dosageInstruction.method MS
-* dosageInstruction.method ^comment = "The DMED route code from DMEDPrescriptionRouteCS when it names a method rather than a route, such as Инстилляция or Капельно."
+* dosageInstruction.method ^comment = "The DMED route code from DMEDPrescriptionRouteAirtableCS, the DMED `airtable_id` of the route, when it names a method rather than a route, such as Инстилляция or Капельно."
 * dosageInstruction.doseAndRate 1..* MS
 * dosageInstruction.doseAndRate.doseQuantity 1..1 MS
 * dosageInstruction.doseAndRate.doseQuantity.value 1..1 MS

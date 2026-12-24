@@ -49,7 +49,7 @@ Prescription охватывает обычные и реимбурсируемы
 | Длительность курса | - | `30` `d` (UCUM) | `dosageInstruction.timing.repeat.boundsDuration` |
 | Время приёма | [EventTimingVS](https://dhp.uz/fhir/core/ValueSet-event-timing-vs.html) | - | `dosageInstruction.timing.repeat.when` |
 | Путь введения | [RouteCodeVS](https://dhp.uz/fhir/core/ValueSet-route-code-vs.html) | `SNOMED CT#26643006` (Глотание, оральный) | `dosageInstruction.route` |
-| Способ | [DMEDPrescriptionRouteVS](ValueSet-dmed-prescription-route-vs.html) | - | `dosageInstruction.method` |
+| Способ | [DMEDPrescriptionRouteAirtableVS](ValueSet-dmed-prescription-route-airtable-vs.html) | - | `dosageInstruction.method` |
 | Доза | [MedicationTotalVolumeUnitsVS](https://dhp.uz/fhir/core/ValueSet-medication-total-volume-units-vs.html) | `1` `medication-total-volume-local-units-cs#piece` (штука) | `dosageInstruction.doseAndRate.doseQuantity` |
 | Инструкция для пациента | - | `Take one tablet three times a day for 30 days.` | `dosageInstruction.patientInstruction` |
 | Общее количество | [MedicationTotalVolumeUnitsVS](https://dhp.uz/fhir/core/ValueSet-medication-total-volume-units-vs.html) | `90` `piece` | `dispenseRequest.quantity` |
@@ -215,8 +215,8 @@ MedicationAdministration фиксирует дозу, введённую мед�
 | Тип рецепта | [Тип рецепта DMED](ConceptMap-dmed-prescription-type-to-medication-request-category.html) | `outpatient` и реимбурсируемый заказ UZ Core | 2 из 2 |
 | Статус рецепта | [Статус рецепта DMED](ConceptMap-dmed-prescription-status-to-medication-request-status.html) | Статус MedicationRequest | 8 из 9; неподписанный никогда не отправляется |
 | МНН | [МНН DMED](ConceptMap-dmed-prescription-inn-to-medication-classification-cm.html) | МНН UZ Core, иначе WHO ATC | 1 171 МНН и 2 616 ATC: все МНН с действующими торговыми наименованиями, кроме 8, которым не подходит ни один код ATC |
-| Лекарственная форма | [Лекарственная форма DMED](ConceptMap-dmed-prescription-dose-form-to-medication-doseform-cm.html) | Лекарственная форма UZ Core | 369 из 372 |
-| Путь введения | [Путь введения DMED](ConceptMap-dmed-prescription-route-to-fhir-route.html) | SNOMED CT или путь UZ Core, иначе `dosageInstruction.method` | 51 из 56; остальные 5 называют способ и передаются в `method` |
+| Лекарственная форма | [Лекарственная форма DMED](ConceptMap-dmed-prescription-dose-form-to-medication-doseform-cm.html) | Лекарственная форма UZ Core | 370 из 374 по `airtable_id`; ещё у 2 форм DMED пока нет `airtable_id` |
+| Путь введения | [Путь введения DMED](ConceptMap-dmed-prescription-route-to-fhir-route.html) | SNOMED CT или путь UZ Core, иначе `dosageInstruction.method` | 52 из 57 по `airtable_id`; остальные 5 называют способ и передаются в `method` |
 | Время приёма | [Время приёма DMED](ConceptMap-dmed-prescription-receive-mode-to-event-timing.html) | `timing.repeat.when` | 6 из 7; "в любое время" не передаёт `when` |
 | Период частоты | [Период частоты DMED](ConceptMap-dmed-prescription-frequency-period-to-units-of-time.html) | `timing.repeat.periodUnit` | 4 из 4 |
 | Причина отмены | [Причина отмены DMED](ConceptMap-dmed-prescription-cancellation-reason-to-status-reason.html) | SNOMED CT, иначе `statusReason.text` | 1 из 2; "другое" передаётся только текстом |

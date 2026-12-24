@@ -47,7 +47,7 @@ Example: [example-ordinary-prescription](MedicationRequest-example-ordinary-pres
 | Course length | - | `30` `d` (UCUM) | `dosageInstruction.timing.repeat.boundsDuration` |
 | Intake timing | [EventTimingVS](https://dhp.uz/fhir/core/ValueSet-event-timing-vs.html) | - | `dosageInstruction.timing.repeat.when` |
 | Route | [RouteCodeVS](https://dhp.uz/fhir/core/ValueSet-route-code-vs.html) | `SNOMED CT#26643006` (Oral route) | `dosageInstruction.route` |
-| Method | [DMEDPrescriptionRouteVS](ValueSet-dmed-prescription-route-vs.html) | - | `dosageInstruction.method` |
+| Method | [DMEDPrescriptionRouteAirtableVS](ValueSet-dmed-prescription-route-airtable-vs.html) | - | `dosageInstruction.method` |
 | Dose | [MedicationTotalVolumeUnitsVS](https://dhp.uz/fhir/core/ValueSet-medication-total-volume-units-vs.html) | `1` `medication-total-volume-local-units-cs#piece` (piece) | `dosageInstruction.doseAndRate.doseQuantity` |
 | Instructions for the patient | - | `Take one tablet three times a day for 30 days.` | `dosageInstruction.patientInstruction` |
 | Total quantity | [MedicationTotalVolumeUnitsVS](https://dhp.uz/fhir/core/ValueSet-medication-total-volume-units-vs.html) | `90` `piece` | `dispenseRequest.quantity` |
@@ -213,8 +213,8 @@ These ConceptMaps translate the DMED codes. Only mappings without doubt are publ
 | Prescription type | [DMED prescription type](ConceptMap-dmed-prescription-type-to-medication-request-category.html) | `outpatient` and UZ Core reimbursable order | 2 of 2 |
 | Prescription status | [DMED prescription status](ConceptMap-dmed-prescription-status-to-medication-request-status.html) | MedicationRequest status | 8 of 9; not signed is never sent |
 | INN | [DMED INN](ConceptMap-dmed-prescription-inn-to-medication-classification-cm.html) | UZ Core INN, otherwise WHO ATC | 1 171 INN and 2 616 ATC: every INN with active trade names except 8 that no ATC code fits |
-| Dose form | [DMED dose form](ConceptMap-dmed-prescription-dose-form-to-medication-doseform-cm.html) | UZ Core dose form | 369 of 372 |
-| Route | [DMED route](ConceptMap-dmed-prescription-route-to-fhir-route.html) | SNOMED CT or UZ Core route, otherwise `dosageInstruction.method` | 51 of 56; the other 5 name a method and go to `method` |
+| Dose form | [DMED dose form](ConceptMap-dmed-prescription-dose-form-to-medication-doseform-cm.html) | UZ Core dose form | 370 of 374 by `airtable_id`; 2 more DMED forms have no `airtable_id` yet |
+| Route | [DMED route](ConceptMap-dmed-prescription-route-to-fhir-route.html) | SNOMED CT or UZ Core route, otherwise `dosageInstruction.method` | 52 of 57 by `airtable_id`; the other 5 name a method and go to `method` |
 | Intake timing | [DMED intake timing](ConceptMap-dmed-prescription-receive-mode-to-event-timing.html) | `timing.repeat.when` | 6 of 7; at any time sends no `when` |
 | Frequency period | [DMED frequency period](ConceptMap-dmed-prescription-frequency-period-to-units-of-time.html) | `timing.repeat.periodUnit` | 4 of 4 |
 | Cancellation reason | [DMED cancellation reason](ConceptMap-dmed-prescription-cancellation-reason-to-status-reason.html) | SNOMED CT, otherwise `statusReason.text` | 1 of 2; other sends only text |

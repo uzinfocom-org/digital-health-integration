@@ -71,204 +71,204 @@ Instance: dmed-prescription-route-to-fhir-route
 InstanceOf: ConceptMap
 Usage: #definition
 Title: "DMED prescription route to FHIR route"
-Description: "Maps the DMED route to `dosageInstruction.route`: SNOMED CT routes of administration from UZ Core RouteCodeVS, checked against the national route list and the SNOMED CT route hierarchy, and the UZ Core local parenteral route, which SNOMED CT has only as a navigational concept. Инъекционно maps to the parenteral route, as every injection is parenteral. Five DMED values name a method rather than a route (Инстилляция, Капельно, Регионарная анестезия, Для регионарной и инфильтрационной анестезии) or a site without a coded route (Внутриполостное); they have no target, and the prescription carries the DMED code in `dosageInstruction.method` instead of a route."
+Description: "Maps the DMED route, by its DMED `airtable_id`, to `dosageInstruction.route`: SNOMED CT routes of administration from UZ Core RouteCodeVS, checked against the national route list and the SNOMED CT route hierarchy, and the UZ Core local parenteral route, which SNOMED CT has only as a navigational concept. Инъекционно maps to the parenteral route, as every injection is parenteral. Five DMED values name a method rather than a route (Инстилляция, Капельно, Регионарная анестезия, Для регионарной и инфильтрационной анестезии) or a site without a coded route (Внутриполостное); they have no target, and the prescription carries the DMED code in `dosageInstruction.method` instead of a route."
 * url = "https://terminology.dhp.uz/fhir/integrations/ConceptMap/dmed-prescription-route-to-fhir-route"
 * name = "DMEDPrescriptionRouteToFHIRRoute"
 * status = #draft
 * experimental = false
-* sourceScopeCanonical = Canonical(DMEDPrescriptionRouteVS)
+* sourceScopeCanonical = Canonical(DMEDPrescriptionRouteAirtableVS)
 * targetScopeCanonical = $route-code-vs
-* group[+].source = Canonical(DMEDPrescriptionRouteCS)
+* group[+].source = Canonical(DMEDPrescriptionRouteAirtableCS)
 * group[=].target = $sct
-* group[=].element[+].code = #1
+* group[=].element[+].code = #recyhaMKmgwbuYqSU
 * group[=].element[=].display = "Пероральный"
 * group[=].element[=].target[+].code = #26643006
 * group[=].element[=].target[=].display = "Oral route"
 * group[=].element[=].target[=].relationship = #equivalent
-* group[=].element[+].code = #3
+* group[=].element[+].code = #recFG57sekPMDR8Ua
 * group[=].element[=].display = "Внутримышечный"
 * group[=].element[=].target[+].code = #78421000
 * group[=].element[=].target[=].display = "Intramuscular route"
 * group[=].element[=].target[=].relationship = #equivalent
-* group[=].element[+].code = #4
+* group[=].element[+].code = #rec9jUQ8TsRgsFzYY
 * group[=].element[=].display = "Окулярный"
 * group[=].element[=].target[+].code = #372472002
 * group[=].element[=].target[=].display = "Ocular route"
 * group[=].element[=].target[=].relationship = #equivalent
-* group[=].element[+].code = #38
+* group[=].element[+].code = #recxfNjqgndi8WFFa
 * group[=].element[=].display = "Внутривенный"
 * group[=].element[=].target[+].code = #47625008
 * group[=].element[=].target[=].display = "Intravenous route"
 * group[=].element[=].target[=].relationship = #equivalent
-* group[=].element[+].code = #56
+* group[=].element[+].code = #reco6wyVl423QVDwV
 * group[=].element[=].display = "Вагинальный"
 * group[=].element[=].target[+].code = #16857009
 * group[=].element[=].target[=].display = "Vaginal route"
 * group[=].element[=].target[=].relationship = #equivalent
-* group[=].element[+].code = #87
+* group[=].element[+].code = #recC7owtOJkeQ3DJB
 * group[=].element[=].display = "Наружный"
 * group[=].element[=].target[+].code = #6064005
 * group[=].element[=].target[=].display = "Topical route"
 * group[=].element[=].target[=].relationship = #equivalent
-* group[=].element[+].code = #128
+* group[=].element[+].code = #recq9nsLk6ZDCdiGs
 * group[=].element[=].display = "Ректальный"
 * group[=].element[=].target[+].code = #37161004
 * group[=].element[=].target[=].display = "Rectal route"
 * group[=].element[=].target[=].relationship = #equivalent
-* group[=].element[+].code = #158
+* group[=].element[+].code = #recaRm80qkEAElsnl
 * group[=].element[=].display = "Субконъюнктивальный"
 * group[=].element[=].target[+].code = #372476004
 * group[=].element[=].target[=].display = "Subconjunctival route"
 * group[=].element[=].target[=].relationship = #equivalent
-* group[=].element[+].code = #162
+* group[=].element[+].code = #recKu4o9O9a1I50sF
 * group[=].element[=].display = "Местный"
 * group[=].element[=].target[+].code = #6064005
 * group[=].element[=].target[=].display = "Topical route"
 * group[=].element[=].target[=].relationship = #equivalent
-* group[=].element[+].code = #169
+* group[=].element[+].code = #rechWv8AB6c2Dyc6e
 * group[=].element[=].display = "В переднюю камеру глаза"
 * group[=].element[=].target[+].code = #418821007
 * group[=].element[=].target[=].display = "Intracameral route"
 * group[=].element[=].target[=].relationship = #equivalent
-* group[=].element[+].code = #435
+* group[=].element[+].code = #recsnbCC4xsZXg2r9
 * group[=].element[=].display = "Ингаляционный"
 * group[=].element[=].target[+].code = #447694001
 * group[=].element[=].target[=].display = "Respiratory tract route"
 * group[=].element[=].target[=].relationship = #equivalent
-* group[=].element[+].code = #610
+* group[=].element[+].code = #rec5xPvTDtMv8zQqr
 * group[=].element[=].display = "Назальный"
 * group[=].element[=].target[+].code = #46713006
 * group[=].element[=].target[=].display = "Nasal route"
 * group[=].element[=].target[=].relationship = #equivalent
-* group[=].element[+].code = #789
+* group[=].element[+].code = #recJexrkutFmMwooO
 * group[=].element[=].display = "Внутриматочный"
 * group[=].element[=].target[+].code = #62226000
 * group[=].element[=].target[=].display = "Intrauterine route"
 * group[=].element[=].target[=].relationship = #equivalent
-* group[=].element[+].code = #2742
+* group[=].element[+].code = #recqVyWn3zV1xgk4I
 * group[=].element[=].display = "Ушной"
 * group[=].element[=].target[+].code = #10547007
 * group[=].element[=].target[=].display = "Otic route"
 * group[=].element[=].target[=].relationship = #equivalent
-* group[=].element[+].code = #3866
+* group[=].element[+].code = #recOIeKkDxOoAnWcg
 * group[=].element[=].display = "Подкожный"
 * group[=].element[=].target[+].code = #34206005
 * group[=].element[=].target[=].display = "Subcutaneous route"
 * group[=].element[=].target[=].relationship = #equivalent
-* group[=].element[+].code = #3867
+* group[=].element[+].code = #rec2pct6Z3l0fPLiu
 * group[=].element[=].display = "Внутриартериальный"
 * group[=].element[=].target[+].code = #58100008
 * group[=].element[=].target[=].display = "Intra-arterial route"
 * group[=].element[=].target[=].relationship = #equivalent
-* group[=].element[+].code = #3868
+* group[=].element[+].code = #recVzfnFAtkZHwh36
 * group[=].element[=].display = "Внутрикожный"
 * group[=].element[=].target[+].code = #372464004
 * group[=].element[=].target[=].display = "Intradermal route"
 * group[=].element[=].target[=].relationship = #equivalent
-* group[=].element[+].code = #3870
+* group[=].element[+].code = #recBlhLE5OlRYdI6P
 * group[=].element[=].display = "Конъюнктивальный"
 * group[=].element[=].target[+].code = #372472002
 * group[=].element[=].target[=].display = "Ocular route"
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "Application to the conjunctiva is an ocular route; SNOMED CT has no separate conjunctival route."
-* group[=].element[+].code = #3871
+* group[=].element[+].code = #rec36Czmcx8CHRGDg
 * group[=].element[=].display = "Энтеральный"
 * group[=].element[=].target[+].code = #417985001
 * group[=].element[=].target[=].display = "Enteral route"
 * group[=].element[=].target[=].relationship = #equivalent
-* group[=].element[+].code = #3872
+* group[=].element[+].code = #reclWojYDLyY0EYWV
 * group[=].element[=].display = "Интраназальный"
 * group[=].element[=].target[+].code = #46713006
 * group[=].element[=].target[=].display = "Nasal route"
 * group[=].element[=].target[=].relationship = #equivalent
-* group[=].element[+].code = #3873
+* group[=].element[+].code = #recFZoEAbQXiSEy1e
 * group[=].element[=].display = "Внутрисуставный"
 * group[=].element[=].target[+].code = #12130007
 * group[=].element[=].target[=].display = "Intra-articular route"
 * group[=].element[=].target[=].relationship = #equivalent
-* group[=].element[+].code = #3877
+* group[=].element[+].code = #reckZUb98ZlY119cP
 * group[=].element[=].display = "Внутрисосудистый"
 * group[=].element[=].target[+].code = #445755006
 * group[=].element[=].target[=].display = "Intravascular route"
 * group[=].element[=].target[=].relationship = #equivalent
-* group[=].element[+].code = #3878
+* group[=].element[+].code = #rec4ZIM1r5OKJVaf0
 * group[=].element[=].display = "Интравагинально"
 * group[=].element[=].target[+].code = #16857009
 * group[=].element[=].target[=].display = "Vaginal route"
 * group[=].element[=].target[=].relationship = #equivalent
-* group[=].element[+].code = #3879
+* group[=].element[+].code = #recpMKOzSjG5I8CWs
 * group[=].element[=].display = "Эпидуральный"
 * group[=].element[=].target[+].code = #404820008
 * group[=].element[=].target[=].display = "Epidural route"
 * group[=].element[=].target[=].relationship = #equivalent
-* group[=].element[+].code = #3880
+* group[=].element[+].code = #recL13tZmyxLIpfaY
 * group[=].element[=].display = "Спинальная анестезия"
 * group[=].element[=].target[+].code = #72607000
 * group[=].element[=].target[=].display = "Intrathecal route"
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "Spinal anaesthesia is given into the intrathecal space."
-* group[=].element[+].code = #3881
+* group[=].element[+].code = #recVGcLDGihE5Anaj
 * group[=].element[=].display = "Эндотрахеально"
 * group[=].element[=].target[+].code = #404818005
 * group[=].element[=].target[=].display = "Intratracheal route"
 * group[=].element[=].target[=].relationship = #equivalent
-* group[=].element[+].code = #3882
+* group[=].element[+].code = #recQughR9BPwraddo
 * group[=].element[=].display = "Внутрь простаты"
 * group[=].element[=].target[+].code = #419810008
 * group[=].element[=].target[=].display = "Intraprostatic route"
 * group[=].element[=].target[=].relationship = #equivalent
-* group[=].element[+].code = #3883
+* group[=].element[+].code = #recFhq8ll3kkuoDtP
 * group[=].element[=].display = "Трансдермальный"
 * group[=].element[=].target[+].code = #45890007
 * group[=].element[=].target[=].display = "Transdermal route"
 * group[=].element[=].target[=].relationship = #equivalent
-* group[=].element[+].code = #3884
+* group[=].element[+].code = #reccf6vtsejqOHU5B
 * group[=].element[=].display = "Сублингвальный"
 * group[=].element[=].target[+].code = #37839007
 * group[=].element[=].target[=].display = "Sublingual route"
 * group[=].element[=].target[=].relationship = #equivalent
-* group[=].element[+].code = #3885
+* group[=].element[+].code = #recesAcIpKjVynQPL
 * group[=].element[=].display = "Инфильтрация"
 * group[=].element[=].target[+].code = #718329006
 * group[=].element[=].target[=].display = "Infiltration route"
 * group[=].element[=].target[=].relationship = #equivalent
-* group[=].element[+].code = #3886
+* group[=].element[+].code = #recFmahNnJHAe8GHt
 * group[=].element[=].display = "Интравитреальный"
 * group[=].element[=].target[+].code = #418401004
 * group[=].element[=].target[=].display = "Intravitreal route"
 * group[=].element[=].target[=].relationship = #equivalent
-* group[=].element[+].code = #3887
+* group[=].element[+].code = #reclF1W1TNvIAlAAT
 * group[=].element[=].display = "Ввдение в пазухи"
 * group[=].element[=].target[+].code = #419231003
 * group[=].element[=].target[=].display = "Intrasinal route"
 * group[=].element[=].target[=].relationship = #equivalent
-* group[=].element[+].code = #3888
+* group[=].element[+].code = #recYRGKTamchcluGl
 * group[=].element[=].display = "Через трахею"
 * group[=].element[=].target[+].code = #404818005
 * group[=].element[=].target[=].display = "Intratracheal route"
 * group[=].element[=].target[=].relationship = #equivalent
-* group[=].element[+].code = #3889
+* group[=].element[+].code = #recFgiKsZy2DreAix
 * group[=].element[=].display = "Подъязычный"
 * group[=].element[=].target[+].code = #37839007
 * group[=].element[=].target[=].display = "Sublingual route"
 * group[=].element[=].target[=].relationship = #equivalent
-* group[=].element[+].code = #3890
+* group[=].element[+].code = #rec9gS9wLFRjETHzZ
 * group[=].element[=].display = "Интрацервикальный"
 * group[=].element[=].target[+].code = #372462000
 * group[=].element[=].target[=].display = "Intracervical route"
 * group[=].element[=].target[=].relationship = #equivalent
-* group[=].element[+].code = #3891
+* group[=].element[+].code = #recJ4du5XIospwg52
 * group[=].element[=].display = "Ретробульбарный"
 * group[=].element[=].target[+].code = #418321004
 * group[=].element[=].target[=].display = "Retrobulbar route"
 * group[=].element[=].target[=].relationship = #equivalent
-* group[=].element[+].code = #3892
+* group[=].element[+].code = #recyP7zZjT3Fz1jlZ
 * group[=].element[=].display = "Суборахноидальное"
 * group[=].element[=].target[+].code = #72607000
 * group[=].element[=].target[=].display = "Intrathecal route"
 * group[=].element[=].target[=].relationship = #equivalent
 * group[=].element[=].target[=].comment = "The subarachnoid space is the intrathecal space."
-* group[=].element[+].code = #3893
+* group[=].element[+].code = #recwGueshFmn2P7xR
 * group[=].element[=].display = "Глазные и ушные"
 * group[=].element[=].target[+].code = #372472002
 * group[=].element[=].target[=].display = "Ocular route"
@@ -278,87 +278,92 @@ Description: "Maps the DMED route to `dosageInstruction.route`: SNOMED CT routes
 * group[=].element[=].target[=].display = "Otic route"
 * group[=].element[=].target[=].relationship = #source-is-broader-than-target
 * group[=].element[=].target[=].comment = "For the ear."
-* group[=].element[+].code = #3894
+* group[=].element[+].code = #recXSzPBWxiIZqCKe
 * group[=].element[=].display = "Глазные"
 * group[=].element[=].target[+].code = #372472002
 * group[=].element[=].target[=].display = "Ocular route"
 * group[=].element[=].target[=].relationship = #equivalent
-* group[=].element[+].code = #3895
+* group[=].element[+].code = #recr1bgvzwum0peWb
 * group[=].element[=].display = "Парабульбарное"
 * group[=].element[=].target[+].code = #372472002
 * group[=].element[=].target[=].display = "Ocular route"
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "Parabulbar injection is given around the eyeball; SNOMED CT has no parabulbar route."
-* group[=].element[+].code = #3896
+* group[=].element[+].code = #reczuiTVjSzgPEJAw
 * group[=].element[=].display = "Ингаляционное"
 * group[=].element[=].target[+].code = #447694001
 * group[=].element[=].target[=].display = "Respiratory tract route"
 * group[=].element[=].target[=].relationship = #equivalent
-* group[=].element[+].code = #3899
+* group[=].element[+].code = #recirBfrs1XZnypOI
 * group[=].element[=].display = "Под язычное"
 * group[=].element[=].target[+].code = #37839007
 * group[=].element[=].target[=].display = "Sublingual route"
 * group[=].element[=].target[=].relationship = #equivalent
-* group[=].element[+].code = #3900
+* group[=].element[+].code = #rec7kJcI4QYMDgR5d
 * group[=].element[=].display = "Интратекальный"
 * group[=].element[=].target[+].code = #72607000
 * group[=].element[=].target[=].display = "Intrathecal route"
 * group[=].element[=].target[=].relationship = #equivalent
-* group[=].element[+].code = #3901
+* group[=].element[+].code = #recW1kiG0QShEgreu
 * group[=].element[=].display = "Интратрахеально"
 * group[=].element[=].target[+].code = #404818005
 * group[=].element[=].target[=].display = "Intratracheal route"
 * group[=].element[=].target[=].relationship = #equivalent
-* group[=].element[+].code = #3902
+* group[=].element[+].code = #rec6ohznrctGXD1xF
 * group[=].element[=].display = "Внутрь"
 * group[=].element[=].target[+].code = #26643006
 * group[=].element[=].target[=].display = "Oral route"
 * group[=].element[=].target[=].relationship = #equivalent
-* group[=].element[+].code = #3903
+* group[=].element[+].code = #recGQACihoahwit9Y
 * group[=].element[=].display = "Ректальное"
 * group[=].element[=].target[+].code = #37161004
 * group[=].element[=].target[=].display = "Rectal route"
 * group[=].element[=].target[=].relationship = #equivalent
-* group[=].element[+].code = #3904
+* group[=].element[+].code = #recPSUm2onPwKscJ6
 * group[=].element[=].display = "Внутриглазное"
 * group[=].element[=].target[+].code = #372468001
 * group[=].element[=].target[=].display = "Intraocular route"
 * group[=].element[=].target[=].relationship = #equivalent
-* group[=].element[+].code = #3905
+* group[=].element[+].code = #recqAxqg8eMcniANV
 * group[=].element[=].display = "Интравитральное"
 * group[=].element[=].target[+].code = #418401004
 * group[=].element[=].target[=].display = "Intravitreal route"
 * group[=].element[=].target[=].relationship = #equivalent
 * group[=].element[=].target[=].comment = "DMED spelling variant of intravitreal."
-* group[=].element[+].code = #3869
+* group[=].element[+].code = #recUmmmoMcLWZLn16
+* group[=].element[=].display = "Внутривенное введение"
+* group[=].element[=].target[+].code = #47625008
+* group[=].element[=].target[=].display = "Intravenous route"
+* group[=].element[=].target[=].relationship = #equivalent
+* group[=].element[+].code = #rec9Mm8BlvCIpnxww
 * group[=].element[=].display = "Инстилляция"
 * group[=].element[=].noMap = true
-* group[=].element[+].code = #3874
+* group[=].element[+].code = #rec7u5OEU897k0Fla
 * group[=].element[=].display = "Внутриполостное"
 * group[=].element[=].noMap = true
-* group[=].element[+].code = #3876
+* group[=].element[+].code = #recXOYVXtAuEtUNj1
 * group[=].element[=].display = "Для регионарной и инфильтрационной анестезии"
 * group[=].element[=].noMap = true
-* group[=].element[+].code = #3897
+* group[=].element[+].code = #receqfbLX3WWMi12A
 * group[=].element[=].display = "Капельно"
 * group[=].element[=].noMap = true
-* group[=].element[+].code = #3898
+* group[=].element[+].code = #recQjgGdcxTNd5hGP
 * group[=].element[=].display = "Регионарная анестезия"
 * group[=].element[=].noMap = true
-* group[+].source = Canonical(DMEDPrescriptionRouteCS)
+* group[+].source = Canonical(DMEDPrescriptionRouteAirtableCS)
 * group[=].target = $route-codes-cs
-* group[=].element[+].code = #3865
+* group[=].element[+].code = #reclbeicW3rQifjfe
 * group[=].element[=].display = "Инъекционно"
 * group[=].element[=].target[+].code = #pharm-0001-0052
 * group[=].element[=].target[=].display = "Parenteral"
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "Every injection is parenteral administration; the injection site is not given."
-* group[=].element[+].code = #3875
+* group[=].element[+].code = #recCZs7cVK9YP1XGV
 * group[=].element[=].display = "Парентеральный"
 * group[=].element[=].target[+].code = #pharm-0001-0052
 * group[=].element[=].target[=].display = "Parenteral"
 * group[=].element[=].target[=].relationship = #equivalent
-* group[=].element[+].code = #3906
+* group[=].element[+].code = #rec6J52KlaE6w1ZcU
 * group[=].element[=].display = "Парентеральное введение"
 * group[=].element[=].target[+].code = #pharm-0001-0052
 * group[=].element[=].target[=].display = "Parenteral"

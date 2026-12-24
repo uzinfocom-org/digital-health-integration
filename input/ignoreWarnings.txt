@@ -124,18 +124,9 @@ The Target Code System http://hl7.org/fhir/sid/icd-10 is not fully defined and p
 # reads as a claim about a source hierarchy that these code systems do not have. Listed by exact message so
 # that other ConceptMaps still report it; regenerate this list when these maps change.
 The code 10495 is mapped to 004007 as 'equivalent', and 21104 is mapped to 004007 as 'source-is-narrower-than-target', which means that 10495 should subsume 21104, but it does not
-The code 11 is mapped to TAB121 as 'equivalent', and 10 is mapped to TAB121 as 'source-is-narrower-than-target', which means that 11 should subsume 10, but it does not
-The code 11 is mapped to TAB121 as 'equivalent', and 13 is mapped to TAB121 as 'source-is-narrower-than-target', which means that 11 should subsume 13, but it does not
-The code 11 is mapped to TAB121 as 'equivalent', and 3922 is mapped to TAB121 as 'source-is-narrower-than-target', which means that 11 should subsume 3922, but it does not
-The code 11 is mapped to TAB121 as 'equivalent', and 3934 is mapped to TAB121 as 'source-is-narrower-than-target', which means that 11 should subsume 3934, but it does not
-The code 11 is mapped to TAB121 as 'equivalent', and 3989 is mapped to TAB121 as 'source-is-narrower-than-target', which means that 11 should subsume 3989, but it does not
-The code 11 is mapped to TAB121 as 'equivalent', and 4013 is mapped to TAB121 as 'source-is-narrower-than-target', which means that 11 should subsume 4013, but it does not
-The code 11 is mapped to TAB121 as 'equivalent', and 4154 is mapped to TAB121 as 'source-is-narrower-than-target', which means that 11 should subsume 4154, but it does not
-The code 11 is mapped to TAB121 as 'equivalent', and 9 is mapped to TAB121 as 'source-is-narrower-than-target', which means that 11 should subsume 9, but it does not
 The code 11007 is mapped to 006164 as 'equivalent', and 10308 is mapped to 006164 as 'source-is-narrower-than-target', which means that 11007 should subsume 10308, but it does not
 The code 11022 is mapped to 005268 as 'equivalent', and 22064 is mapped to 005268 as 'source-is-narrower-than-target', which means that 11022 should subsume 22064, but it does not
 The code 11713 is mapped to 001771 as 'equivalent', and 11317 is mapped to 001771 as 'source-is-narrower-than-target', which means that 11713 should subsume 11317, but it does not
-The code 1197 is mapped to CAP109 as 'equivalent', and 3982 is mapped to CAP109 as 'source-is-narrower-than-target', which means that 1197 should subsume 3982, but it does not
 The code 1220 is mapped to TAB113 as 'equivalent', and 1243 is mapped to TAB113 as 'source-is-narrower-than-target', which means that 1220 should subsume 1243, but it does not
 The code 1220 is mapped to TAB113 as 'equivalent', and 2306 is mapped to TAB113 as 'source-is-narrower-than-target', which means that 1220 should subsume 2306, but it does not
 The code 1220 is mapped to TAB113 as 'equivalent', and 3445 is mapped to TAB113 as 'source-is-narrower-than-target', which means that 1220 should subsume 3445, but it does not
@@ -248,7 +239,6 @@ The code 1317 is mapped to DRO111 as 'equivalent', and 2446 is mapped to DRO111 
 The code 1319 is mapped to SPR102 as 'equivalent', and 2163 is mapped to SPR102 as 'source-is-narrower-than-target', which means that 1319 should subsume 2163, but it does not
 The code 1319 is mapped to SPR102 as 'equivalent', and 2317 is mapped to SPR102 as 'source-is-narrower-than-target', which means that 1319 should subsume 2317, but it does not
 The code 1319 is mapped to SPR102 as 'equivalent', and 2381 is mapped to SPR102 as 'source-is-narrower-than-target', which means that 1319 should subsume 2381, but it does not
-The code 132 is mapped to SOL110 as 'equivalent', and 4031 is mapped to SOL110 as 'source-is-narrower-than-target', which means that 132 should subsume 4031, but it does not
 The code 1321 is mapped to SPR104 as 'equivalent', and 1318 is mapped to SPR104 as 'source-is-narrower-than-target', which means that 1321 should subsume 1318, but it does not
 The code 1321 is mapped to SPR104 as 'equivalent', and 1322 is mapped to SPR104 as 'source-is-narrower-than-target', which means that 1321 should subsume 1322, but it does not
 The code 1321 is mapped to SPR104 as 'equivalent', and 2305 is mapped to SPR104 as 'source-is-narrower-than-target', which means that 1321 should subsume 2305, but it does not
@@ -340,7 +330,6 @@ The code 1378 is mapped to GEL103 as 'equivalent', and 2860 is mapped to GEL103 
 The code 1382 is mapped to GEL108 as 'equivalent', and 2120 is mapped to GEL108 as 'source-is-narrower-than-target', which means that 1382 should subsume 2120, but it does not
 The code 1385 is mapped to GEL116 as 'equivalent', and 2800 is mapped to GEL116 as 'source-is-narrower-than-target', which means that 1385 should subsume 2800, but it does not
 The code 1392 is mapped to OIN103 as 'equivalent', and 1398 is mapped to OIN103 as 'source-is-narrower-than-target', which means that 1392 should subsume 1398, but it does not
-The code 140 is mapped to SUP103 as 'equivalent', and 4020 is mapped to SUP103 as 'source-is-narrower-than-target', which means that 140 should subsume 4020, but it does not
 The code 1401 is mapped to SUP103 as 'equivalent', and 2309 is mapped to SUP103 as 'source-is-narrower-than-target', which means that 1401 should subsume 2309, but it does not
 The code 1401 is mapped to SUP103 as 'equivalent', and 4600 is mapped to SUP103 as 'source-is-narrower-than-target', which means that 1401 should subsume 4600, but it does not
 The code 1403 is mapped to LIE101 as 'equivalent', and 2801 is mapped to LIE101 as 'source-is-narrower-than-target', which means that 1403 should subsume 2801, but it does not
@@ -401,25 +390,6 @@ The code 1519 is mapped to SPR101 as 'equivalent', and 1326 is mapped to SPR101 
 The code 1519 is mapped to SPR101 as 'equivalent', and 2257 is mapped to SPR101 as 'source-is-narrower-than-target', which means that 1519 should subsume 2257, but it does not
 The code 1519 is mapped to SPR101 as 'equivalent', and 2413 is mapped to SPR101 as 'source-is-narrower-than-target', which means that 1519 should subsume 2413, but it does not
 The code 1519 is mapped to SPR101 as 'equivalent', and 4940 is mapped to SPR101 as 'source-is-narrower-than-target', which means that 1519 should subsume 4940, but it does not
-The code 16 is mapped to SOL101 as 'equivalent', and 3880 is mapped to SOL101 as 'source-is-narrower-than-target', which means that 16 should subsume 3880, but it does not
-The code 16 is mapped to SOL101 as 'equivalent', and 3896 is mapped to SOL101 as 'source-is-narrower-than-target', which means that 16 should subsume 3896, but it does not
-The code 16 is mapped to SOL101 as 'equivalent', and 3907 is mapped to SOL101 as 'source-is-narrower-than-target', which means that 16 should subsume 3907, but it does not
-The code 16 is mapped to SOL101 as 'equivalent', and 3924 is mapped to SOL101 as 'source-is-narrower-than-target', which means that 16 should subsume 3924, but it does not
-The code 16 is mapped to SOL101 as 'equivalent', and 3930 is mapped to SOL101 as 'source-is-narrower-than-target', which means that 16 should subsume 3930, but it does not
-The code 16 is mapped to SOL101 as 'equivalent', and 3939 is mapped to SOL101 as 'source-is-narrower-than-target', which means that 16 should subsume 3939, but it does not
-The code 16 is mapped to SOL101 as 'equivalent', and 3949 is mapped to SOL101 as 'source-is-narrower-than-target', which means that 16 should subsume 3949, but it does not
-The code 16 is mapped to SOL101 as 'equivalent', and 3997 is mapped to SOL101 as 'source-is-narrower-than-target', which means that 16 should subsume 3997, but it does not
-The code 16 is mapped to SOL101 as 'equivalent', and 4036 is mapped to SOL101 as 'source-is-narrower-than-target', which means that 16 should subsume 4036, but it does not
-The code 16 is mapped to SOL101 as 'equivalent', and 4057 is mapped to SOL101 as 'source-is-narrower-than-target', which means that 16 should subsume 4057, but it does not
-The code 16 is mapped to SOL101 as 'equivalent', and 4075 is mapped to SOL101 as 'source-is-narrower-than-target', which means that 16 should subsume 4075, but it does not
-The code 16 is mapped to SOL101 as 'equivalent', and 4080 is mapped to SOL101 as 'source-is-narrower-than-target', which means that 16 should subsume 4080, but it does not
-The code 16 is mapped to SOL101 as 'equivalent', and 4082 is mapped to SOL101 as 'source-is-narrower-than-target', which means that 16 should subsume 4082, but it does not
-The code 16 is mapped to SOL101 as 'equivalent', and 4095 is mapped to SOL101 as 'source-is-narrower-than-target', which means that 16 should subsume 4095, but it does not
-The code 16 is mapped to SOL101 as 'equivalent', and 4096 is mapped to SOL101 as 'source-is-narrower-than-target', which means that 16 should subsume 4096, but it does not
-The code 16 is mapped to SOL101 as 'equivalent', and 4102 is mapped to SOL101 as 'source-is-narrower-than-target', which means that 16 should subsume 4102, but it does not
-The code 16 is mapped to SOL101 as 'equivalent', and 4104 is mapped to SOL101 as 'source-is-narrower-than-target', which means that 16 should subsume 4104, but it does not
-The code 16 is mapped to SOL101 as 'equivalent', and 4113 is mapped to SOL101 as 'source-is-narrower-than-target', which means that 16 should subsume 4113, but it does not
-The code 16 is mapped to SOL101 as 'equivalent', and 4147 is mapped to SOL101 as 'source-is-narrower-than-target', which means that 16 should subsume 4147, but it does not
 The code 1620 is mapped to LIQ101 as 'equivalent', and 1363 is mapped to LIQ101 as 'source-is-narrower-than-target', which means that 1620 should subsume 1363, but it does not
 The code 1620 is mapped to LIQ101 as 'equivalent', and 2161 is mapped to LIQ101 as 'source-is-narrower-than-target', which means that 1620 should subsume 2161, but it does not
 The code 1620 is mapped to LIQ101 as 'equivalent', and 2162 is mapped to LIQ101 as 'source-is-narrower-than-target', which means that 1620 should subsume 2162, but it does not
@@ -537,10 +507,6 @@ The code 17981 is mapped to 008453 as 'equivalent', and 13409 is mapped to 00845
 The code 18014 is mapped to 008666 as 'equivalent', and 53425 is mapped to 008666 as 'source-is-narrower-than-target', which means that 18014 should subsume 53425, but it does not
 The code 18030 is mapped to 008683 as 'equivalent', and 12589 is mapped to 008683 as 'source-is-narrower-than-target', which means that 18030 should subsume 12589, but it does not
 The code 18053 is mapped to 008705 as 'equivalent', and 15160 is mapped to 008705 as 'source-is-narrower-than-target', which means that 18053 should subsume 15160, but it does not
-The code 181 is mapped to SUS101 as 'equivalent', and 3886 is mapped to SUS101 as 'source-is-narrower-than-target', which means that 181 should subsume 3886, but it does not
-The code 181 is mapped to SUS101 as 'equivalent', and 3969 is mapped to SUS101 as 'source-is-narrower-than-target', which means that 181 should subsume 3969, but it does not
-The code 181 is mapped to SUS101 as 'equivalent', and 4034 is mapped to SUS101 as 'source-is-narrower-than-target', which means that 181 should subsume 4034, but it does not
-The code 181 is mapped to SUS101 as 'equivalent', and 4107 is mapped to SUS101 as 'source-is-narrower-than-target', which means that 181 should subsume 4107, but it does not
 The code 18103 is mapped to 008770 as 'equivalent', and 12258 is mapped to 008770 as 'source-is-narrower-than-target', which means that 18103 should subsume 12258, but it does not
 The code 18103 is mapped to 008770 as 'equivalent', and 54012 is mapped to 008770 as 'source-is-narrower-than-target', which means that 18103 should subsume 54012, but it does not
 The code 18103 is mapped to 008770 as 'equivalent', and 56996 is mapped to 008770 as 'source-is-narrower-than-target', which means that 18103 should subsume 56996, but it does not
@@ -552,7 +518,6 @@ The code 18136 is mapped to 003230 as 'equivalent', and 14301 is mapped to 00323
 The code 18136 is mapped to 003230 as 'equivalent', and 40903 is mapped to 003230 as 'source-is-narrower-than-target', which means that 18136 should subsume 40903, but it does not
 The code 18162 is mapped to 003266 as 'equivalent', and 10191 is mapped to 003266 as 'source-is-narrower-than-target', which means that 18162 should subsume 10191, but it does not
 The code 18162 is mapped to 003266 as 'equivalent', and 12690 is mapped to 003266 as 'source-is-narrower-than-target', which means that 18162 should subsume 12690, but it does not
-The code 182 is mapped to SOL106 as 'equivalent', and 4069 is mapped to SOL106 as 'source-is-narrower-than-target', which means that 182 should subsume 4069, but it does not
 The code 18213 is mapped to 002334 as 'equivalent', and 11151 is mapped to 002334 as 'source-is-narrower-than-target', which means that 18213 should subsume 11151, but it does not
 The code 18213 is mapped to 002334 as 'equivalent', and 13021 is mapped to 002334 as 'source-is-narrower-than-target', which means that 18213 should subsume 13021, but it does not
 The code 18213 is mapped to 002334 as 'equivalent', and 43924 is mapped to 002334 as 'source-is-narrower-than-target', which means that 18213 should subsume 43924, but it does not
@@ -610,10 +575,6 @@ The code 19126 is mapped to 008985 as 'equivalent', and 13026 is mapped to 00898
 The code 19126 is mapped to 008985 as 'equivalent', and 19127 is mapped to 008985 as 'source-is-narrower-than-target', which means that 19126 should subsume 19127, but it does not
 The code 19199 is mapped to 009078 as 'equivalent', and 15380 is mapped to 009078 as 'source-is-narrower-than-target', which means that 19199 should subsume 15380, but it does not
 The code 19199 is mapped to 009078 as 'equivalent', and 48417 is mapped to 009078 as 'source-is-narrower-than-target', which means that 19199 should subsume 48417, but it does not
-The code 192 is mapped to SOL127 as 'equivalent', and 3894 is mapped to SOL127 as 'source-is-narrower-than-target', which means that 192 should subsume 3894, but it does not
-The code 192 is mapped to SOL127 as 'equivalent', and 4106 is mapped to SOL127 as 'source-is-narrower-than-target', which means that 192 should subsume 4106, but it does not
-The code 192 is mapped to SOL127 as 'equivalent', and 4135 is mapped to SOL127 as 'source-is-narrower-than-target', which means that 192 should subsume 4135, but it does not
-The code 192 is mapped to SOL127 as 'equivalent', and 4146 is mapped to SOL127 as 'source-is-narrower-than-target', which means that 192 should subsume 4146, but it does not
 The code 1920 is mapped to LYO205 as 'equivalent', and 4041 is mapped to LYO205 as 'source-is-narrower-than-target', which means that 1920 should subsume 4041, but it does not
 The code 19203 is mapped to 009082 as 'equivalent', and 13108 is mapped to 009082 as 'source-is-narrower-than-target', which means that 19203 should subsume 13108, but it does not
 The code 19256 is mapped to 009147 as 'equivalent', and 13366 is mapped to 009147 as 'source-is-narrower-than-target', which means that 19256 should subsume 13366, but it does not
@@ -683,11 +644,8 @@ The code 19892 is mapped to 008286 as 'equivalent', and 53783 is mapped to 00828
 The code 19892 is mapped to 008286 as 'equivalent', and 53900 is mapped to 008286 as 'source-is-narrower-than-target', which means that 19892 should subsume 53900, but it does not
 The code 19892 is mapped to 008286 as 'equivalent', and 53985 is mapped to 008286 as 'source-is-narrower-than-target', which means that 19892 should subsume 53985, but it does not
 The code 19892 is mapped to 008286 as 'equivalent', and 54757 is mapped to 008286 as 'source-is-narrower-than-target', which means that 19892 should subsume 54757, but it does not
-The code 1997 is mapped to POW177 as 'equivalent', and 4143 is mapped to POW177 as 'source-is-narrower-than-target', which means that 1997 should subsume 4143, but it does not
 The code 19982 is mapped to 001534 as 'equivalent', and 12016 is mapped to 001534 as 'source-is-narrower-than-target', which means that 19982 should subsume 12016, but it does not
 The code 19997 is mapped to 001581 as 'equivalent', and 14969 is mapped to 001581 as 'source-is-narrower-than-target', which means that 19997 should subsume 14969, but it does not
-The code 2 is mapped to AER102 as 'equivalent', and 1 is mapped to AER102 as 'source-is-broader-than-target', which means that 1 should subsume 2, but it does not
-The code 2 is mapped to AER102 as 'equivalent', and 4028 is mapped to AER102 as 'source-is-narrower-than-target', which means that 2 should subsume 4028, but it does not
 The code 20009 is mapped to 001588 as 'equivalent', and 54164 is mapped to 001588 as 'source-is-narrower-than-target', which means that 20009 should subsume 54164, but it does not
 The code 20019 is mapped to 001642 as 'equivalent', and 15245 is mapped to 001642 as 'source-is-narrower-than-target', which means that 20019 should subsume 15245, but it does not
 The code 20025 is mapped to 001644 as 'equivalent', and 40355 is mapped to 001644 as 'source-is-narrower-than-target', which means that 20025 should subsume 40355, but it does not
@@ -733,9 +691,6 @@ The code 20554 is mapped to 003225 as 'equivalent', and 44281 is mapped to 00322
 The code 20554 is mapped to 003225 as 'equivalent', and 44556 is mapped to 003225 as 'source-is-narrower-than-target', which means that 20554 should subsume 44556, but it does not
 The code 20555 is mapped to 003227 as 'equivalent', and 14613 is mapped to 003227 as 'source-is-narrower-than-target', which means that 20555 should subsume 14613, but it does not
 The code 20568 is mapped to 003536 as 'equivalent', and 11547 is mapped to 003536 as 'source-is-narrower-than-target', which means that 20568 should subsume 11547, but it does not
-The code 2061 is mapped to SUP101 as 'equivalent', and 3992 is mapped to SUP101 as 'source-is-narrower-than-target', which means that 2061 should subsume 3992, but it does not
-The code 2061 is mapped to SUP101 as 'equivalent', and 4008 is mapped to SUP101 as 'source-is-narrower-than-target', which means that 2061 should subsume 4008, but it does not
-The code 2061 is mapped to SUP101 as 'equivalent', and 4023 is mapped to SUP101 as 'source-is-narrower-than-target', which means that 2061 should subsume 4023, but it does not
 The code 2063 is mapped to POW105 as 'equivalent', and 3662 is mapped to POW105 as 'source-is-narrower-than-target', which means that 2063 should subsume 3662, but it does not
 The code 20650 is mapped to 003705 as 'equivalent', and 14071 is mapped to 003705 as 'source-is-narrower-than-target', which means that 20650 should subsume 14071, but it does not
 The code 20650 is mapped to 003705 as 'equivalent', and 14970 is mapped to 003705 as 'source-is-narrower-than-target', which means that 20650 should subsume 14970, but it does not
@@ -903,7 +858,6 @@ The code 23676 is mapped to 006863 as 'equivalent', and 10447 is mapped to 00686
 The code 2373 is mapped to LOZ101 as 'equivalent', and 2721 is mapped to LOZ101 as 'source-is-narrower-than-target', which means that 2373 should subsume 2721, but it does not
 The code 2374 is mapped to IMP101 as 'equivalent', and 5521 is mapped to IMP101 as 'source-is-narrower-than-target', which means that 2374 should subsume 5521, but it does not
 The code 23758 is mapped to 006965 as 'equivalent', and 13368 is mapped to 006965 as 'source-is-narrower-than-target', which means that 23758 should subsume 13368, but it does not
-The code 238 is mapped to CAP105 as 'equivalent', and 4158 is mapped to CAP105 as 'source-is-narrower-than-target', which means that 238 should subsume 4158, but it does not
 The code 23803 is mapped to 006912 as 'equivalent', and 11383 is mapped to 006912 as 'source-is-narrower-than-target', which means that 23803 should subsume 11383, but it does not
 The code 23888 is mapped to 007114 as 'equivalent', and 46287 is mapped to 007114 as 'source-is-narrower-than-target', which means that 23888 should subsume 46287, but it does not
 The code 23907 is mapped to 007134 as 'equivalent', and 11207 is mapped to 007134 as 'source-is-narrower-than-target', which means that 23907 should subsume 11207, but it does not
@@ -916,9 +870,6 @@ The code 23965 is mapped to 007182 as 'equivalent', and 13299 is mapped to 00718
 The code 23982 is mapped to 007226 as 'equivalent', and 13483 is mapped to 007226 as 'source-is-narrower-than-target', which means that 23982 should subsume 13483, but it does not
 The code 23982 is mapped to 007226 as 'equivalent', and 24643 is mapped to 007226 as 'source-is-narrower-than-target', which means that 23982 should subsume 24643, but it does not
 The code 23982 is mapped to 007226 as 'equivalent', and 24922 is mapped to 007226 as 'source-is-narrower-than-target', which means that 23982 should subsume 24922, but it does not
-The code 240 is mapped to DRO102 as 'equivalent', and 3887 is mapped to DRO102 as 'source-is-narrower-than-target', which means that 240 should subsume 3887, but it does not
-The code 240 is mapped to DRO102 as 'equivalent', and 3945 is mapped to DRO102 as 'source-is-narrower-than-target', which means that 240 should subsume 3945, but it does not
-The code 240 is mapped to DRO102 as 'equivalent', and 4081 is mapped to DRO102 as 'source-is-narrower-than-target', which means that 240 should subsume 4081, but it does not
 The code 24002 is mapped to 007585 as 'equivalent', and 24825 is mapped to 007585 as 'source-is-narrower-than-target', which means that 24002 should subsume 24825, but it does not
 The code 24104 is mapped to 007324 as 'equivalent', and 10414 is mapped to 007324 as 'source-is-narrower-than-target', which means that 24104 should subsume 10414, but it does not
 The code 24132 is mapped to 007373 as 'equivalent', and 15383 is mapped to 007373 as 'source-is-narrower-than-target', which means that 24132 should subsume 15383, but it does not
@@ -945,121 +896,170 @@ The code 24846 is mapped to 005249 as 'equivalent', and 56777 is mapped to 00524
 The code 24933 is mapped to 004487 as 'equivalent', and 10575 is mapped to 004487 as 'source-is-narrower-than-target', which means that 24933 should subsume 10575, but it does not
 The code 24933 is mapped to 004487 as 'equivalent', and 11321 is mapped to 004487 as 'source-is-narrower-than-target', which means that 24933 should subsume 11321, but it does not
 The code 24934 is mapped to 003500 as 'equivalent', and 12040 is mapped to 003500 as 'source-is-narrower-than-target', which means that 24934 should subsume 12040, but it does not
-The code 274 is mapped to LYO222 as 'equivalent', and 3889 is mapped to LYO222 as 'source-is-narrower-than-target', which means that 274 should subsume 3889, but it does not
-The code 274 is mapped to LYO222 as 'equivalent', and 3985 is mapped to LYO222 as 'source-is-narrower-than-target', which means that 274 should subsume 3985, but it does not
-The code 274 is mapped to LYO222 as 'equivalent', and 4059 is mapped to LYO222 as 'source-is-narrower-than-target', which means that 274 should subsume 4059, but it does not
-The code 2742 is mapped to 10547007 as 'equivalent', and 3893 is mapped to 10547007 as 'source-is-broader-than-target', which means that 3893 should subsume 2742, but it does not
-The code 3 is mapped to TAB101 as 'equivalent', and 3888 is mapped to TAB101 as 'source-is-narrower-than-target', which means that 3 should subsume 3888, but it does not
-The code 3 is mapped to TAB101 as 'equivalent', and 3963 is mapped to TAB101 as 'source-is-narrower-than-target', which means that 3 should subsume 3963, but it does not
-The code 3 is mapped to TAB101 as 'equivalent', and 4090 is mapped to TAB101 as 'source-is-narrower-than-target', which means that 3 should subsume 4090, but it does not
-The code 3 is mapped to TAB101 as 'equivalent', and 4099 is mapped to TAB101 as 'source-is-narrower-than-target', which means that 3 should subsume 4099, but it does not
-The code 3 is mapped to TAB101 as 'equivalent', and 4151 is mapped to TAB101 as 'source-is-narrower-than-target', which means that 3 should subsume 4151, but it does not
-The code 3 is mapped to TAB101 as 'equivalent', and 457 is mapped to TAB101 as 'source-is-narrower-than-target', which means that 3 should subsume 457, but it does not
 The code 36943 is mapped to 007472 as 'equivalent', and 10349 is mapped to 007472 as 'source-is-narrower-than-target', which means that 36943 should subsume 10349, but it does not
 The code 37069 is mapped to 006520 as 'equivalent', and 23238 is mapped to 006520 as 'source-is-narrower-than-target', which means that 37069 should subsume 23238, but it does not
 The code 37556 is mapped to 008784 as 'equivalent', and 12393 is mapped to 008784 as 'source-is-narrower-than-target', which means that 37556 should subsume 12393, but it does not
-The code 3875 is mapped to pharm-0001-0052 as 'equivalent', and 3865 is mapped to pharm-0001-0052 as 'source-is-narrower-than-target', which means that 3875 should subsume 3865, but it does not
-The code 3881 is mapped to HRB101 as 'equivalent', and 4066 is mapped to HRB101 as 'source-is-narrower-than-target', which means that 3881 should subsume 4066, but it does not
-The code 3892 is mapped to 72607000 as 'equivalent', and 3880 is mapped to 72607000 as 'source-is-narrower-than-target', which means that 3892 should subsume 3880, but it does not
-The code 3895 is mapped to SPR102 as 'equivalent', and 4093 is mapped to SPR102 as 'source-is-narrower-than-target', which means that 3895 should subsume 4093, but it does not
-The code 3895 is mapped to SPR102 as 'equivalent', and 4119 is mapped to SPR102 as 'source-is-narrower-than-target', which means that 3895 should subsume 4119, but it does not
-The code 3897 is mapped to LOM101 as 'equivalent', and 3908 is mapped to LOM101 as 'source-is-narrower-than-target', which means that 3897 should subsume 3908, but it does not
-The code 3897 is mapped to LOM101 as 'equivalent', and 4021 is mapped to LOM101 as 'source-is-narrower-than-target', which means that 3897 should subsume 4021, but it does not
-The code 3897 is mapped to LOM101 as 'equivalent', and 4068 is mapped to LOM101 as 'source-is-narrower-than-target', which means that 3897 should subsume 4068, but it does not
-The code 3897 is mapped to LOM101 as 'equivalent', and 4094 is mapped to LOM101 as 'source-is-narrower-than-target', which means that 3897 should subsume 4094, but it does not
-The code 3897 is mapped to LOM101 as 'equivalent', and 4123 is mapped to LOM101 as 'source-is-narrower-than-target', which means that 3897 should subsume 4123, but it does not
-The code 3899 is mapped to CON101 as 'equivalent', and 3961 is mapped to CON101 as 'source-is-narrower-than-target', which means that 3899 should subsume 3961, but it does not
-The code 3899 is mapped to CON101 as 'equivalent', and 4009 is mapped to CON101 as 'source-is-narrower-than-target', which means that 3899 should subsume 4009, but it does not
-The code 3904 is mapped to SLT102 as 'equivalent', and 3967 is mapped to SLT102 as 'source-is-narrower-than-target', which means that 3904 should subsume 3967, but it does not
-The code 3904 is mapped to SLT102 as 'equivalent', and 4141 is mapped to SLT102 as 'source-is-narrower-than-target', which means that 3904 should subsume 4141, but it does not
-The code 3910 is mapped to LYO101 as 'equivalent', and 3911 is mapped to LYO101 as 'source-is-narrower-than-target', which means that 3910 should subsume 3911, but it does not
-The code 3910 is mapped to LYO101 as 'equivalent', and 3947 is mapped to LYO101 as 'source-is-narrower-than-target', which means that 3910 should subsume 3947, but it does not
-The code 3910 is mapped to LYO101 as 'equivalent', and 3975 is mapped to LYO101 as 'source-is-narrower-than-target', which means that 3910 should subsume 3975, but it does not
-The code 3910 is mapped to LYO101 as 'equivalent', and 3987 is mapped to LYO101 as 'source-is-narrower-than-target', which means that 3910 should subsume 3987, but it does not
-The code 3910 is mapped to LYO101 as 'equivalent', and 4011 is mapped to LYO101 as 'source-is-narrower-than-target', which means that 3910 should subsume 4011, but it does not
-The code 3910 is mapped to LYO101 as 'equivalent', and 4015 is mapped to LYO101 as 'source-is-narrower-than-target', which means that 3910 should subsume 4015, but it does not
-The code 3910 is mapped to LYO101 as 'equivalent', and 4017 is mapped to LYO101 as 'source-is-narrower-than-target', which means that 3910 should subsume 4017, but it does not
-The code 3910 is mapped to LYO101 as 'equivalent', and 4024 is mapped to LYO101 as 'source-is-narrower-than-target', which means that 3910 should subsume 4024, but it does not
-The code 3910 is mapped to LYO101 as 'equivalent', and 4035 is mapped to LYO101 as 'source-is-narrower-than-target', which means that 3910 should subsume 4035, but it does not
-The code 3910 is mapped to LYO101 as 'equivalent', and 4043 is mapped to LYO101 as 'source-is-narrower-than-target', which means that 3910 should subsume 4043, but it does not
-The code 3910 is mapped to LYO101 as 'equivalent', and 4073 is mapped to LYO101 as 'source-is-narrower-than-target', which means that 3910 should subsume 4073, but it does not
-The code 3910 is mapped to LYO101 as 'equivalent', and 4074 is mapped to LYO101 as 'source-is-narrower-than-target', which means that 3910 should subsume 4074, but it does not
-The code 3910 is mapped to LYO101 as 'equivalent', and 4105 is mapped to LYO101 as 'source-is-narrower-than-target', which means that 3910 should subsume 4105, but it does not
-The code 3917 is mapped to SUS107 as 'equivalent', and 4053 is mapped to SUS107 as 'source-is-narrower-than-target', which means that 3917 should subsume 4053, but it does not
-The code 3917 is mapped to SUS107 as 'equivalent', and 4077 is mapped to SUS107 as 'source-is-narrower-than-target', which means that 3917 should subsume 4077, but it does not
 The code 3920 is mapped to SOL134 as 'equivalent', and 1351 is mapped to SOL134 as 'source-is-narrower-than-target', which means that 3920 should subsume 1351, but it does not
 The code 3920 is mapped to SOL134 as 'equivalent', and 2462 is mapped to SOL134 as 'source-is-narrower-than-target', which means that 3920 should subsume 2462, but it does not
-The code 3938 is mapped to TAB109 as 'equivalent', and 4012 is mapped to TAB109 as 'source-is-narrower-than-target', which means that 3938 should subsume 4012, but it does not
-The code 3953 is mapped to SOL124 as 'equivalent', and 3913 is mapped to SOL124 as 'source-is-narrower-than-target', which means that 3953 should subsume 3913, but it does not
-The code 3953 is mapped to SOL124 as 'equivalent', and 4065 is mapped to SOL124 as 'source-is-narrower-than-target', which means that 3953 should subsume 4065, but it does not
-The code 3966 is mapped to PLA101 as 'equivalent', and 3980 is mapped to PLA101 as 'source-is-narrower-than-target', which means that 3966 should subsume 3980, but it does not
-The code 3995 is mapped to SPR104 as 'equivalent', and 4027 is mapped to SPR104 as 'source-is-narrower-than-target', which means that 3995 should subsume 4027, but it does not
-The code 3995 is mapped to SPR104 as 'equivalent', and 4121 is mapped to SPR104 as 'source-is-narrower-than-target', which means that 3995 should subsume 4121, but it does not
-The code 3995 is mapped to SPR104 as 'equivalent', and 4137 is mapped to SPR104 as 'source-is-narrower-than-target', which means that 3995 should subsume 4137, but it does not
-The code 3995 is mapped to SPR104 as 'equivalent', and 4161 is mapped to SPR104 as 'source-is-narrower-than-target', which means that 3995 should subsume 4161, but it does not
-The code 4 is mapped to 372472002 as 'equivalent', and 3870 is mapped to 372472002 as 'source-is-narrower-than-target', which means that 4 should subsume 3870, but it does not
-The code 4 is mapped to 372472002 as 'equivalent', and 3893 is mapped to 372472002 as 'source-is-broader-than-target', which means that 3893 should subsume 4, but it does not
-The code 4 is mapped to 372472002 as 'equivalent', and 3895 is mapped to 372472002 as 'source-is-narrower-than-target', which means that 4 should subsume 3895, but it does not
-The code 4 is mapped to TAB117 as 'equivalent', and 4046 is mapped to TAB117 as 'source-is-narrower-than-target', which means that 4 should subsume 4046, but it does not
-The code 4025 is mapped to LOZ101 as 'equivalent', and 4156 is mapped to LOZ101 as 'source-is-narrower-than-target', which means that 4025 should subsume 4156, but it does not
-The code 4038 is mapped to LIE101 as 'equivalent', and 3943 is mapped to LIE101 as 'source-is-narrower-than-target', which means that 4038 should subsume 3943, but it does not
-The code 4041 is mapped to SOL134 as 'equivalent', and 4018 is mapped to SOL134 as 'source-is-narrower-than-target', which means that 4041 should subsume 4018, but it does not
-The code 4041 is mapped to SOL134 as 'equivalent', and 4148 is mapped to SOL134 as 'source-is-narrower-than-target', which means that 4041 should subsume 4148, but it does not
-The code 4089 is mapped to SPR106 as 'equivalent', and 3990 is mapped to SPR106 as 'source-is-broader-than-target', which means that 3990 should subsume 4089, but it does not
 The code 40922 is mapped to 009050 as 'equivalent', and 54087 is mapped to 009050 as 'source-is-narrower-than-target', which means that 40922 should subsume 54087, but it does not
-The code 4157 is mapped to GRA153 as 'equivalent', and 4152 is mapped to GRA153 as 'source-is-narrower-than-target', which means that 4157 should subsume 4152, but it does not
-The code 4160 is mapped to OIN105 as 'equivalent', and 4109 is mapped to OIN105 as 'source-is-narrower-than-target', which means that 4160 should subsume 4109, but it does not
 The code 4620 is mapped to PLA101 as 'equivalent', and 3120 is mapped to PLA101 as 'source-is-narrower-than-target', which means that 4620 should subsume 3120, but it does not
 The code 47369 is mapped to 008447 as 'equivalent', and 17975 is mapped to 008447 as 'source-is-narrower-than-target', which means that 47369 should subsume 17975, but it does not
 The code 47369 is mapped to 008447 as 'equivalent', and 57231 is mapped to 008447 as 'source-is-narrower-than-target', which means that 47369 should subsume 57231, but it does not
-The code 50 is mapped to POW165 as 'equivalent', and 530 is mapped to POW165 as 'source-is-narrower-than-target', which means that 50 should subsume 530, but it does not
-The code 501 is mapped to POW101 as 'equivalent', and 1538 is mapped to POW101 as 'source-is-narrower-than-target', which means that 501 should subsume 1538, but it does not
-The code 51 is mapped to SOL123 as 'equivalent', and 1171 is mapped to SOL123 as 'source-is-narrower-than-target', which means that 51 should subsume 1171, but it does not
-The code 51 is mapped to SOL123 as 'equivalent', and 3890 is mapped to SOL123 as 'source-is-narrower-than-target', which means that 51 should subsume 3890, but it does not
-The code 51 is mapped to SOL123 as 'equivalent', and 3893 is mapped to SOL123 as 'source-is-narrower-than-target', which means that 51 should subsume 3893, but it does not
-The code 51 is mapped to SOL123 as 'equivalent', and 3919 is mapped to SOL123 as 'source-is-narrower-than-target', which means that 51 should subsume 3919, but it does not
-The code 51 is mapped to SOL123 as 'equivalent', and 3940 is mapped to SOL123 as 'source-is-narrower-than-target', which means that 51 should subsume 3940, but it does not
-The code 51 is mapped to SOL123 as 'equivalent', and 3959 is mapped to SOL123 as 'source-is-narrower-than-target', which means that 51 should subsume 3959, but it does not
-The code 51 is mapped to SOL123 as 'equivalent', and 3971 is mapped to SOL123 as 'source-is-narrower-than-target', which means that 51 should subsume 3971, but it does not
-The code 51 is mapped to SOL123 as 'equivalent', and 3972 is mapped to SOL123 as 'source-is-broader-than-target', which means that 3972 should subsume 51, but it does not
-The code 51 is mapped to SOL123 as 'equivalent', and 3988 is mapped to SOL123 as 'source-is-narrower-than-target', which means that 51 should subsume 3988, but it does not
-The code 51 is mapped to SOL123 as 'equivalent', and 4006 is mapped to SOL123 as 'source-is-narrower-than-target', which means that 51 should subsume 4006, but it does not
-The code 51 is mapped to SOL123 as 'equivalent', and 4010 is mapped to SOL123 as 'source-is-narrower-than-target', which means that 51 should subsume 4010, but it does not
-The code 51 is mapped to SOL123 as 'equivalent', and 4022 is mapped to SOL123 as 'source-is-narrower-than-target', which means that 51 should subsume 4022, but it does not
-The code 51 is mapped to SOL123 as 'equivalent', and 4030 is mapped to SOL123 as 'source-is-narrower-than-target', which means that 51 should subsume 4030, but it does not
-The code 51 is mapped to SOL123 as 'equivalent', and 4037 is mapped to SOL123 as 'source-is-narrower-than-target', which means that 51 should subsume 4037, but it does not
-The code 51 is mapped to SOL123 as 'equivalent', and 4039 is mapped to SOL123 as 'source-is-narrower-than-target', which means that 51 should subsume 4039, but it does not
-The code 51 is mapped to SOL123 as 'equivalent', and 4072 is mapped to SOL123 as 'source-is-narrower-than-target', which means that 51 should subsume 4072, but it does not
-The code 51 is mapped to SOL123 as 'equivalent', and 4091 is mapped to SOL123 as 'source-is-narrower-than-target', which means that 51 should subsume 4091, but it does not
-The code 6 is mapped to TAB113 as 'equivalent', and 3891 is mapped to TAB113 as 'source-is-narrower-than-target', which means that 6 should subsume 3891, but it does not
-The code 6 is mapped to TAB113 as 'equivalent', and 4086 is mapped to TAB113 as 'source-is-narrower-than-target', which means that 6 should subsume 4086, but it does not
-The code 622 is mapped to SPR105 as 'equivalent', and 3902 is mapped to SPR105 as 'source-is-narrower-than-target', which means that 622 should subsume 3902, but it does not
-The code 622 is mapped to SPR105 as 'equivalent', and 3994 is mapped to SPR105 as 'source-is-narrower-than-target', which means that 622 should subsume 3994, but it does not
-The code 64 is mapped to CAP101 as 'equivalent', and 1243 is mapped to CAP101 as 'source-is-narrower-than-target', which means that 64 should subsume 1243, but it does not
-The code 64 is mapped to CAP101 as 'equivalent', and 1822 is mapped to CAP101 as 'source-is-narrower-than-target', which means that 64 should subsume 1822, but it does not
-The code 64 is mapped to CAP101 as 'equivalent', and 3968 is mapped to CAP101 as 'source-is-narrower-than-target', which means that 64 should subsume 3968, but it does not
-The code 64 is mapped to CAP101 as 'equivalent', and 4138 is mapped to CAP101 as 'source-is-narrower-than-target', which means that 64 should subsume 4138, but it does not
-The code 64 is mapped to CAP101 as 'equivalent', and 4144 is mapped to CAP101 as 'source-is-narrower-than-target', which means that 64 should subsume 4144, but it does not
-The code 64 is mapped to CAP101 as 'equivalent', and 502 is mapped to CAP101 as 'source-is-narrower-than-target', which means that 64 should subsume 502, but it does not
-The code 64 is mapped to CAP101 as 'equivalent', and 777 is mapped to CAP101 as 'source-is-narrower-than-target', which means that 64 should subsume 777, but it does not
-The code 73 is mapped to SOL122 as 'equivalent', and 3900 is mapped to SOL122 as 'source-is-narrower-than-target', which means that 73 should subsume 3900, but it does not
-The code 73 is mapped to SOL122 as 'equivalent', and 3957 is mapped to SOL122 as 'source-is-narrower-than-target', which means that 73 should subsume 3957, but it does not
-The code 73 is mapped to SOL122 as 'equivalent', and 3977 is mapped to SOL122 as 'source-is-narrower-than-target', which means that 73 should subsume 3977, but it does not
-The code 75 is mapped to TAB120 as 'equivalent', and 3916 is mapped to TAB120 as 'source-is-narrower-than-target', which means that 75 should subsume 3916, but it does not
-The code 75 is mapped to TAB120 as 'equivalent', and 3942 is mapped to TAB120 as 'source-is-narrower-than-target', which means that 75 should subsume 3942, but it does not
-The code 76 is mapped to SYR101 as 'equivalent', and 3933 is mapped to SYR101 as 'source-is-narrower-than-target', which means that 76 should subsume 3933, but it does not
-The code 76 is mapped to SYR101 as 'equivalent', and 4060 is mapped to SYR101 as 'source-is-narrower-than-target', which means that 76 should subsume 4060, but it does not
-The code 76 is mapped to SYR101 as 'equivalent', and 4155 is mapped to SYR101 as 'source-is-narrower-than-target', which means that 76 should subsume 4155, but it does not
-The code 781 is mapped to GRA101 as 'equivalent', and 4149 is mapped to GRA101 as 'source-is-narrower-than-target', which means that 781 should subsume 4149, but it does not
-The code 794 is mapped to SPR101 as 'equivalent', and 4051 is mapped to SPR101 as 'source-is-narrower-than-target', which means that 794 should subsume 4051, but it does not
-The code 794 is mapped to SPR101 as 'equivalent', and 4084 is mapped to SPR101 as 'source-is-narrower-than-target', which means that 794 should subsume 4084, but it does not
-The code 906 is mapped to LYO205 as 'equivalent', and 3979 is mapped to LYO205 as 'source-is-narrower-than-target', which means that 906 should subsume 3979, but it does not
-The codes 1 and 3902 are both mapped to 26643006 as 'equivalent', which means that they have the same meaning
+The code rec0O63tYZHs4w9U2 is mapped to AER102 as 'equivalent', and recyX7GDY3BRYAZWc is mapped to AER102 as 'source-is-narrower-than-target', which means that rec0O63tYZHs4w9U2 should subsume recyX7GDY3BRYAZWc, but it does not
+The code rec12Tg3Rq6ik5hWv is mapped to SUP103 as 'equivalent', and recBMvKx5ht8xYXcH is mapped to SUP103 as 'source-is-narrower-than-target', which means that rec12Tg3Rq6ik5hWv should subsume recBMvKx5ht8xYXcH, but it does not
+The code rec1W4752SKZ2VmFh is mapped to CON101 as 'equivalent', and recZnvAKPG5o9Hg0A is mapped to CON101 as 'source-is-narrower-than-target', which means that rec1W4752SKZ2VmFh should subsume recZnvAKPG5o9Hg0A, but it does not
+The code rec1W4752SKZ2VmFh is mapped to CON101 as 'equivalent', and reclCyYBIeDvHHjR6 is mapped to CON101 as 'source-is-narrower-than-target', which means that rec1W4752SKZ2VmFh should subsume reclCyYBIeDvHHjR6, but it does not
+The code rec2TUgQEdg0fLizB is mapped to POW101 as 'equivalent', and recnqDOazjA7vZDqW is mapped to POW101 as 'source-is-narrower-than-target', which means that rec2TUgQEdg0fLizB should subsume recnqDOazjA7vZDqW, but it does not
+The code rec2TUgQEdg0fLizB is mapped to POW101 as 'equivalent', and recpAyxi3S3W50YHK is mapped to POW101 as 'source-is-narrower-than-target', which means that rec2TUgQEdg0fLizB should subsume recpAyxi3S3W50YHK, but it does not
+The code rec2cIomlcgtpJ4pg is mapped to SPR101 as 'equivalent', and recAX2oqHvYoSQ0ED is mapped to SPR101 as 'source-is-narrower-than-target', which means that rec2cIomlcgtpJ4pg should subsume recAX2oqHvYoSQ0ED, but it does not
+The code rec2cIomlcgtpJ4pg is mapped to SPR101 as 'equivalent', and reczy3Z53aXBBLi5O is mapped to SPR101 as 'source-is-narrower-than-target', which means that rec2cIomlcgtpJ4pg should subsume reczy3Z53aXBBLi5O, but it does not
+The code rec30usfGGeIRJLSF is mapped to SPR105 as 'equivalent', and recDUtpwzlmgmhR7X is mapped to SPR105 as 'source-is-narrower-than-target', which means that rec30usfGGeIRJLSF should subsume recDUtpwzlmgmhR7X, but it does not
+The code rec30usfGGeIRJLSF is mapped to SPR105 as 'equivalent', and recH2H9C10T5GBNsX is mapped to SPR105 as 'source-is-narrower-than-target', which means that rec30usfGGeIRJLSF should subsume recH2H9C10T5GBNsX, but it does not
+The code rec30usfGGeIRJLSF is mapped to SPR105 as 'equivalent', and recljAonxa1gU0so1 is mapped to SPR105 as 'source-is-narrower-than-target', which means that rec30usfGGeIRJLSF should subsume recljAonxa1gU0so1, but it does not
+The code rec38Dj1LtnJevYXn is mapped to SLT102 as 'equivalent', and rec87I1shusiDVG8B is mapped to SLT102 as 'source-is-narrower-than-target', which means that rec38Dj1LtnJevYXn should subsume rec87I1shusiDVG8B, but it does not
+The code rec38Dj1LtnJevYXn is mapped to SLT102 as 'equivalent', and recIyfWfX1JXXwPjN is mapped to SLT102 as 'source-is-narrower-than-target', which means that rec38Dj1LtnJevYXn should subsume recIyfWfX1JXXwPjN, but it does not
+The code rec4A722aV0EBE6It is mapped to TAB101 as 'equivalent', and rec3Xy5BHFx1lNNNq is mapped to TAB101 as 'source-is-narrower-than-target', which means that rec4A722aV0EBE6It should subsume rec3Xy5BHFx1lNNNq, but it does not
+The code rec4A722aV0EBE6It is mapped to TAB101 as 'equivalent', and rec8QYQz3UyOh9vVy is mapped to TAB101 as 'source-is-narrower-than-target', which means that rec4A722aV0EBE6It should subsume rec8QYQz3UyOh9vVy, but it does not
+The code rec4A722aV0EBE6It is mapped to TAB101 as 'equivalent', and recLL114oJ17zJGuP is mapped to TAB101 as 'source-is-narrower-than-target', which means that rec4A722aV0EBE6It should subsume recLL114oJ17zJGuP, but it does not
+The code rec4A722aV0EBE6It is mapped to TAB101 as 'equivalent', and recMVvkGpyo4s9tGt is mapped to TAB101 as 'source-is-narrower-than-target', which means that rec4A722aV0EBE6It should subsume recMVvkGpyo4s9tGt, but it does not
+The code rec4A722aV0EBE6It is mapped to TAB101 as 'equivalent', and recRiQvTcU0JwftoM is mapped to TAB101 as 'source-is-narrower-than-target', which means that rec4A722aV0EBE6It should subsume recRiQvTcU0JwftoM, but it does not
+The code rec4A722aV0EBE6It is mapped to TAB101 as 'equivalent', and recdVneSwsbpmkidh is mapped to TAB101 as 'source-is-narrower-than-target', which means that rec4A722aV0EBE6It should subsume recdVneSwsbpmkidh, but it does not
+The code rec5KRuAUULKKYXKg is mapped to HRB101 as 'equivalent', and rec7TNTNOmYV2nmpS is mapped to HRB101 as 'source-is-narrower-than-target', which means that rec5KRuAUULKKYXKg should subsume rec7TNTNOmYV2nmpS, but it does not
+The code rec7gEcHyhhwOzJm0 is mapped to SOL123 as 'equivalent', and rec2IzLmHY0YNwgAl is mapped to SOL123 as 'source-is-narrower-than-target', which means that rec7gEcHyhhwOzJm0 should subsume rec2IzLmHY0YNwgAl, but it does not
+The code rec7gEcHyhhwOzJm0 is mapped to SOL123 as 'equivalent', and rec3hZOg2ev76Thtx is mapped to SOL123 as 'source-is-narrower-than-target', which means that rec7gEcHyhhwOzJm0 should subsume rec3hZOg2ev76Thtx, but it does not
+The code rec7gEcHyhhwOzJm0 is mapped to SOL123 as 'equivalent', and rec3oNjKGRr6WOdbH is mapped to SOL123 as 'source-is-narrower-than-target', which means that rec7gEcHyhhwOzJm0 should subsume rec3oNjKGRr6WOdbH, but it does not
+The code rec7gEcHyhhwOzJm0 is mapped to SOL123 as 'equivalent', and recAJZbJVTvyqVSy6 is mapped to SOL123 as 'source-is-narrower-than-target', which means that rec7gEcHyhhwOzJm0 should subsume recAJZbJVTvyqVSy6, but it does not
+The code rec7gEcHyhhwOzJm0 is mapped to SOL123 as 'equivalent', and recBME3lPeRs1SbMx is mapped to SOL123 as 'source-is-narrower-than-target', which means that rec7gEcHyhhwOzJm0 should subsume recBME3lPeRs1SbMx, but it does not
+The code rec7gEcHyhhwOzJm0 is mapped to SOL123 as 'equivalent', and recCGFFVFsyjP5wBX is mapped to SOL123 as 'source-is-narrower-than-target', which means that rec7gEcHyhhwOzJm0 should subsume recCGFFVFsyjP5wBX, but it does not
+The code rec7gEcHyhhwOzJm0 is mapped to SOL123 as 'equivalent', and recFlgpnaZF7gkKXj is mapped to SOL123 as 'source-is-narrower-than-target', which means that rec7gEcHyhhwOzJm0 should subsume recFlgpnaZF7gkKXj, but it does not
+The code rec7gEcHyhhwOzJm0 is mapped to SOL123 as 'equivalent', and recGIRXMxlnXUhx6p is mapped to SOL123 as 'source-is-narrower-than-target', which means that rec7gEcHyhhwOzJm0 should subsume recGIRXMxlnXUhx6p, but it does not
+The code rec7gEcHyhhwOzJm0 is mapped to SOL123 as 'equivalent', and recM9BKSqsaH84a1C is mapped to SOL123 as 'source-is-narrower-than-target', which means that rec7gEcHyhhwOzJm0 should subsume recM9BKSqsaH84a1C, but it does not
+The code rec7gEcHyhhwOzJm0 is mapped to SOL123 as 'equivalent', and recTmU6vQEOE61rFU is mapped to SOL123 as 'source-is-narrower-than-target', which means that rec7gEcHyhhwOzJm0 should subsume recTmU6vQEOE61rFU, but it does not
+The code rec7gEcHyhhwOzJm0 is mapped to SOL123 as 'equivalent', and recZtH9hlZEkuJc3L is mapped to SOL123 as 'source-is-narrower-than-target', which means that rec7gEcHyhhwOzJm0 should subsume recZtH9hlZEkuJc3L, but it does not
+The code rec7gEcHyhhwOzJm0 is mapped to SOL123 as 'equivalent', and recfQjH8dLjY0MlNV is mapped to SOL123 as 'source-is-narrower-than-target', which means that rec7gEcHyhhwOzJm0 should subsume recfQjH8dLjY0MlNV, but it does not
+The code rec7gEcHyhhwOzJm0 is mapped to SOL123 as 'equivalent', and reciLvt1roMXOJkjW is mapped to SOL123 as 'source-is-broader-than-target', which means that reciLvt1roMXOJkjW should subsume rec7gEcHyhhwOzJm0, but it does not
+The code rec7gEcHyhhwOzJm0 is mapped to SOL123 as 'equivalent', and recisEQwwLZW6pjQO is mapped to SOL123 as 'source-is-narrower-than-target', which means that rec7gEcHyhhwOzJm0 should subsume recisEQwwLZW6pjQO, but it does not
+The code rec7gEcHyhhwOzJm0 is mapped to SOL123 as 'equivalent', and reckyvCajDrBEOJib is mapped to SOL123 as 'source-is-narrower-than-target', which means that rec7gEcHyhhwOzJm0 should subsume reckyvCajDrBEOJib, but it does not
+The code rec7gEcHyhhwOzJm0 is mapped to SOL123 as 'equivalent', and recs23NNttftkyQSX is mapped to SOL123 as 'source-is-narrower-than-target', which means that rec7gEcHyhhwOzJm0 should subsume recs23NNttftkyQSX, but it does not
+The code rec7gEcHyhhwOzJm0 is mapped to SOL123 as 'equivalent', and recySYvvrzprw0vpq is mapped to SOL123 as 'source-is-narrower-than-target', which means that rec7gEcHyhhwOzJm0 should subsume recySYvvrzprw0vpq, but it does not
+The code rec9jUQ8TsRgsFzYY is mapped to 372472002 as 'equivalent', and recBlhLE5OlRYdI6P is mapped to 372472002 as 'source-is-narrower-than-target', which means that rec9jUQ8TsRgsFzYY should subsume recBlhLE5OlRYdI6P, but it does not
+The code rec9jUQ8TsRgsFzYY is mapped to 372472002 as 'equivalent', and recr1bgvzwum0peWb is mapped to 372472002 as 'source-is-narrower-than-target', which means that rec9jUQ8TsRgsFzYY should subsume recr1bgvzwum0peWb, but it does not
+The code rec9jUQ8TsRgsFzYY is mapped to 372472002 as 'equivalent', and recwGueshFmn2P7xR is mapped to 372472002 as 'source-is-broader-than-target', which means that recwGueshFmn2P7xR should subsume rec9jUQ8TsRgsFzYY, but it does not
+The code recABDEkXNyXsAGaZ is mapped to DRO107 as 'equivalent', and recIr33FnR0rQhCAy is mapped to DRO107 as 'source-is-narrower-than-target', which means that recABDEkXNyXsAGaZ should subsume recIr33FnR0rQhCAy, but it does not
+The code recAytaVv2EiuugAX is mapped to LYO222 as 'equivalent', and recO8UQgizvwgIofr is mapped to LYO222 as 'source-is-narrower-than-target', which means that recAytaVv2EiuugAX should subsume recO8UQgizvwgIofr, but it does not
+The code recAytaVv2EiuugAX is mapped to LYO222 as 'equivalent', and recc05eaGl7ZzuCro is mapped to LYO222 as 'source-is-narrower-than-target', which means that recAytaVv2EiuugAX should subsume recc05eaGl7ZzuCro, but it does not
+The code recAytaVv2EiuugAX is mapped to LYO222 as 'equivalent', and recffHYq8Kzg9qv6T is mapped to LYO222 as 'source-is-narrower-than-target', which means that recAytaVv2EiuugAX should subsume recffHYq8Kzg9qv6T, but it does not
+The code recBQMAcpONMImbFR is mapped to TAB121 as 'equivalent', and rec36dPKuVMbFFGkg is mapped to TAB121 as 'source-is-narrower-than-target', which means that recBQMAcpONMImbFR should subsume rec36dPKuVMbFFGkg, but it does not
+The code recBQMAcpONMImbFR is mapped to TAB121 as 'equivalent', and rec9sEusIeFytb7SQ is mapped to TAB121 as 'source-is-narrower-than-target', which means that recBQMAcpONMImbFR should subsume rec9sEusIeFytb7SQ, but it does not
+The code recBQMAcpONMImbFR is mapped to TAB121 as 'equivalent', and recIXhwXD8IPGAYdy is mapped to TAB121 as 'source-is-narrower-than-target', which means that recBQMAcpONMImbFR should subsume recIXhwXD8IPGAYdy, but it does not
+The code recBQMAcpONMImbFR is mapped to TAB121 as 'equivalent', and recPqmDlkBs3ednNs is mapped to TAB121 as 'source-is-narrower-than-target', which means that recBQMAcpONMImbFR should subsume recPqmDlkBs3ednNs, but it does not
+The code recBQMAcpONMImbFR is mapped to TAB121 as 'equivalent', and recQDeGXWEP5MjOwk is mapped to TAB121 as 'source-is-narrower-than-target', which means that recBQMAcpONMImbFR should subsume recQDeGXWEP5MjOwk, but it does not
+The code recBQMAcpONMImbFR is mapped to TAB121 as 'equivalent', and recXwxbBKayBUFOYK is mapped to TAB121 as 'source-is-narrower-than-target', which means that recBQMAcpONMImbFR should subsume recXwxbBKayBUFOYK, but it does not
+The code recBQMAcpONMImbFR is mapped to TAB121 as 'equivalent', and recegf0WX2KIFbrKW is mapped to TAB121 as 'source-is-narrower-than-target', which means that recBQMAcpONMImbFR should subsume recegf0WX2KIFbrKW, but it does not
+The code recBQMAcpONMImbFR is mapped to TAB121 as 'equivalent', and recmMGCK7WmGkJnjl is mapped to TAB121 as 'source-is-narrower-than-target', which means that recBQMAcpONMImbFR should subsume recmMGCK7WmGkJnjl, but it does not
+The code recC6PZVJnTaOi4cB is mapped to LIE101 as 'equivalent', and recGdAoEjra1heFaM is mapped to LIE101 as 'source-is-narrower-than-target', which means that recC6PZVJnTaOi4cB should subsume recGdAoEjra1heFaM, but it does not
+The code recCZs7cVK9YP1XGV is mapped to pharm-0001-0052 as 'equivalent', and reclbeicW3rQifjfe is mapped to pharm-0001-0052 as 'source-is-narrower-than-target', which means that recCZs7cVK9YP1XGV should subsume reclbeicW3rQifjfe, but it does not
+The code recD4KMpfUYGH5Ztd is mapped to TAB120 as 'equivalent', and recF4jxvIxrOdlrvd is mapped to TAB120 as 'source-is-narrower-than-target', which means that recD4KMpfUYGH5Ztd should subsume recF4jxvIxrOdlrvd, but it does not
+The code recD4KMpfUYGH5Ztd is mapped to TAB120 as 'equivalent', and recQfsoFUoHeDsgZC is mapped to TAB120 as 'source-is-narrower-than-target', which means that recD4KMpfUYGH5Ztd should subsume recQfsoFUoHeDsgZC, but it does not
+The code recE6Zsh3pxEfQetA is mapped to LOM101 as 'equivalent', and recQ1azjr4CVNPO01 is mapped to LOM101 as 'source-is-narrower-than-target', which means that recE6Zsh3pxEfQetA should subsume recQ1azjr4CVNPO01, but it does not
+The code recE6Zsh3pxEfQetA is mapped to LOM101 as 'equivalent', and recQKeKhQqRUyuac5 is mapped to LOM101 as 'source-is-narrower-than-target', which means that recE6Zsh3pxEfQetA should subsume recQKeKhQqRUyuac5, but it does not
+The code recE6Zsh3pxEfQetA is mapped to LOM101 as 'equivalent', and recRnkpEW1xSOLixi is mapped to LOM101 as 'source-is-narrower-than-target', which means that recE6Zsh3pxEfQetA should subsume recRnkpEW1xSOLixi, but it does not
+The code recE6Zsh3pxEfQetA is mapped to LOM101 as 'equivalent', and recdFtKqrAObEExN3 is mapped to LOM101 as 'source-is-narrower-than-target', which means that recE6Zsh3pxEfQetA should subsume recdFtKqrAObEExN3, but it does not
+The code recE6Zsh3pxEfQetA is mapped to LOM101 as 'equivalent', and recdGbP5JDbI6OMN5 is mapped to LOM101 as 'source-is-narrower-than-target', which means that recE6Zsh3pxEfQetA should subsume recdGbP5JDbI6OMN5, but it does not
+The code recFOnbgwP4eyMT3q is mapped to TAB109 as 'equivalent', and recoH7GGdvbX2odDr is mapped to TAB109 as 'source-is-narrower-than-target', which means that recFOnbgwP4eyMT3q should subsume recoH7GGdvbX2odDr, but it does not
+The code recGKOWJYOpaQz9FQ is mapped to SOL134 as 'equivalent', and recB5bypcqShBjAFp is mapped to SOL134 as 'source-is-narrower-than-target', which means that recGKOWJYOpaQz9FQ should subsume recB5bypcqShBjAFp, but it does not
+The code recGKOWJYOpaQz9FQ is mapped to SOL134 as 'equivalent', and recnb3oxKawus9VtW is mapped to SOL134 as 'source-is-narrower-than-target', which means that recGKOWJYOpaQz9FQ should subsume recnb3oxKawus9VtW, but it does not
+The code recHMDiodDZoCEvgi is mapped to LYO205 as 'equivalent', and recf3lSpSTf2QiLVg is mapped to LYO205 as 'source-is-narrower-than-target', which means that recHMDiodDZoCEvgi should subsume recf3lSpSTf2QiLVg, but it does not
+The code recI2kuNo1gnuLWyh is mapped to TAB117 as 'equivalent', and recNJtKsKJWArgjPp is mapped to TAB117 as 'source-is-narrower-than-target', which means that recI2kuNo1gnuLWyh should subsume recNJtKsKJWArgjPp, but it does not
+The code recINXHnJLfa0B9n0 is mapped to CAP105 as 'equivalent', and recJgWoFOfPCFaAV8 is mapped to CAP105 as 'source-is-narrower-than-target', which means that recINXHnJLfa0B9n0 should subsume recJgWoFOfPCFaAV8, but it does not
+The code recJ1jLh3ywJ9yg5W is mapped to SOL127 as 'equivalent', and rec5UiHQDq474hs74 is mapped to SOL127 as 'source-is-narrower-than-target', which means that recJ1jLh3ywJ9yg5W should subsume rec5UiHQDq474hs74, but it does not
+The code recJ1jLh3ywJ9yg5W is mapped to SOL127 as 'equivalent', and rec6pOkjK3zST2G9s is mapped to SOL127 as 'source-is-narrower-than-target', which means that recJ1jLh3ywJ9yg5W should subsume rec6pOkjK3zST2G9s, but it does not
+The code recJ1jLh3ywJ9yg5W is mapped to SOL127 as 'equivalent', and recklQZ9vKUjOEzZY is mapped to SOL127 as 'source-is-narrower-than-target', which means that recJ1jLh3ywJ9yg5W should subsume recklQZ9vKUjOEzZY, but it does not
+The code recJ1jLh3ywJ9yg5W is mapped to SOL127 as 'equivalent', and reclwn19noKe4VCZs is mapped to SOL127 as 'source-is-narrower-than-target', which means that recJ1jLh3ywJ9yg5W should subsume reclwn19noKe4VCZs, but it does not
+The code recLhfyxmFUGvDbkK is mapped to SOL101 as 'equivalent', and rec4SpWNR8ooPNamO is mapped to SOL101 as 'source-is-narrower-than-target', which means that recLhfyxmFUGvDbkK should subsume rec4SpWNR8ooPNamO, but it does not
+The code recLhfyxmFUGvDbkK is mapped to SOL101 as 'equivalent', and recBPSZZkqbOrdmlL is mapped to SOL101 as 'source-is-narrower-than-target', which means that recLhfyxmFUGvDbkK should subsume recBPSZZkqbOrdmlL, but it does not
+The code recLhfyxmFUGvDbkK is mapped to SOL101 as 'equivalent', and recDERVkIyFlZE6hK is mapped to SOL101 as 'source-is-narrower-than-target', which means that recLhfyxmFUGvDbkK should subsume recDERVkIyFlZE6hK, but it does not
+The code recLhfyxmFUGvDbkK is mapped to SOL101 as 'equivalent', and recEdo4DqXnQ9Qohl is mapped to SOL101 as 'source-is-narrower-than-target', which means that recLhfyxmFUGvDbkK should subsume recEdo4DqXnQ9Qohl, but it does not
+The code recLhfyxmFUGvDbkK is mapped to SOL101 as 'equivalent', and recGxBSpBcZRVLfpV is mapped to SOL101 as 'source-is-narrower-than-target', which means that recLhfyxmFUGvDbkK should subsume recGxBSpBcZRVLfpV, but it does not
+The code recLhfyxmFUGvDbkK is mapped to SOL101 as 'equivalent', and recJlZb6pKiGlvIWK is mapped to SOL101 as 'source-is-narrower-than-target', which means that recLhfyxmFUGvDbkK should subsume recJlZb6pKiGlvIWK, but it does not
+The code recLhfyxmFUGvDbkK is mapped to SOL101 as 'equivalent', and recKTrULt1GZra8SK is mapped to SOL101 as 'source-is-narrower-than-target', which means that recLhfyxmFUGvDbkK should subsume recKTrULt1GZra8SK, but it does not
+The code recLhfyxmFUGvDbkK is mapped to SOL101 as 'equivalent', and recL0VgAzDy4o8f5j is mapped to SOL101 as 'source-is-narrower-than-target', which means that recLhfyxmFUGvDbkK should subsume recL0VgAzDy4o8f5j, but it does not
+The code recLhfyxmFUGvDbkK is mapped to SOL101 as 'equivalent', and recRsXdVvN8Zh6TsM is mapped to SOL101 as 'source-is-narrower-than-target', which means that recLhfyxmFUGvDbkK should subsume recRsXdVvN8Zh6TsM, but it does not
+The code recLhfyxmFUGvDbkK is mapped to SOL101 as 'equivalent', and recWHFjSoeIMFHHS2 is mapped to SOL101 as 'source-is-narrower-than-target', which means that recLhfyxmFUGvDbkK should subsume recWHFjSoeIMFHHS2, but it does not
+The code recLhfyxmFUGvDbkK is mapped to SOL101 as 'equivalent', and recWVlzAXLgndXNUc is mapped to SOL101 as 'source-is-narrower-than-target', which means that recLhfyxmFUGvDbkK should subsume recWVlzAXLgndXNUc, but it does not
+The code recLhfyxmFUGvDbkK is mapped to SOL101 as 'equivalent', and recXkaSx0qDnH4JDF is mapped to SOL101 as 'source-is-narrower-than-target', which means that recLhfyxmFUGvDbkK should subsume recXkaSx0qDnH4JDF, but it does not
+The code recLhfyxmFUGvDbkK is mapped to SOL101 as 'equivalent', and recZM93UKAjNJF7cL is mapped to SOL101 as 'source-is-narrower-than-target', which means that recLhfyxmFUGvDbkK should subsume recZM93UKAjNJF7cL, but it does not
+The code recLhfyxmFUGvDbkK is mapped to SOL101 as 'equivalent', and recfKC2rO26iwyJPn is mapped to SOL101 as 'source-is-narrower-than-target', which means that recLhfyxmFUGvDbkK should subsume recfKC2rO26iwyJPn, but it does not
+The code recLhfyxmFUGvDbkK is mapped to SOL101 as 'equivalent', and reclJAGPb4J5TrsYG is mapped to SOL101 as 'source-is-narrower-than-target', which means that recLhfyxmFUGvDbkK should subsume reclJAGPb4J5TrsYG, but it does not
+The code recLhfyxmFUGvDbkK is mapped to SOL101 as 'equivalent', and recpIk1J8lzi78J6O is mapped to SOL101 as 'source-is-narrower-than-target', which means that recLhfyxmFUGvDbkK should subsume recpIk1J8lzi78J6O, but it does not
+The code recLhfyxmFUGvDbkK is mapped to SOL101 as 'equivalent', and recv3f89lgmzJNAU2 is mapped to SOL101 as 'source-is-narrower-than-target', which means that recLhfyxmFUGvDbkK should subsume recv3f89lgmzJNAU2, but it does not
+The code recLhfyxmFUGvDbkK is mapped to SOL101 as 'equivalent', and recyTqvrSYu0DITPH is mapped to SOL101 as 'source-is-narrower-than-target', which means that recLhfyxmFUGvDbkK should subsume recyTqvrSYu0DITPH, but it does not
+The code recLhfyxmFUGvDbkK is mapped to SOL101 as 'equivalent', and recz510nbUnQIqNgN is mapped to SOL101 as 'source-is-narrower-than-target', which means that recLhfyxmFUGvDbkK should subsume recz510nbUnQIqNgN, but it does not
+The code recLqbBy1UFwTOm4q is mapped to LYO101 as 'equivalent', and rec3T0t5ZuEfNms0X is mapped to LYO101 as 'source-is-narrower-than-target', which means that recLqbBy1UFwTOm4q should subsume rec3T0t5ZuEfNms0X, but it does not
+The code recLqbBy1UFwTOm4q is mapped to LYO101 as 'equivalent', and rec4ElRrOCTTnqARS is mapped to LYO101 as 'source-is-narrower-than-target', which means that recLqbBy1UFwTOm4q should subsume rec4ElRrOCTTnqARS, but it does not
+The code recLqbBy1UFwTOm4q is mapped to LYO101 as 'equivalent', and rec7YLAC4yCzdXpX6 is mapped to LYO101 as 'source-is-narrower-than-target', which means that recLqbBy1UFwTOm4q should subsume rec7YLAC4yCzdXpX6, but it does not
+The code recLqbBy1UFwTOm4q is mapped to LYO101 as 'equivalent', and recJQcUyoQ9CkMP4U is mapped to LYO101 as 'source-is-narrower-than-target', which means that recLqbBy1UFwTOm4q should subsume recJQcUyoQ9CkMP4U, but it does not
+The code recLqbBy1UFwTOm4q is mapped to LYO101 as 'equivalent', and recMJwuPEEBhns5vf is mapped to LYO101 as 'source-is-narrower-than-target', which means that recLqbBy1UFwTOm4q should subsume recMJwuPEEBhns5vf, but it does not
+The code recLqbBy1UFwTOm4q is mapped to LYO101 as 'equivalent', and recUA9oFl5NcrvYXX is mapped to LYO101 as 'source-is-narrower-than-target', which means that recLqbBy1UFwTOm4q should subsume recUA9oFl5NcrvYXX, but it does not
+The code recLqbBy1UFwTOm4q is mapped to LYO101 as 'equivalent', and recZ5X6W83exBiHVj is mapped to LYO101 as 'source-is-narrower-than-target', which means that recLqbBy1UFwTOm4q should subsume recZ5X6W83exBiHVj, but it does not
+The code recLqbBy1UFwTOm4q is mapped to LYO101 as 'equivalent', and recepQoMny6wbZNUF is mapped to LYO101 as 'source-is-narrower-than-target', which means that recLqbBy1UFwTOm4q should subsume recepQoMny6wbZNUF, but it does not
+The code recLqbBy1UFwTOm4q is mapped to LYO101 as 'equivalent', and rechl2jfwqMqVIIjg is mapped to LYO101 as 'source-is-narrower-than-target', which means that recLqbBy1UFwTOm4q should subsume rechl2jfwqMqVIIjg, but it does not
+The code recLqbBy1UFwTOm4q is mapped to LYO101 as 'equivalent', and recjEhNnW987ezY9p is mapped to LYO101 as 'source-is-narrower-than-target', which means that recLqbBy1UFwTOm4q should subsume recjEhNnW987ezY9p, but it does not
+The code recLqbBy1UFwTOm4q is mapped to LYO101 as 'equivalent', and recpKLzaxz2CMXpoi is mapped to LYO101 as 'source-is-narrower-than-target', which means that recLqbBy1UFwTOm4q should subsume recpKLzaxz2CMXpoi, but it does not
+The code recLqbBy1UFwTOm4q is mapped to LYO101 as 'equivalent', and rectC7VQugtwTEWys is mapped to LYO101 as 'source-is-narrower-than-target', which means that recLqbBy1UFwTOm4q should subsume rectC7VQugtwTEWys, but it does not
+The code recLqbBy1UFwTOm4q is mapped to LYO101 as 'equivalent', and recwoXawlaQj2V9M7 is mapped to LYO101 as 'source-is-narrower-than-target', which means that recLqbBy1UFwTOm4q should subsume recwoXawlaQj2V9M7, but it does not
+The code recPO0VSB0wabCZPQ is mapped to LOZ101 as 'equivalent', and rec1LfSVjFm6LPrWu is mapped to LOZ101 as 'source-is-narrower-than-target', which means that recPO0VSB0wabCZPQ should subsume rec1LfSVjFm6LPrWu, but it does not
+The code recRSmEAYZwspeLcU is mapped to SYR101 as 'equivalent', and recLt2mAWFKPh1o8B is mapped to SYR101 as 'source-is-narrower-than-target', which means that recRSmEAYZwspeLcU should subsume recLt2mAWFKPh1o8B, but it does not
+The code recRSmEAYZwspeLcU is mapped to SYR101 as 'equivalent', and recl9RXQ7wXt71jXC is mapped to SYR101 as 'source-is-narrower-than-target', which means that recRSmEAYZwspeLcU should subsume recl9RXQ7wXt71jXC, but it does not
+The code recRSmEAYZwspeLcU is mapped to SYR101 as 'equivalent', and recyoCRMwes1TrP9z is mapped to SYR101 as 'source-is-narrower-than-target', which means that recRSmEAYZwspeLcU should subsume recyoCRMwes1TrP9z, but it does not
+The code recUv7Fyawb1IOsTz is mapped to SOL124 as 'equivalent', and rec9ULkwIE0E6SMCF is mapped to SOL124 as 'source-is-narrower-than-target', which means that recUv7Fyawb1IOsTz should subsume rec9ULkwIE0E6SMCF, but it does not
+The code recUv7Fyawb1IOsTz is mapped to SOL124 as 'equivalent', and recPyIiZc2pIAPhQX is mapped to SOL124 as 'source-is-narrower-than-target', which means that recUv7Fyawb1IOsTz should subsume recPyIiZc2pIAPhQX, but it does not
+The code recXebNIyJMtNlpJH is mapped to SUS101 as 'equivalent', and rec7ME8VSmr6OXTDO is mapped to SUS101 as 'source-is-narrower-than-target', which means that recXebNIyJMtNlpJH should subsume rec7ME8VSmr6OXTDO, but it does not
+The code recXebNIyJMtNlpJH is mapped to SUS101 as 'equivalent', and recJ34FKFxY1BXdpR is mapped to SUS101 as 'source-is-narrower-than-target', which means that recXebNIyJMtNlpJH should subsume recJ34FKFxY1BXdpR, but it does not
+The code recXebNIyJMtNlpJH is mapped to SUS101 as 'equivalent', and reccVBeWV93h7btC5 is mapped to SUS101 as 'source-is-narrower-than-target', which means that recXebNIyJMtNlpJH should subsume reccVBeWV93h7btC5, but it does not
+The code recXebNIyJMtNlpJH is mapped to SUS101 as 'equivalent', and recv1cowrAx782eJO is mapped to SUS101 as 'source-is-narrower-than-target', which means that recXebNIyJMtNlpJH should subsume recv1cowrAx782eJO, but it does not
+The code recZOmuAei3TFFs17 is mapped to POW177 as 'equivalent', and rec5K1yxWgG48gCNe is mapped to POW177 as 'source-is-narrower-than-target', which means that recZOmuAei3TFFs17 should subsume rec5K1yxWgG48gCNe, but it does not
+The code recap41urPe5YVkrU is mapped to SOL106 as 'equivalent', and reckQ4hTllN27HxV8 is mapped to SOL106 as 'source-is-narrower-than-target', which means that recap41urPe5YVkrU should subsume reckQ4hTllN27HxV8, but it does not
+The code recebZ8k6jBoLbn1W is mapped to PLA101 as 'equivalent', and recn9yhfSyQZ7zgSR is mapped to PLA101 as 'source-is-narrower-than-target', which means that recebZ8k6jBoLbn1W should subsume recn9yhfSyQZ7zgSR, but it does not
+The code recgyOsNQf1ZKiTFq is mapped to GRA101 as 'equivalent', and recLYhYAGHq125adZ is mapped to GRA101 as 'source-is-narrower-than-target', which means that recgyOsNQf1ZKiTFq should subsume recLYhYAGHq125adZ, but it does not
+The code recij83HNILd5dgzR is mapped to SUS107 as 'equivalent', and recfwleTCtiejkQ1J is mapped to SUS107 as 'source-is-narrower-than-target', which means that recij83HNILd5dgzR should subsume recfwleTCtiejkQ1J, but it does not
+The code recij83HNILd5dgzR is mapped to SUS107 as 'equivalent', and recwJGunvaVJ7ztKG is mapped to SUS107 as 'source-is-narrower-than-target', which means that recij83HNILd5dgzR should subsume recwJGunvaVJ7ztKG, but it does not
+The code recjXWGGrOIUU7Mt1 is mapped to SOL110 as 'equivalent', and recQnhSllidkIJz51 is mapped to SOL110 as 'source-is-narrower-than-target', which means that recjXWGGrOIUU7Mt1 should subsume recQnhSllidkIJz51, but it does not
+The code reckQHcGqnC3sWJlP is mapped to DRO102 as 'equivalent', and rec5VxSmpt1MwR2kN is mapped to DRO102 as 'source-is-narrower-than-target', which means that reckQHcGqnC3sWJlP should subsume rec5VxSmpt1MwR2kN, but it does not
+The code reckQHcGqnC3sWJlP is mapped to DRO102 as 'equivalent', and recavlR0Ar45HUr5C is mapped to DRO102 as 'source-is-narrower-than-target', which means that reckQHcGqnC3sWJlP should subsume recavlR0Ar45HUr5C, but it does not
+The code reckQHcGqnC3sWJlP is mapped to DRO102 as 'equivalent', and reco184urxYYtMEtq is mapped to DRO102 as 'source-is-narrower-than-target', which means that reckQHcGqnC3sWJlP should subsume reco184urxYYtMEtq, but it does not
+The code recl4pRKhrgUFIIwK is mapped to SOL122 as 'equivalent', and rec9ou2yg5RbmkjwB is mapped to SOL122 as 'source-is-narrower-than-target', which means that recl4pRKhrgUFIIwK should subsume rec9ou2yg5RbmkjwB, but it does not
+The code recl4pRKhrgUFIIwK is mapped to SOL122 as 'equivalent', and rectmYKxl2d7W4DhJ is mapped to SOL122 as 'source-is-narrower-than-target', which means that recl4pRKhrgUFIIwK should subsume rectmYKxl2d7W4DhJ, but it does not
+The code recl4pRKhrgUFIIwK is mapped to SOL122 as 'equivalent', and recy2ptwhnHmxPcyV is mapped to SOL122 as 'source-is-narrower-than-target', which means that recl4pRKhrgUFIIwK should subsume recy2ptwhnHmxPcyV, but it does not
+The code reclLLGtxc7VQI4Qu is mapped to SPR106 as 'equivalent', and recVnJCheXSiD0LGW is mapped to SPR106 as 'source-is-broader-than-target', which means that recVnJCheXSiD0LGW should subsume reclLLGtxc7VQI4Qu, but it does not
+The code reco4Cof0lvpRrc60 is mapped to SPR104 as 'equivalent', and rec1OIoaTjwa0vsD7 is mapped to SPR104 as 'source-is-narrower-than-target', which means that reco4Cof0lvpRrc60 should subsume rec1OIoaTjwa0vsD7, but it does not
+The code reco4Cof0lvpRrc60 is mapped to SPR104 as 'equivalent', and recD8RHbTy9ijsYcG is mapped to SPR104 as 'source-is-narrower-than-target', which means that reco4Cof0lvpRrc60 should subsume recD8RHbTy9ijsYcG, but it does not
+The code reco4Cof0lvpRrc60 is mapped to SPR104 as 'equivalent', and recY3jBIk0ogFNghD is mapped to SPR104 as 'source-is-narrower-than-target', which means that reco4Cof0lvpRrc60 should subsume recY3jBIk0ogFNghD, but it does not
+The code reco4Cof0lvpRrc60 is mapped to SPR104 as 'equivalent', and recdG0QLn9ebjivjH is mapped to SPR104 as 'source-is-narrower-than-target', which means that reco4Cof0lvpRrc60 should subsume recdG0QLn9ebjivjH, but it does not
+The code recooFT76DV51wAMH is mapped to SUP101 as 'equivalent', and rec7pLLNF2SwbK55i is mapped to SUP101 as 'source-is-narrower-than-target', which means that recooFT76DV51wAMH should subsume rec7pLLNF2SwbK55i, but it does not
+The code recooFT76DV51wAMH is mapped to SUP101 as 'equivalent', and rechLNDWTNtutUbmT is mapped to SUP101 as 'source-is-narrower-than-target', which means that recooFT76DV51wAMH should subsume rechLNDWTNtutUbmT, but it does not
+The code recooFT76DV51wAMH is mapped to SUP101 as 'equivalent', and reclyzUYGPKOWblQ0 is mapped to SUP101 as 'source-is-narrower-than-target', which means that recooFT76DV51wAMH should subsume reclyzUYGPKOWblQ0, but it does not
+The code recq35zACTekXrqBI is mapped to CAP101 as 'equivalent', and rec58k0DFzgfEPtpB is mapped to CAP101 as 'source-is-narrower-than-target', which means that recq35zACTekXrqBI should subsume rec58k0DFzgfEPtpB, but it does not
+The code recq35zACTekXrqBI is mapped to CAP101 as 'equivalent', and rec9DY4D3q2EsYh5m is mapped to CAP101 as 'source-is-narrower-than-target', which means that recq35zACTekXrqBI should subsume rec9DY4D3q2EsYh5m, but it does not
+The code recq35zACTekXrqBI is mapped to CAP101 as 'equivalent', and recTs4J7DnxhOQSyf is mapped to CAP101 as 'source-is-narrower-than-target', which means that recq35zACTekXrqBI should subsume recTs4J7DnxhOQSyf, but it does not
+The code recq35zACTekXrqBI is mapped to CAP101 as 'equivalent', and recVC0ZtzEE1lh6ab is mapped to CAP101 as 'source-is-narrower-than-target', which means that recq35zACTekXrqBI should subsume recVC0ZtzEE1lh6ab, but it does not
+The code recq35zACTekXrqBI is mapped to CAP101 as 'equivalent', and reccSEESpYCU4IPfv is mapped to CAP101 as 'source-is-narrower-than-target', which means that recq35zACTekXrqBI should subsume reccSEESpYCU4IPfv, but it does not
+The code recq35zACTekXrqBI is mapped to CAP101 as 'equivalent', and recr4o9tzmwfbWlPU is mapped to CAP101 as 'source-is-narrower-than-target', which means that recq35zACTekXrqBI should subsume recr4o9tzmwfbWlPU, but it does not
+The code recq35zACTekXrqBI is mapped to CAP101 as 'equivalent', and recyk2odMqzGxpFne is mapped to CAP101 as 'source-is-narrower-than-target', which means that recq35zACTekXrqBI should subsume recyk2odMqzGxpFne, but it does not
+The code recqVyWn3zV1xgk4I is mapped to 10547007 as 'equivalent', and recwGueshFmn2P7xR is mapped to 10547007 as 'source-is-broader-than-target', which means that recwGueshFmn2P7xR should subsume recqVyWn3zV1xgk4I, but it does not
+The code recs8Cr61CeXmxAxV is mapped to POW165 as 'equivalent', and recSkVMTwnOGSMBnj is mapped to POW165 as 'source-is-narrower-than-target', which means that recs8Cr61CeXmxAxV should subsume recSkVMTwnOGSMBnj, but it does not
+The code recsfR36ikyWEEu9i is mapped to SYS102 as 'equivalent', and rechiP97uAJvXsj9J is mapped to SYS102 as 'source-is-narrower-than-target', which means that recsfR36ikyWEEu9i should subsume rechiP97uAJvXsj9J, but it does not
+The code recuLcABNbqSkIFGL is mapped to GRA153 as 'equivalent', and recQhmkV5dzHG9JND is mapped to GRA153 as 'source-is-narrower-than-target', which means that recuLcABNbqSkIFGL should subsume recQhmkV5dzHG9JND, but it does not
+The code recw7zFKRXguRcdyk is mapped to OIN105 as 'equivalent', and recVeTotWfAF28dYM is mapped to OIN105 as 'source-is-narrower-than-target', which means that recw7zFKRXguRcdyk should subsume recVeTotWfAF28dYM, but it does not
+The code recx6fV98ADX8O4kC is mapped to CAP109 as 'equivalent', and rec1gnnhFpfTcYRfx is mapped to CAP109 as 'source-is-narrower-than-target', which means that recx6fV98ADX8O4kC should subsume rec1gnnhFpfTcYRfx, but it does not
+The code recyP7zZjT3Fz1jlZ is mapped to 72607000 as 'equivalent', and recL13tZmyxLIpfaY is mapped to 72607000 as 'source-is-narrower-than-target', which means that recyP7zZjT3Fz1jlZ should subsume recL13tZmyxLIpfaY, but it does not
+The code recyszfFwqZcfIIw9 is mapped to TAB113 as 'equivalent', and rec45PNeKmaAwyndr is mapped to TAB113 as 'source-is-narrower-than-target', which means that recyszfFwqZcfIIw9 should subsume rec45PNeKmaAwyndr, but it does not
+The code recyszfFwqZcfIIw9 is mapped to TAB113 as 'equivalent', and receYSLDSBSFCXeeh is mapped to TAB113 as 'source-is-narrower-than-target', which means that recyszfFwqZcfIIw9 should subsume receYSLDSBSFCXeeh, but it does not
+The code reczYreJbIMJAQi7b is mapped to SPR102 as 'equivalent', and recCC6n2X1Ai2TOKb is mapped to SPR102 as 'source-is-narrower-than-target', which means that reczYreJbIMJAQi7b should subsume recCC6n2X1Ai2TOKb, but it does not
+The code reczYreJbIMJAQi7b is mapped to SPR102 as 'equivalent', and recOqMTVTqWkUACkd is mapped to SPR102 as 'source-is-narrower-than-target', which means that reczYreJbIMJAQi7b should subsume recOqMTVTqWkUACkd, but it does not
 The codes 10 and 2089 are both mapped to 006261 as 'equivalent', which means that they have the same meaning
 The codes 101 and 4271 are both mapped to 003224 as 'equivalent', which means that they have the same meaning
 The codes 1087 and 2908 are both mapped to 001646 as 'equivalent', which means that they have the same meaning
-The codes 11 and 12 are both mapped to TAB121 as 'equivalent', which means that they have the same meaning
-The codes 11 and 3929 are both mapped to TAB121 as 'equivalent', which means that they have the same meaning
 The codes 114 and 886 are both mapped to 001157 as 'equivalent', which means that they have the same meaning
 The codes 12 and 2628 are both mapped to 004274 as 'equivalent', which means that they have the same meaning
 The codes 1220 and 1241 are both mapped to TAB113 as 'equivalent', which means that they have the same meaning
@@ -1094,7 +1094,6 @@ The codes 1274 and 2273 are both mapped to GRA153 as 'equivalent', which means t
 The codes 1274 and 4700 are both mapped to GRA153 as 'equivalent', which means that they have the same meaning
 The codes 1278 and 1283 are both mapped to POW177 as 'equivalent', which means that they have the same meaning
 The codes 1278 and 2456 are both mapped to POW177 as 'equivalent', which means that they have the same meaning
-The codes 128 and 3903 are both mapped to 37161004 as 'equivalent', which means that they have the same meaning
 The codes 1280 and 2040 are both mapped to POW219 as 'equivalent', which means that they have the same meaning
 The codes 1280 and 4080 are both mapped to POW219 as 'equivalent', which means that they have the same meaning
 The codes 1280 and 4261 are both mapped to POW219 as 'equivalent', which means that they have the same meaning
@@ -1132,7 +1131,6 @@ The codes 1313 and 2076 are both mapped to DRO107 as 'equivalent', which means t
 The codes 1313 and 5140 are both mapped to DRO107 as 'equivalent', which means that they have the same meaning
 The codes 1313 and 5480 are both mapped to DRO107 as 'equivalent', which means that they have the same meaning
 The codes 1314 and 1758 are both mapped to DRO109 as 'equivalent', which means that they have the same meaning
-The codes 132 and 4007 are both mapped to SOL110 as 'equivalent', which means that they have the same meaning
 The codes 1320 and 1325 are both mapped to SPR103 as 'equivalent', which means that they have the same meaning
 The codes 1321 and 2823 are both mapped to 008440 as 'equivalent', which means that they have the same meaning
 The codes 1321 and 5581 are both mapped to SPR104 as 'equivalent', which means that they have the same meaning
@@ -1175,7 +1173,6 @@ The codes 1386 and 1387 are both mapped to CRE102 as 'equivalent', which means t
 The codes 1389 and 3661 are both mapped to CRE106 as 'equivalent', which means that they have the same meaning
 The codes 1392 and 3264 are both mapped to OIN103 as 'equivalent', which means that they have the same meaning
 The codes 1396 and 5660 are both mapped to OIN109 as 'equivalent', which means that they have the same meaning
-The codes 140 and 3883 are both mapped to SUP103 as 'equivalent', which means that they have the same meaning
 The codes 1400 and 1932 are both mapped to SUP102 as 'equivalent', which means that they have the same meaning
 The codes 1400 and 2520 are both mapped to SUP102 as 'equivalent', which means that they have the same meaning
 The codes 1400 and 3420 are both mapped to SUP102 as 'equivalent', which means that they have the same meaning
@@ -1183,7 +1180,6 @@ The codes 1400 and 4020 are both mapped to SUP102 as 'equivalent', which means t
 The codes 1401 and 1900 are both mapped to SUP103 as 'equivalent', which means that they have the same meaning
 The codes 1401 and 4560 are both mapped to SUP103 as 'equivalent', which means that they have the same meaning
 The codes 1416 and 2311 are both mapped to LOM101 as 'equivalent', which means that they have the same meaning
-The codes 142 and 4140 are both mapped to GRA181 as 'equivalent', which means that they have the same meaning
 The codes 1422 and 1429 are both mapped to SUS116 as 'equivalent', which means that they have the same meaning
 The codes 1422 and 1431 are both mapped to SUS116 as 'equivalent', which means that they have the same meaning
 The codes 1422 and 1434 are both mapped to SUS116 as 'equivalent', which means that they have the same meaning
@@ -1208,10 +1204,6 @@ The codes 1460 and 1880 are both mapped to SOL106 as 'equivalent', which means t
 The codes 1460 and 2481 are both mapped to SOL106 as 'equivalent', which means that they have the same meaning
 The codes 1469 and 2863 are both mapped to 004125 as 'equivalent', which means that they have the same meaning
 The codes 1491 and 3351 are both mapped to 001905 as 'equivalent', which means that they have the same meaning
-The codes 15 and 3996 are both mapped to SUS116 as 'equivalent', which means that they have the same meaning
-The codes 15 and 4002 are both mapped to SUS116 as 'equivalent', which means that they have the same meaning
-The codes 15 and 4032 are both mapped to SUS116 as 'equivalent', which means that they have the same meaning
-The codes 15 and 4056 are both mapped to SUS116 as 'equivalent', which means that they have the same meaning
 The codes 150 and 2192 are both mapped to 001980 as 'equivalent', which means that they have the same meaning
 The codes 150 and 4297 are both mapped to 001980 as 'equivalent', which means that they have the same meaning
 The codes 1504 and 1515 are both mapped to HRB101 as 'equivalent', which means that they have the same meaning
@@ -1237,7 +1229,6 @@ The codes 16781 and 16787 are both mapped to 000356 as 'equivalent', which means
 The codes 18 and 2153 are both mapped to 008594 as 'equivalent', which means that they have the same meaning
 The codes 18 and 2772 are both mapped to 008594 as 'equivalent', which means that they have the same meaning
 The codes 18 and 3817 are both mapped to 008594 as 'equivalent', which means that they have the same meaning
-The codes 182 and 3912 are both mapped to SOL106 as 'equivalent', which means that they have the same meaning
 The codes 18382 and 39269 are both mapped to 003400 as 'equivalent', which means that they have the same meaning
 The codes 185 and 3224 are both mapped to 006850 as 'equivalent', which means that they have the same meaning
 The codes 1909 and 2495 are both mapped to 006552 as 'equivalent', which means that they have the same meaning
@@ -1281,8 +1272,6 @@ The codes 1991 and 3032 are both mapped to 000343 as 'equivalent', which means t
 The codes 1991 and 3478 are both mapped to 000343 as 'equivalent', which means that they have the same meaning
 The codes 1995 and 2255 are both mapped to 007216 as 'equivalent', which means that they have the same meaning
 The codes 1995 and 4083 are both mapped to 007216 as 'equivalent', which means that they have the same meaning
-The codes 1997 and 4111 are both mapped to POW177 as 'equivalent', which means that they have the same meaning
-The codes 1997 and 4134 are both mapped to POW177 as 'equivalent', which means that they have the same meaning
 The codes 2006 and 2789 are both mapped to 002817 as 'equivalent', which means that they have the same meaning
 The codes 20129 and 43645 are both mapped to 001595 as 'equivalent', which means that they have the same meaning
 The codes 2013 and 2456 are both mapped to 001767 as 'equivalent', which means that they have the same meaning
@@ -1427,12 +1416,6 @@ The codes 2694 and 2830 are both mapped to 001811 as 'equivalent', which means t
 The codes 2699 and 3658 are both mapped to 001126 as 'equivalent', which means that they have the same meaning
 The codes 2720 and 2811 are both mapped to 002391 as 'equivalent', which means that they have the same meaning
 The codes 2738 and 3239 are both mapped to 001932 as 'equivalent', which means that they have the same meaning
-The codes 274 and 1176 are both mapped to LYO222 as 'equivalent', which means that they have the same meaning
-The codes 274 and 3958 are both mapped to LYO222 as 'equivalent', which means that they have the same meaning
-The codes 274 and 3965 are both mapped to LYO222 as 'equivalent', which means that they have the same meaning
-The codes 274 and 4019 are both mapped to LYO222 as 'equivalent', which means that they have the same meaning
-The codes 274 and 4040 are both mapped to LYO222 as 'equivalent', which means that they have the same meaning
-The codes 274 and 4064 are both mapped to LYO222 as 'equivalent', which means that they have the same meaning
 The codes 2771 and 3968 are both mapped to 003216 as 'equivalent', which means that they have the same meaning
 The codes 2784 and 3871 are both mapped to 007044 as 'equivalent', which means that they have the same meaning
 The codes 2805 and 3899 are both mapped to 000069 as 'equivalent', which means that they have the same meaning
@@ -1473,7 +1456,6 @@ The codes 3208 and 4195 are both mapped to 005576 as 'equivalent', which means t
 The codes 3288 and 4088 are both mapped to 005884 as 'equivalent', which means that they have the same meaning
 The codes 3293 and 3964 are both mapped to 005935 as 'equivalent', which means that they have the same meaning
 The codes 3303 and 3355 are both mapped to 004570 as 'equivalent', which means that they have the same meaning
-The codes 331 and 3903 are both mapped to AER101 as 'equivalent', which means that they have the same meaning
 The codes 3318 and 3386 are both mapped to 003316 as 'equivalent', which means that they have the same meaning
 The codes 3321 and 3344 are both mapped to 001669 as 'equivalent', which means that they have the same meaning
 The codes 3336 and 3414 are both mapped to 000898 as 'equivalent', which means that they have the same meaning
@@ -1488,106 +1470,44 @@ The codes 3694 and 3695 are both mapped to 007182 as 'equivalent', which means t
 The codes 378 and 3094 are both mapped to 004272 as 'equivalent', which means that they have the same meaning
 The codes 3814 and 4216 are both mapped to 003621 as 'equivalent', which means that they have the same meaning
 The codes 3827 and 3962 are both mapped to 003662 as 'equivalent', which means that they have the same meaning
-The codes 3875 and 3906 are both mapped to pharm-0001-0052 as 'equivalent', which means that they have the same meaning
-The codes 3877 and 3944 are both mapped to TAB110 as 'equivalent', which means that they have the same meaning
-The codes 3877 and 4070 are both mapped to TAB110 as 'equivalent', which means that they have the same meaning
-The codes 3881 and 3888 are both mapped to 404818005 as 'equivalent', which means that they have the same meaning
-The codes 3881 and 3901 are both mapped to 404818005 as 'equivalent', which means that they have the same meaning
-The codes 3881 and 3941 are both mapped to HRB101 as 'equivalent', which means that they have the same meaning
-The codes 3881 and 4108 are both mapped to HRB101 as 'equivalent', which means that they have the same meaning
 The codes 3882 and 3897 are both mapped to 008656 as 'equivalent', which means that they have the same meaning
-The codes 3884 and 3889 are both mapped to 37839007 as 'equivalent', which means that they have the same meaning
-The codes 3884 and 3899 are both mapped to 37839007 as 'equivalent', which means that they have the same meaning
-The codes 3884 and 4071 are both mapped to LYO209 as 'equivalent', which means that they have the same meaning
-The codes 3886 and 3905 are both mapped to 418401004 as 'equivalent', which means that they have the same meaning
-The codes 3892 and 3900 are both mapped to 72607000 as 'equivalent', which means that they have the same meaning
-The codes 3897 and 3935 are both mapped to LOM101 as 'equivalent', which means that they have the same meaning
-The codes 3901 and 3993 are both mapped to SOL133 as 'equivalent', which means that they have the same meaning
-The codes 3904 and 3926 are both mapped to SLT102 as 'equivalent', which means that they have the same meaning
 The codes 3905 and 4277 are both mapped to 007642 as 'equivalent', which means that they have the same meaning
-The codes 3910 and 4097 are both mapped to LYO101 as 'equivalent', which means that they have the same meaning
-The codes 3914 and 4055 are both mapped to SOL113 as 'equivalent', which means that they have the same meaning
-The codes 3920 and 3951 are both mapped to SUS104 as 'equivalent', which means that they have the same meaning
 The codes 3940 and 4021 are both mapped to 000130 as 'equivalent', which means that they have the same meaning
-The codes 3973 and 4129 are both mapped to SUS119 as 'equivalent', which means that they have the same meaning
-The codes 3983 and 3991 are both mapped to SOL147 as 'equivalent', which means that they have the same meaning
-The codes 3995 and 4159 are both mapped to SPR104 as 'equivalent', which means that they have the same meaning
 The codes 4 and 2331 are both mapped to 000431 as 'equivalent', which means that they have the same meaning
 The codes 4 and 3315 are both mapped to 000431 as 'equivalent', which means that they have the same meaning
-The codes 4 and 3894 are both mapped to 372472002 as 'equivalent', which means that they have the same meaning
-The codes 4 and 4120 are both mapped to TAB117 as 'equivalent', which means that they have the same meaning
-The codes 4003 and 4042 are both mapped to SOL107 as 'equivalent', which means that they have the same meaning
-The codes 4025 and 4126 are both mapped to LOZ101 as 'equivalent', which means that they have the same meaning
-The codes 4026 and 4128 are both mapped to TAB116 as 'equivalent', which means that they have the same meaning
-The codes 405 and 3918 are both mapped to LYO221 as 'equivalent', which means that they have the same meaning
-The codes 405 and 3937 are both mapped to LYO221 as 'equivalent', which means that they have the same meaning
 The codes 410 and 3102 are both mapped to 000983 as 'equivalent', which means that they have the same meaning
-The codes 4114 and 4122 are both mapped to DRO107 as 'equivalent', which means that they have the same meaning
-The codes 4114 and 4131 are both mapped to DRO107 as 'equivalent', which means that they have the same meaning
-The codes 413 and 3962 are both mapped to SHA101 as 'equivalent', which means that they have the same meaning
 The codes 424 and 3178 are both mapped to 001588 as 'equivalent', which means that they have the same meaning
-The codes 435 and 3896 are both mapped to 447694001 as 'equivalent', which means that they have the same meaning
 The codes 443 and 2927 are both mapped to 006795 as 'equivalent', which means that they have the same meaning
 The codes 489 and 2084 are both mapped to 004048 as 'equivalent', which means that they have the same meaning
-The codes 493 and 3931 are both mapped to SOL135 as 'equivalent', which means that they have the same meaning
-The codes 493 and 3964 are both mapped to SOL135 as 'equivalent', which means that they have the same meaning
-The codes 493 and 3970 are both mapped to SOL135 as 'equivalent', which means that they have the same meaning
-The codes 5 and 8 are both mapped to TAB118 as 'equivalent', which means that they have the same meaning
-The codes 50 and 4063 are both mapped to POW165 as 'equivalent', which means that they have the same meaning
-The codes 50 and 53 are both mapped to POW165 as 'equivalent', which means that they have the same meaning
 The codes 504 and 1910 are both mapped to 003068 as 'equivalent', which means that they have the same meaning
 The codes 507 and 2267 are both mapped to 008408 as 'equivalent', which means that they have the same meaning
 The codes 507 and 2983 are both mapped to 008408 as 'equivalent', which means that they have the same meaning
 The codes 536 and 3931 are both mapped to 004601 as 'equivalent', which means that they have the same meaning
 The codes 537 and 5831 are both mapped to 008850 as 'equivalent', which means that they have the same meaning
 The codes 55 and 4014 are both mapped to 008597 as 'equivalent', which means that they have the same meaning
-The codes 559 and 3921 are both mapped to CON126 as 'equivalent', which means that they have the same meaning
-The codes 559 and 3927 are both mapped to CON126 as 'equivalent', which means that they have the same meaning
-The codes 559 and 3936 are both mapped to CON126 as 'equivalent', which means that they have the same meaning
-The codes 559 and 3986 are both mapped to CON126 as 'equivalent', which means that they have the same meaning
-The codes 56 and 3878 are both mapped to 16857009 as 'equivalent', which means that they have the same meaning
-The codes 56 and 4078 are both mapped to POW219 as 'equivalent', which means that they have the same meaning
-The codes 56 and 4118 are both mapped to POW219 as 'equivalent', which means that they have the same meaning
-The codes 6 and 3878 are both mapped to TAB113 as 'equivalent', which means that they have the same meaning
-The codes 6 and 4110 are both mapped to TAB113 as 'equivalent', which means that they have the same meaning
-The codes 6 and 7 are both mapped to TAB113 as 'equivalent', which means that they have the same meaning
 The codes 60 and 2706 are both mapped to 006591 as 'equivalent', which means that they have the same meaning
 The codes 60 and 2870 are both mapped to 006591 as 'equivalent', which means that they have the same meaning
 The codes 60 and 3223 are both mapped to 006591 as 'equivalent', which means that they have the same meaning
 The codes 61 and 3047 are both mapped to 000668 as 'equivalent', which means that they have the same meaning
 The codes 61 and 64 are both mapped to 000668 as 'equivalent', which means that they have the same meaning
-The codes 610 and 3872 are both mapped to 46713006 as 'equivalent', which means that they have the same meaning
 The codes 62 and 3784 are both mapped to 008574 as 'equivalent', which means that they have the same meaning
-The codes 622 and 4088 are both mapped to SPR105 as 'equivalent', which means that they have the same meaning
 The codes 63 and 3195 are both mapped to 000453 as 'equivalent', which means that they have the same meaning
-The codes 64 and 69 are both mapped to CAP101 as 'equivalent', which means that they have the same meaning
 The codes 641 and 1918 are both mapped to 005627 as 'equivalent', which means that they have the same meaning
 The codes 644 and 2570 are both mapped to 003266 as 'equivalent', which means that they have the same meaning
 The codes 65 and 2332 are both mapped to 005462 as 'equivalent', which means that they have the same meaning
 The codes 65 and 4317 are both mapped to 005462 as 'equivalent', which means that they have the same meaning
-The codes 68 and 3998 are both mapped to SUP102 as 'equivalent', which means that they have the same meaning
-The codes 68 and 4033 are both mapped to SUP102 as 'equivalent', which means that they have the same meaning
 The codes 7 and 2341 are both mapped to 003331 as 'equivalent', which means that they have the same meaning
 The codes 71 and 2478 are both mapped to 008568 as 'equivalent', which means that they have the same meaning
 The codes 71 and 2697 are both mapped to 008568 as 'equivalent', which means that they have the same meaning
-The codes 73 and 3885 are both mapped to SOL122 as 'equivalent', which means that they have the same meaning
-The codes 73 and 3905 are both mapped to SOL122 as 'equivalent', which means that they have the same meaning
-The codes 73 and 3948 are both mapped to SOL122 as 'equivalent', which means that they have the same meaning
 The codes 76 and 2945 are both mapped to 007180 as 'equivalent', which means that they have the same meaning
-The codes 76 and 3882 are both mapped to SYR101 as 'equivalent', which means that they have the same meaning
-The codes 76 and 4052 are both mapped to SYR101 as 'equivalent', which means that they have the same meaning
 The codes 77 and 2299 are both mapped to 003650 as 'equivalent', which means that they have the same meaning
 The codes 77 and 3134 are both mapped to 003650 as 'equivalent', which means that they have the same meaning
 The codes 772 and 2463 are both mapped to 003743 as 'equivalent', which means that they have the same meaning
 The codes 78 and 2613 are both mapped to 008547 as 'equivalent', which means that they have the same meaning
 The codes 79 and 3619 are both mapped to 004816 as 'equivalent', which means that they have the same meaning
 The codes 80 and 1961 are both mapped to 001995 as 'equivalent', which means that they have the same meaning
-The codes 807 and 4061 are both mapped to CRE102 as 'equivalent', which means that they have the same meaning
 The codes 84 and 4782 are both mapped to 005325 as 'equivalent', which means that they have the same meaning
-The codes 87 and 162 are both mapped to 6064005 as 'equivalent', which means that they have the same meaning
-The codes 906 and 4100 are both mapped to LYO205 as 'equivalent', which means that they have the same meaning
 The codes 92 and 2075 are both mapped to 008770 as 'equivalent', which means that they have the same meaning
-The codes 95 and 4115 are both mapped to TAB105 as 'equivalent', which means that they have the same meaning
 The codes 97 and 1926 are both mapped to 003225 as 'equivalent', which means that they have the same meaning
 The codes 97 and 2082 are both mapped to 003225 as 'equivalent', which means that they have the same meaning
 The codes 97 and 6020 are both mapped to 003225 as 'equivalent', which means that they have the same meaning
@@ -1596,6 +1516,87 @@ The codes 99 and 2370 are both mapped to 008522 as 'equivalent', which means tha
 The codes 99 and 4283 are both mapped to 008522 as 'equivalent', which means that they have the same meaning
 The codes before_bedtime and before_night are both mapped to HS as 'equivalent', which means that they have the same meaning
 The codes day and full_day are both mapped to d as 'equivalent', which means that they have the same meaning
+The codes rec0Id0hj0WOWaSq9 and recshuUKTtx8DuDJk are both mapped to LYO209 as 'equivalent', which means that they have the same meaning
+The codes rec12Tg3Rq6ik5hWv and reciQdvRYwWYLOcLs are both mapped to SUP103 as 'equivalent', which means that they have the same meaning
+The codes rec38Dj1LtnJevYXn and recf9atUkwVXJZ7o0 are both mapped to SLT102 as 'equivalent', which means that they have the same meaning
+The codes rec5KRuAUULKKYXKg and rec8VjJuwz3DnGGx5 are both mapped to HRB101 as 'equivalent', which means that they have the same meaning
+The codes rec5KRuAUULKKYXKg and recsKEKmJfpqmlJHu are both mapped to HRB101 as 'equivalent', which means that they have the same meaning
+The codes rec5xPvTDtMv8zQqr and reclWojYDLyY0EYWV are both mapped to 46713006 as 'equivalent', which means that they have the same meaning
+The codes rec8ZevXgIhPz1h1d and recac9caAtVyeUs2B are both mapped to SHA101 as 'equivalent', which means that they have the same meaning
+The codes rec9jUQ8TsRgsFzYY and recXSzPBWxiIZqCKe are both mapped to 372472002 as 'equivalent', which means that they have the same meaning
+The codes recABDEkXNyXsAGaZ and recveeJbVfHn9NNui are both mapped to DRO107 as 'equivalent', which means that they have the same meaning
+The codes recAytaVv2EiuugAX and recErNjvJ3kvzlkGT are both mapped to LYO222 as 'equivalent', which means that they have the same meaning
+The codes recAytaVv2EiuugAX and recKVuuUmlo3VFmgp are both mapped to LYO222 as 'equivalent', which means that they have the same meaning
+The codes recAytaVv2EiuugAX and recTuqqQpjGqTNZFk are both mapped to LYO222 as 'equivalent', which means that they have the same meaning
+The codes recAytaVv2EiuugAX and recUNYsf3pxytbVwg are both mapped to LYO222 as 'equivalent', which means that they have the same meaning
+The codes recAytaVv2EiuugAX and recZe3jfkpf42uNmq are both mapped to LYO222 as 'equivalent', which means that they have the same meaning
+The codes recAytaVv2EiuugAX and recjCpkGwulT9S2hp are both mapped to LYO222 as 'equivalent', which means that they have the same meaning
+The codes recBQMAcpONMImbFR and recH2bBq54jkSEqMF are both mapped to TAB121 as 'equivalent', which means that they have the same meaning
+The codes recBQMAcpONMImbFR and recuyeP5HAzsYOfmr are both mapped to TAB121 as 'equivalent', which means that they have the same meaning
+The codes recC7owtOJkeQ3DJB and recKu4o9O9a1I50sF are both mapped to 6064005 as 'equivalent', which means that they have the same meaning
+The codes recCZs7cVK9YP1XGV and rec6J52KlaE6w1ZcU are both mapped to pharm-0001-0052 as 'equivalent', which means that they have the same meaning
+The codes recE6Zsh3pxEfQetA and recqCgQohRsnEIw7y are both mapped to LOM101 as 'equivalent', which means that they have the same meaning
+The codes recFmahNnJHAe8GHt and recqAxqg8eMcniANV are both mapped to 418401004 as 'equivalent', which means that they have the same meaning
+The codes recHMDiodDZoCEvgi and reclrr32UxGf4z68M are both mapped to LYO205 as 'equivalent', which means that they have the same meaning
+The codes recI2kuNo1gnuLWyh and recHkL25x7CInFV5K are both mapped to TAB117 as 'equivalent', which means that they have the same meaning
+The codes recK8tm8XdnKgxVRN and recuiriAavTydnNe6 are both mapped to TAB116 as 'equivalent', which means that they have the same meaning
+The codes recLqbBy1UFwTOm4q and reczotIBJT8rA1HhD are both mapped to LYO101 as 'equivalent', which means that they have the same meaning
+The codes recPO0VSB0wabCZPQ and recuaqV3UQLz8UOuU are both mapped to LOZ101 as 'equivalent', which means that they have the same meaning
+The codes recQra8yoe0LFLaWq and recbydbs4fxLwV080 are both mapped to SUP102 as 'equivalent', which means that they have the same meaning
+The codes recQra8yoe0LFLaWq and reciGSr7dCgFfvZk5 are both mapped to SUP102 as 'equivalent', which means that they have the same meaning
+The codes recRSmEAYZwspeLcU and rec1rDkKSYVUGmaB2 are both mapped to SYR101 as 'equivalent', which means that they have the same meaning
+The codes recRSmEAYZwspeLcU and recDY3922ujYZKkok are both mapped to SYR101 as 'equivalent', which means that they have the same meaning
+The codes recTPP32XmGXH5YlW and recXMpUQFMBEBgDzG are both mapped to SUS104 as 'equivalent', which means that they have the same meaning
+The codes recVGcLDGihE5Anaj and recW1kiG0QShEgreu are both mapped to 404818005 as 'equivalent', which means that they have the same meaning
+The codes recVGcLDGihE5Anaj and recYRGKTamchcluGl are both mapped to 404818005 as 'equivalent', which means that they have the same meaning
+The codes recVwwcahXsuzCami and recnXyCS2TEQye15C are both mapped to SOL113 as 'equivalent', which means that they have the same meaning
+The codes recW4bh8XmIe7Z1PU and recOSeW7J92aB1Qdb are both mapped to POW219 as 'equivalent', which means that they have the same meaning
+The codes recW4bh8XmIe7Z1PU and rechWln7TH10nwVBK are both mapped to POW219 as 'equivalent', which means that they have the same meaning
+The codes recZOmuAei3TFFs17 and recIVs0aeneCXDcGr are both mapped to POW177 as 'equivalent', which means that they have the same meaning
+The codes recZOmuAei3TFFs17 and recbovKb4qKNfnQDb are both mapped to POW177 as 'equivalent', which means that they have the same meaning
+The codes recap41urPe5YVkrU and rec3ObjIrKpxX0BuM are both mapped to SOL106 as 'equivalent', which means that they have the same meaning
+The codes reccQvuiTYt0oij1u and reckpyz07StTN8rXH are both mapped to SUS119 as 'equivalent', which means that they have the same meaning
+The codes reccTZhUc5KhYwFyj and recD3sxGUYPIqvIOn are both mapped to CON126 as 'equivalent', which means that they have the same meaning
+The codes reccTZhUc5KhYwFyj and recJRgtWqtmcRO2Ar are both mapped to CON126 as 'equivalent', which means that they have the same meaning
+The codes reccTZhUc5KhYwFyj and recQrsaypwRReuQCg are both mapped to CON126 as 'equivalent', which means that they have the same meaning
+The codes reccTZhUc5KhYwFyj and recXDXkK8TrMNV9h4 are both mapped to CON126 as 'equivalent', which means that they have the same meaning
+The codes reccf6vtsejqOHU5B and recFgiKsZy2DreAix are both mapped to 37839007 as 'equivalent', which means that they have the same meaning
+The codes reccf6vtsejqOHU5B and recirBfrs1XZnypOI are both mapped to 37839007 as 'equivalent', which means that they have the same meaning
+The codes recdzMYAv8CsHofU1 and rec39sL1wFfJmA9xc are both mapped to SOL135 as 'equivalent', which means that they have the same meaning
+The codes recdzMYAv8CsHofU1 and recJ9IZAu89BuEFGM are both mapped to SOL135 as 'equivalent', which means that they have the same meaning
+The codes recdzMYAv8CsHofU1 and recPZFR4ktzQIONH2 are both mapped to SOL135 as 'equivalent', which means that they have the same meaning
+The codes recgbOkZA7fD91qzN and rec6b3XBzqnKU52Zi are both mapped to SUS116 as 'equivalent', which means that they have the same meaning
+The codes recgbOkZA7fD91qzN and rec87zgj4o4wu7M5M are both mapped to SUS116 as 'equivalent', which means that they have the same meaning
+The codes recgbOkZA7fD91qzN and recLVVYEI8lDL7CeS are both mapped to SUS116 as 'equivalent', which means that they have the same meaning
+The codes recgbOkZA7fD91qzN and recUIUdtI4HFjWHzi are both mapped to SUS116 as 'equivalent', which means that they have the same meaning
+The codes reciBlR2LVqZDCsQP and recDE6aTaFvTtvWFe are both mapped to TAB110 as 'equivalent', which means that they have the same meaning
+The codes reciBlR2LVqZDCsQP and recRNLXpi2gZh2nar are both mapped to TAB110 as 'equivalent', which means that they have the same meaning
+The codes recjXWGGrOIUU7Mt1 and rec8xE0FgLAYTsJ4c are both mapped to SOL110 as 'equivalent', which means that they have the same meaning
+The codes recl4pRKhrgUFIIwK and recC53gz4hIzDZVQK are both mapped to SOL122 as 'equivalent', which means that they have the same meaning
+The codes recl4pRKhrgUFIIwK and recDMGXJrQO0atoYh are both mapped to SOL122 as 'equivalent', which means that they have the same meaning
+The codes recl4pRKhrgUFIIwK and recHcWWkGUMbm6tUO are both mapped to SOL122 as 'equivalent', which means that they have the same meaning
+The codes recmL4oYmpmOlKiIL and recxygXp3gEQrionx are both mapped to AER101 as 'equivalent', which means that they have the same meaning
+The codes recnE4LwVglKjSfVl and reckRM8sZrlG5SuEd are both mapped to TAB105 as 'equivalent', which means that they have the same meaning
+The codes recnSdjzXjpy5eAUt and recByzhY0b1990ViU are both mapped to SOL133 as 'equivalent', which means that they have the same meaning
+The codes reco4Cof0lvpRrc60 and recUjUUPpARdTPt3a are both mapped to SPR104 as 'equivalent', which means that they have the same meaning
+The codes reco6wyVl423QVDwV and rec4ZIM1r5OKJVaf0 are both mapped to 16857009 as 'equivalent', which means that they have the same meaning
+The codes recpmZHuhMuZEwIDz and rec1NRPGs3CuN8t3m are both mapped to SOL147 as 'equivalent', which means that they have the same meaning
+The codes recq35zACTekXrqBI and recXoWAPVIzqsvQqQ are both mapped to CAP101 as 'equivalent', which means that they have the same meaning
+The codes recq9nsLk6ZDCdiGs and recGQACihoahwit9Y are both mapped to 37161004 as 'equivalent', which means that they have the same meaning
+The codes recs8Cr61CeXmxAxV and recm13czZdsaXYjrD are both mapped to POW165 as 'equivalent', which means that they have the same meaning
+The codes recs8Cr61CeXmxAxV and recwj49dxH51Gpvse are both mapped to POW165 as 'equivalent', which means that they have the same meaning
+The codes recscbcJUadJ2DHzm and recL5hh8MwqhSbKJA are both mapped to LYO221 as 'equivalent', which means that they have the same meaning
+The codes recscbcJUadJ2DHzm and recs2Lw5jyQqQp4lK are both mapped to LYO221 as 'equivalent', which means that they have the same meaning
+The codes recslZoU5dLucUt9P and recbRFMAYEiJCXW27 are both mapped to CRE102 as 'equivalent', which means that they have the same meaning
+The codes recsnbCC4xsZXg2r9 and reczuiTVjSzgPEJAw are both mapped to 447694001 as 'equivalent', which means that they have the same meaning
+The codes rectPXGpt63EYRqVR and rec0dRU1zg8tqF1Aj are both mapped to SOL107 as 'equivalent', which means that they have the same meaning
+The codes recvryX7AlSu6l7HK and recl9jOu5sFlp6HkU are both mapped to GRA181 as 'equivalent', which means that they have the same meaning
+The codes recxfNjqgndi8WFFa and recUmmmoMcLWZLn16 are both mapped to 47625008 as 'equivalent', which means that they have the same meaning
+The codes recyP7zZjT3Fz1jlZ and rec7kJcI4QYMDgR5d are both mapped to 72607000 as 'equivalent', which means that they have the same meaning
+The codes recyhaMKmgwbuYqSU and rec6ohznrctGXD1xF are both mapped to 26643006 as 'equivalent', which means that they have the same meaning
+The codes recyszfFwqZcfIIw9 and rec7rgnYZfmWFcjoi are both mapped to TAB113 as 'equivalent', which means that they have the same meaning
+The codes recyszfFwqZcfIIw9 and rec9tzHObeVeOAuE4 are both mapped to TAB113 as 'equivalent', which means that they have the same meaning
+The codes recyszfFwqZcfIIw9 and recnhV8ID6mIaeiQV are both mapped to TAB113 as 'equivalent', which means that they have the same meaning
 
 # WHO ATC is not loaded in the build, so ConceptMap targets in it cannot be checked.
 The Target Code System http://www.whocc.no/atc|2026 is not fully defined and populated, and no targetScope is specified, so the target code checking will not be performed

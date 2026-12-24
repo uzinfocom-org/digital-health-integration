@@ -49,7 +49,7 @@ Misol: [example-ordinary-prescription](MedicationRequest-example-ordinary-prescr
 | Kurs davomiyligi | - | `30` `d` (UCUM) | `dosageInstruction.timing.repeat.boundsDuration` |
 | Qabul qilish vaqti | [EventTimingVS](https://dhp.uz/fhir/core/ValueSet-event-timing-vs.html) | - | `dosageInstruction.timing.repeat.when` |
 | Yuborish yo'li | [RouteCodeVS](https://dhp.uz/fhir/core/ValueSet-route-code-vs.html) | `SNOMED CT#26643006` (Yutish, og'iz orqali) | `dosageInstruction.route` |
-| Usul | [DMEDPrescriptionRouteVS](ValueSet-dmed-prescription-route-vs.html) | - | `dosageInstruction.method` |
+| Usul | [DMEDPrescriptionRouteAirtableVS](ValueSet-dmed-prescription-route-airtable-vs.html) | - | `dosageInstruction.method` |
 | Doza | [MedicationTotalVolumeUnitsVS](https://dhp.uz/fhir/core/ValueSet-medication-total-volume-units-vs.html) | `1` `medication-total-volume-local-units-cs#piece` (dona) | `dosageInstruction.doseAndRate.doseQuantity` |
 | Bemor uchun ko'rsatma | - | `Take one tablet three times a day for 30 days.` | `dosageInstruction.patientInstruction` |
 | Umumiy miqdor | [MedicationTotalVolumeUnitsVS](https://dhp.uz/fhir/core/ValueSet-medication-total-volume-units-vs.html) | `90` `piece` | `dispenseRequest.quantity` |
@@ -215,8 +215,8 @@ Ushbu ConceptMap lar DMED kodlarini o'tkazadi. Faqat shubhasiz mosliklar e'lon q
 | Retsept turi | [DMED retsept turi](ConceptMap-dmed-prescription-type-to-medication-request-category.html) | `outpatient` va UZ Core remburslanadigan buyurtma | 2 dan 2 |
 | Retsept holati | [DMED retsept holati](ConceptMap-dmed-prescription-status-to-medication-request-status.html) | MedicationRequest holati | 9 dan 8; imzolanmagani hech qachon yuborilmaydi |
 | XPN | [DMED XPN](ConceptMap-dmed-prescription-inn-to-medication-classification-cm.html) | UZ Core XPN, aks holda WHO ATC | 1 171 XPN va 2 616 ATC: amaldagi savdo nomlari bor barcha XPN, hech bir ATC kodi mos kelmaydigan 8 tasidan tashqari |
-| Dori shakli | [DMED dori shakli](ConceptMap-dmed-prescription-dose-form-to-medication-doseform-cm.html) | UZ Core dori shakli | 372 dan 369 |
-| Yuborish yo'li | [DMED yuborish yo'li](ConceptMap-dmed-prescription-route-to-fhir-route.html) | SNOMED CT yoki UZ Core yo'li, aks holda `dosageInstruction.method` | 56 dan 51; qolgan 5 tasi usulni nomlaydi va `method` ga yoziladi |
+| Dori shakli | [DMED dori shakli](ConceptMap-dmed-prescription-dose-form-to-medication-doseform-cm.html) | UZ Core dori shakli | `airtable_id` bo'yicha 374 dan 370; yana 2 ta DMED shaklida hali `airtable_id` yo'q |
+| Yuborish yo'li | [DMED yuborish yo'li](ConceptMap-dmed-prescription-route-to-fhir-route.html) | SNOMED CT yoki UZ Core yo'li, aks holda `dosageInstruction.method` | `airtable_id` bo'yicha 57 dan 52; qolgan 5 tasi usulni nomlaydi va `method` ga yoziladi |
 | Qabul qilish vaqti | [DMED qabul qilish vaqti](ConceptMap-dmed-prescription-receive-mode-to-event-timing.html) | `timing.repeat.when` | 7 dan 6; "istalgan vaqtda" `when` yubormaydi |
 | Chastota davri | [DMED chastota davri](ConceptMap-dmed-prescription-frequency-period-to-units-of-time.html) | `timing.repeat.periodUnit` | 4 dan 4 |
 | Bekor qilish sababi | [DMED bekor qilish sababi](ConceptMap-dmed-prescription-cancellation-reason-to-status-reason.html) | SNOMED CT, aks holda `statusReason.text` | 2 dan 1; "boshqa" faqat matn bilan yuboriladi |

@@ -1,8 +1,16 @@
 ### Ishlab chiqilmoqda
 
+#### Qo'shildi
+
+[airtable_id bo'yicha DMED dori shakllari](CodeSystem-dmed-prescription-dose-form-airtable-cs.html) va [airtable_id bo'yicha DMED yuborish yo'llari](CodeSystem-dmed-prescription-route-airtable-cs.html) qiymatlar to'plamlari bilan DMED shakllari va yo'llarini barcha DMED muhitlarida bir xil bo'lgan `airtable_id` bo'yicha rus, o'zbek va ingliz nomlari bilan kodlaydi.
+
 #### O'zgartirildi
 
 [Donorni chetlatish sabablari](CodeSystem-donor-deferral-reason-cs.html) ro‘yxatiga brutsellyozga (`donrsn-0001-00043`, `donrsn-0001-00044`) va bezgakka (`donrsn-0001-00045`, `donrsn-0001-00046`) tekshiruvlarning ijobiy va shubhali natijalari qo‘shildi.
+
+#### Buzuvchi o'zgarishlar
+
+[DMED dori shakli](ConceptMap-dmed-prescription-dose-form-to-medication-doseform-cm.html) va [DMED yuborish yo'li](ConceptMap-dmed-prescription-route-to-fhir-route.html) ConceptMap lari DMED qiymatlarini ichki yozuv raqami o'rniga `airtable_id` bo'yicha moslaydi, `dosageInstruction.method` esa yo'lning `airtable_id` sini saqlaydi. Shakllar mosligiga Система вагинальная терапевтическая, Порошок для инъекций va Гель офтальмологический qo'shildi, Тест-полоски mossiz qoldirildi, `airtable_id` si hali yo'q ikki shakl kiritilmadi; yo'llar mosligiga Внутривенное введение qo'shildi. Ichki yozuv raqami bilan kodlangan `dmed-prescription-dose-form-cs` va `dmed-prescription-route-cs` kod tizimlari va ularning qiymatlar to'plamlari olib tashlandi.
 
 ### Versiya 0.16.1
 

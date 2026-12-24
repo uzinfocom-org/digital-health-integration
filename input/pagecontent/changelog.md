@@ -1,8 +1,16 @@
 ### In development
 
+#### Added
+
+[DMED prescription dose form by airtable_id](CodeSystem-dmed-prescription-dose-form-airtable-cs.html) and [DMED prescription route by airtable_id](CodeSystem-dmed-prescription-route-airtable-cs.html), with their value sets, code DMED dose forms and routes by their `airtable_id`, which is the same on every DMED environment, with Russian, Uzbek and English names.
+
 #### Changed
 
 [Donor deferral reasons](CodeSystem-donor-deferral-reason-cs.html) now include positive and inconclusive test results for brucellosis (`donrsn-0001-00043`, `donrsn-0001-00044`) and malaria (`donrsn-0001-00045`, `donrsn-0001-00046`).
+
+#### Breaking changes
+
+The [DMED dose form](ConceptMap-dmed-prescription-dose-form-to-medication-doseform-cm.html) and [DMED route](ConceptMap-dmed-prescription-route-to-fhir-route.html) ConceptMaps map DMED values by `airtable_id` instead of the internal record number, and `dosageInstruction.method` carries the route `airtable_id`. The dose form map adds Система вагинальная терапевтическая, Порошок для инъекций and Гель офтальмологический, leaves Тест-полоски unmapped, and leaves out two forms that have no `airtable_id` yet; the route map adds Внутривенное введение. The code systems `dmed-prescription-dose-form-cs` and `dmed-prescription-route-cs` and their value sets, coded by the internal record number, are removed.
 
 ### Version 0.16.1
 
