@@ -93,7 +93,8 @@ Example: [example-prescription-medication](Medication-example-prescription-medic
 
 | Information to record | Value set | Example code | Stored in |
 | :--- | :--- | :--- | :--- |
-| DMED trade name | - | `48210` | `identifier[dmedMedication]` |
+| DMED trade name | - | `recExampleTN00001` | `identifier[dmedMedication]` |
+| Batch key | - | `recExampleTN00001-00b02da8fa99ecf7c5fb6ddf1919e987f21dfd7ddb5b5d53bcbd01044e7e37d7`, from [example-prescription-medication-batch](Medication-example-prescription-medication-batch.html) | `identifier[dmedMedication]` |
 | Registry box group | - | `102345` | `identifier[uzpharmBoxGroupID]` |
 | GTIN | - | `09506000134352`, from [example-prescription-medication-batch](Medication-example-prescription-medication-batch.html) | `identifier[globalTradeItemID]` |
 | Ward stock item | - | `222`, from [example-prescription-course-medication](Medication-example-prescription-course-medication.html) | `identifier` with system `https://dhp.uz/fhir/core/sid/prd/uz/dmed-treatment-item` |
@@ -107,7 +108,7 @@ Example: [example-prescription-medication](Medication-example-prescription-medic
 
 ### Signing the prescription (Provenance) {#signing-the-prescription}
 
-A Provenance records the doctor's signature of a prescription version. It is sent with the prescription when the prescription is signed, and again when it is signed after an edit; status changes and approvals are recorded in AuditEvent.
+The DMED integration does not send a Provenance, because DMED signs with a one-time code and has no digital signature. The doctor is in `MedicationRequest.requester`, the signing time in `MedicationRequest.authoredOn`, and each request to the DHP is recorded in AuditEvent. The profile below is for a system that has a digital signature.
 
 Profile: [PrescriptionProvenance](StructureDefinition-prescription-provenance.html)
 
@@ -198,7 +199,7 @@ Example: [example-prescription-administration](MedicationAdministration-example-
 
 ### Sending the data (Bundle) {#sending-the-data}
 
-A prescription is sent as a transaction Bundle with its Medication and Provenance, and a dispense with its batch Medication and ChargeItem, so that each is stored atomically. Each entry uses conditional create on its identifier, so a repeated delivery does not create duplicates; updates are version-aware.
+A prescription is sent as a transaction Bundle with its Medication, and a dispense with its batch Medication and ChargeItem, so that each is stored atomically. Each entry uses conditional create on its identifier, so a repeated delivery does not create duplicates; updates are version-aware.
 
 Example: [example-prescription-transaction](Bundle-example-prescription-transaction.html), [example-prescription-dispense-transaction](Bundle-example-prescription-dispense-transaction.html)
 
@@ -231,7 +232,7 @@ These resources are referenced by the records above.
 | Patient | [UZCorePatient](https://dhp.uz/fhir/core/StructureDefinition-uz-core-patient.html) | [example-prescription-patient](Patient-example-prescription-patient.html) | The patient the medicine is for (`subject`, `patient`, `receiver`) |
 | Condition | [UZCoreCondition](https://dhp.uz/fhir/core/StructureDefinition-uz-core-condition.html) | [example-prescription-condition](Condition-example-prescription-condition.html) | The indication of the ordinary prescription (`reason`) |
 | Condition | [UZCoreCondition](https://dhp.uz/fhir/core/StructureDefinition-uz-core-condition.html) | [example-reimbursement-condition](Condition-example-reimbursement-condition.html) | The diagnosis covered by the reimbursement programme (`reason`) |
-| Encounter | [UZCoreEncounter](https://dhp.uz/fhir/core/StructureDefinition-uz-core-encounter.html) | [example-prescription-appointment](Encounter-example-prescription-appointment.html) | The appointment a prescription or treatment course was created in (`encounter`) |
+| Encounter | [UZCoreEncounter](https://dhp.uz/fhir/core/StructureDefinition-uz-core-encounter.html) | [example-prescription-appointment](Encounter-example-prescription-appointment.html) | The appointment a prescription or treatment course was created in, found by its [DMED appointment identifier](NamingSystem-dmed-appointment-identifier-system.html) (`encounter`) |
 | CarePlan | [UZCoreCarePlan](https://dhp.uz/fhir/core/StructureDefinition-uz-core-careplan.html) | [example-prescription-treatment-course](CarePlan-example-prescription-treatment-course.html) | The treatment course an administration belongs to (`basedOn`) |
 | Organization | [UZCoreOrganization](https://dhp.uz/fhir/core/StructureDefinition-uz-core-organization.html) | [example-prescription-organization](Organization-example-prescription-organization.html) | The clinic of the prescriber, reviewer and nurse (`organization` of their roles) |
 | Organization | [UZCoreOrganization](https://dhp.uz/fhir/core/StructureDefinition-uz-core-organization.html) | [example-prescription-pharmacy](Organization-example-prescription-pharmacy.html) | The pharmacy (`organization` of the pharmacist role) |

@@ -94,7 +94,7 @@ Content-Type: application/fhir+json
 }
 ```
 
-Отправляйте Provenance в том же транзакционном Bundle, что и подписываемую версию рецепта, указав в `target` `fullUrl` рецепта, как в [транзакции рецепта](Bundle-example-prescription-transaction.html). У Provenance нет бизнес-идентификатора, и он не обновляется: подписание отредактированного рецепта создаёт новый Provenance.
+Отправляйте Provenance в том же транзакционном Bundle, что и подписываемую версию рецепта, указав в `target` `fullUrl` рецепта. У Provenance нет бизнес-идентификатора, и он не обновляется: подписание отредактированного рецепта создаёт новый Provenance.
 
 Параметры поиска соответствуют [FHIR R5 Provenance](https://hl7.org/fhir/R5/provenance.html#search).
 

@@ -95,7 +95,8 @@ Misol: [example-prescription-medication](Medication-example-prescription-medicat
 
 | Qayd etiladigan ma'lumot | Ma'lumotnoma | Misol kodi | Qayerda saqlanadi |
 | :--- | :--- | :--- | :--- |
-| DMED savdo nomi | - | `48210` | `identifier[dmedMedication]` |
+| DMED savdo nomi | - | `recExampleTN00001` | `identifier[dmedMedication]` |
+| Partiya kaliti | - | `recExampleTN00001-00b02da8fa99ecf7c5fb6ddf1919e987f21dfd7ddb5b5d53bcbd01044e7e37d7`, [example-prescription-medication-batch](Medication-example-prescription-medication-batch.html) dan | `identifier[dmedMedication]` |
 | Reyestr qadoq guruhi | - | `102345` | `identifier[uzpharmBoxGroupID]` |
 | GTIN | - | `09506000134352`, [example-prescription-medication-batch](Medication-example-prescription-medication-batch.html) dan | `identifier[globalTradeItemID]` |
 | Bo'lim ombori pozitsiyasi | - | `222`, [example-prescription-course-medication](Medication-example-prescription-course-medication.html) dan | `https://dhp.uz/fhir/core/sid/prd/uz/dmed-treatment-item` tizimli `identifier` |
@@ -109,7 +110,7 @@ Misol: [example-prescription-medication](Medication-example-prescription-medicat
 
 ### Retseptni imzolash (Provenance) {#signing-the-prescription}
 
-Provenance shifokorning retsept versiyasiga qo'ygan imzosini qayd etadi. U retsept imzolanganda retsept bilan birga, tahrirdan keyin imzolanganda esa yana yuboriladi; holat o'zgarishlari va tasdiqlashlar AuditEvent da qayd etiladi.
+DMED integratsiyasi Provenance yubormaydi: DMED da retsept bir martalik kod bilan imzolanadi, raqamli imzo yo'q. Shifokor `MedicationRequest.requester` da, imzolangan vaqt `MedicationRequest.authoredOn` da ko'rsatiladi, DHP ga har bir so'rov esa AuditEvent da qayd etiladi. Quyidagi profil raqamli imzosi bor tizimlar uchun.
 
 Profil: [PrescriptionProvenance](StructureDefinition-prescription-provenance.html)
 
@@ -200,7 +201,7 @@ Misol: [example-prescription-administration](MedicationAdministration-example-pr
 
 ### Ma'lumotlarni yuborish (Bundle) {#sending-the-data}
 
-Retsept Medication va Provenance bilan, dori berish esa partiya Medication i va ChargeItem bilan tranzaksiya Bundle ida yuboriladi, shunda har biri atomar saqlanadi. Har bir yozuv identifikator bo'yicha shartli yaratishdan foydalanadi, shuning uchun qayta yetkazish dublikat yaratmaydi; yangilanishlar versiyani hisobga oladi.
+Retsept Medication bilan, dori berish esa partiya Medication i va ChargeItem bilan tranzaksiya Bundle ida yuboriladi, shunda har biri atomar saqlanadi. Har bir yozuv identifikator bo'yicha shartli yaratishdan foydalanadi, shuning uchun qayta yetkazish dublikat yaratmaydi; yangilanishlar versiyani hisobga oladi.
 
 Misol: [example-prescription-transaction](Bundle-example-prescription-transaction.html), [example-prescription-dispense-transaction](Bundle-example-prescription-dispense-transaction.html)
 
@@ -233,7 +234,7 @@ Yuqoridagi yozuvlar ushbu resurslarga havola qiladi.
 | Patient | [UZCorePatient](https://dhp.uz/fhir/core/StructureDefinition-uz-core-patient.html) | [example-prescription-patient](Patient-example-prescription-patient.html) | Dori mo'ljallangan bemor (`subject`, `patient`, `receiver`) |
 | Condition | [UZCoreCondition](https://dhp.uz/fhir/core/StructureDefinition-uz-core-condition.html) | [example-prescription-condition](Condition-example-prescription-condition.html) | Oddiy retseptning ko'rsatmasi (`reason`) |
 | Condition | [UZCoreCondition](https://dhp.uz/fhir/core/StructureDefinition-uz-core-condition.html) | [example-reimbursement-condition](Condition-example-reimbursement-condition.html) | Remburslash dasturi qoplaydigan tashxis (`reason`) |
-| Encounter | [UZCoreEncounter](https://dhp.uz/fhir/core/StructureDefinition-uz-core-encounter.html) | [example-prescription-appointment](Encounter-example-prescription-appointment.html) | Retsept yoki davolash kursi yaratilgan qabul (`encounter`) |
+| Encounter | [UZCoreEncounter](https://dhp.uz/fhir/core/StructureDefinition-uz-core-encounter.html) | [example-prescription-appointment](Encounter-example-prescription-appointment.html) | Retsept yoki davolash kursi yaratilgan qabul, [DMED qabul identifikatori](NamingSystem-dmed-appointment-identifier-system.html) bo'yicha topiladi (`encounter`) |
 | CarePlan | [UZCoreCarePlan](https://dhp.uz/fhir/core/StructureDefinition-uz-core-careplan.html) | [example-prescription-treatment-course](CarePlan-example-prescription-treatment-course.html) | Dori yuborish tegishli bo'lgan davolash kursi (`basedOn`) |
 | Organization | [UZCoreOrganization](https://dhp.uz/fhir/core/StructureDefinition-uz-core-organization.html) | [example-prescription-organization](Organization-example-prescription-organization.html) | Retsept yozgan shifokor, tekshiruvchi va hamshiraning poliklinikasi (ularning rollaridagi `organization`) |
 | Organization | [UZCoreOrganization](https://dhp.uz/fhir/core/StructureDefinition-uz-core-organization.html) | [example-prescription-pharmacy](Organization-example-prescription-pharmacy.html) | Dorixona (farmatsevt rolidagi `organization`) |

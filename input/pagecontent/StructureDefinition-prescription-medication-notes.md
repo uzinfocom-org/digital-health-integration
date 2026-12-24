@@ -13,8 +13,7 @@ GET [base]/Medication/[id]/_history
 
 ```http
 GET [base]/Medication?identifier=https://dhp.uz/fhir/core/sid/prd/uz/dmed-medication%7C[value]
-GET [base]/Medication?identifier=https://uzpharminfo.uz/boxGroupId%7C[value]&lot-number:missing=true
-GET [base]/Medication?identifier=https://uzpharminfo.uz/boxGroupId%7C[value]&lot-number=[lot]
+GET [base]/Medication?identifier=https://uzpharminfo.uz/boxGroupId%7C[value]
 GET [base]/Medication?code=https://terminology.dhp.uz/fhir/core/CodeSystem/inn-medication-name-cs%7C005325
 ```
 
@@ -40,7 +39,7 @@ If-None-Exist: identifier=https://uzpharminfo.uz/boxGroupId%7C102345&lot-number:
     {
       "use": "official",
       "system": "https://dhp.uz/fhir/core/sid/prd/uz/dmed-medication",
-      "value": "48210"
+      "value": "recExampleTN00001"
     },
     {
       "system": "https://uzpharminfo.uz/boxGroupId",
@@ -74,7 +73,7 @@ If-None-Exist: identifier=https://uzpharminfo.uz/boxGroupId%7C102345&lot-number:
 ```http
 POST [base]/Medication
 Content-Type: application/fhir+json
-If-None-Exist: identifier=https://uzpharminfo.uz/boxGroupId%7C102345&lot-number=PCM-0926
+If-None-Exist: identifier=https://dhp.uz/fhir/core/sid/prd/uz/dmed-medication%7CrecExampleTN00001-00b02da8fa99ecf7c5fb6ddf1919e987f21dfd7ddb5b5d53bcbd01044e7e37d7
 ```
 
 ```json
@@ -91,7 +90,7 @@ If-None-Exist: identifier=https://uzpharminfo.uz/boxGroupId%7C102345&lot-number=
     {
       "use": "official",
       "system": "https://dhp.uz/fhir/core/sid/prd/uz/dmed-medication",
-      "value": "48210"
+      "value": "recExampleTN00001-00b02da8fa99ecf7c5fb6ddf1919e987f21dfd7ddb5b5d53bcbd01044e7e37d7"
     },
     {
       "system": "https://uzpharminfo.uz/boxGroupId",
@@ -124,7 +123,7 @@ If-None-Exist: identifier=https://uzpharminfo.uz/boxGroupId%7C102345&lot-number=
 }
 ```
 
-The registry product and its batches carry the same identifiers, so the condition also checks the lot number: `lot-number:missing=true` matches only the product, and `lot-number=[lot]` only that batch. Every dispense of the batch then references the same Medication. `If-None-Exist` makes the create conditional on the business identifier: when a resource with that identifier already exists, the server does not create a second one, so a repeated delivery is safe. In a transaction Bundle the same query goes in `entry.request.ifNoneExist`, as in the [prescription transaction](Bundle-example-prescription-transaction.html).
+A trade name is found by its Pharmaceutical Committee registry box group ID among Medication resources without a lot number: the registry loads the product with that ID but without a DMED key, so a condition on the DMED key would create a duplicate. A batch shares the box group ID with its product, so it is found by its own DMED key: the Airtable record ID of the trade name, a hyphen and the lowercase hexadecimal SHA-256 of the lot number exactly as DMED holds it, in UTF-8. Every dispense of the batch then references the same Medication. `If-None-Exist` makes the create conditional on the business identifier: when a resource with that identifier already exists, the server does not create a second one, so a repeated delivery is safe. In a transaction Bundle the same query goes in `entry.request.ifNoneExist`, as in the [prescription transaction](Bundle-example-prescription-transaction.html).
 
 See the [CapabilityStatement](https://dhp.uz/fhir/core/en/CapabilityStatement-DHPCapabilityStatement.html) for the full list of supported search parameters.
 

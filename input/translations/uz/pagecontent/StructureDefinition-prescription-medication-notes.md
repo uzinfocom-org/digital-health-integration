@@ -15,8 +15,7 @@ GET [base]/Medication/[id]/_history
 
 ```http
 GET [base]/Medication?identifier=https://dhp.uz/fhir/core/sid/prd/uz/dmed-medication%7C[value]
-GET [base]/Medication?identifier=https://uzpharminfo.uz/boxGroupId%7C[value]&lot-number:missing=true
-GET [base]/Medication?identifier=https://uzpharminfo.uz/boxGroupId%7C[value]&lot-number=[lot]
+GET [base]/Medication?identifier=https://uzpharminfo.uz/boxGroupId%7C[value]
 GET [base]/Medication?code=https://terminology.dhp.uz/fhir/core/CodeSystem/inn-medication-name-cs%7C005325
 ```
 
@@ -42,7 +41,7 @@ If-None-Exist: identifier=https://uzpharminfo.uz/boxGroupId%7C102345&lot-number:
     {
       "use": "official",
       "system": "https://dhp.uz/fhir/core/sid/prd/uz/dmed-medication",
-      "value": "48210"
+      "value": "recExampleTN00001"
     },
     {
       "system": "https://uzpharminfo.uz/boxGroupId",
@@ -76,7 +75,7 @@ If-None-Exist: identifier=https://uzpharminfo.uz/boxGroupId%7C102345&lot-number:
 ```http
 POST [base]/Medication
 Content-Type: application/fhir+json
-If-None-Exist: identifier=https://uzpharminfo.uz/boxGroupId%7C102345&lot-number=PCM-0926
+If-None-Exist: identifier=https://dhp.uz/fhir/core/sid/prd/uz/dmed-medication%7CrecExampleTN00001-00b02da8fa99ecf7c5fb6ddf1919e987f21dfd7ddb5b5d53bcbd01044e7e37d7
 ```
 
 ```json
@@ -93,7 +92,7 @@ If-None-Exist: identifier=https://uzpharminfo.uz/boxGroupId%7C102345&lot-number=
     {
       "use": "official",
       "system": "https://dhp.uz/fhir/core/sid/prd/uz/dmed-medication",
-      "value": "48210"
+      "value": "recExampleTN00001-00b02da8fa99ecf7c5fb6ddf1919e987f21dfd7ddb5b5d53bcbd01044e7e37d7"
     },
     {
       "system": "https://uzpharminfo.uz/boxGroupId",
@@ -126,7 +125,7 @@ If-None-Exist: identifier=https://uzpharminfo.uz/boxGroupId%7C102345&lot-number=
 }
 ```
 
-Reyestr mahsuloti va uning partiyalari bir xil identifikatorlarga ega, shuning uchun shart partiya raqamini ham tekshiradi: `lot-number:missing=true` faqat mahsulotni, `lot-number=[lot]` esa faqat shu partiyani topadi. Shunda partiyaning barcha dori berishlari bir xil Medication ga murojaat qiladi. `If-None-Exist` yaratishni biznes identifikatoriga shartli qiladi: shu identifikatorli resurs allaqachon mavjud bo'lsa, server ikkinchisini yaratmaydi, shuning uchun takroriy yetkazish xavfsiz. Tranzaksiya Bundle ida xuddi shu so'rov `entry.request.ifNoneExist` da beriladi, [retsept tranzaksiyasi](Bundle-example-prescription-transaction.html) dagi kabi.
+Savdo nomi Farmatsevtika qo'mitasi reyestrining box group ID si bo'yicha partiya raqami bo'lmagan Medication resurslari orasidan topiladi: reyestr mahsulotni shu identifikator bilan, lekin DMED kalitisiz yuklaydi, shuning uchun DMED kaliti bo'yicha shart dublikat yaratar edi. Partiyada mahsulot bilan bir xil box group ID bor, shuning uchun partiya o'z DMED kaliti bo'yicha topiladi: savdo nomining Airtable yozuvi identifikatori, defis va partiya raqamining kichik harfli o'n oltilik SHA-256 qiymati; partiya raqami aynan DMED dagi kabi, UTF-8 da olinadi. Shunda partiyaning barcha dori berishlari bir xil Medication ga murojaat qiladi. `If-None-Exist` yaratishni biznes identifikatoriga shartli qiladi: shu identifikatorli resurs allaqachon mavjud bo'lsa, server ikkinchisini yaratmaydi, shuning uchun takroriy yetkazish xavfsiz. Tranzaksiya Bundle ida xuddi shu so'rov `entry.request.ifNoneExist` da beriladi, [retsept tranzaksiyasi](Bundle-example-prescription-transaction.html) dagi kabi.
 
 Qo'llab-quvvatlanadigan qidiruv parametrlarining to'liq ro'yxati [CapabilityStatement](https://dhp.uz/fhir/core/uz/CapabilityStatement-DHPCapabilityStatement.html) da keltirilgan.
 

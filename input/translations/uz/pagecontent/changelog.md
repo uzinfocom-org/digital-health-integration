@@ -1,8 +1,18 @@
 ### Ishlab chiqilmoqda
 
+#### Qo'shildi
+
+[DMED ishonchli shaxs identifikatori](NamingSystem-dmed-related-person-identifier-system.html) - retsept bo'yicha dorini olish ishonib topshirilgan shaxs uchun yangi identifikatorlar tizimi. Qiymat bemor va qarindoshning DMED dagi UUID larini birlashtiradi.
+
+[DMED qabul identifikatori](NamingSystem-dmed-appointment-identifier-system.html) retsept yoki davolash kursi yaratilgan qabul Encounter ini topish uchun ishlatiladigan `https://dhp.uz/fhir/core/sid/org/uz/dmed` tizimini tavsiflaydi. Qiymat - DMED dagi qabul ID si va `-appointment` qo'shimchasi.
+
 #### O'zgartirildi
 
 [Donorni chetlatish sabablari](CodeSystem-donor-deferral-reason-cs.html) ro‘yxatiga brutsellyozga (`donrsn-0001-00043`, `donrsn-0001-00044`) va bezgakka (`donrsn-0001-00045`, `donrsn-0001-00046`) tekshiruvlarning ijobiy va shubhali natijalari qo‘shildi.
+
+[Prescription Medication](StructureDefinition-prescription-medication.html) misollarida savdo nomi va uning partiyalari alohida `dmedMedication` kalitlariga ega. [Retsept tranzaksiyasi](Bundle-example-prescription-transaction.html) misoli savdo nomini reyestrning box group ID si va `lot-number:missing=true` bo'yicha topadi yoki yaratadi, chunki reyestr mahsulotlarni DMED kalitisiz yuklaydi, [dori berish tranzaksiyasi](Bundle-example-prescription-dispense-transaction.html) misoli esa partiyani o'z `dmedMedication` kaliti bo'yicha topadi yoki yaratadi.
+
+[Tranzaksiya misolida](Bundle-example-prescription-transaction.html) endi Provenance yo'q, [retsept](prescription.html#signing-the-prescription) sahifasida esa DMED integratsiyasi uni yubormasligi tushuntirilgan.
 
 ### Versiya 0.16.1
 

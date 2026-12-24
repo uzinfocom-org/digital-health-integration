@@ -1,8 +1,18 @@
 ### В разработке
 
+#### Добавлено
+
+[Идентификатор доверенного лица DMED](NamingSystem-dmed-related-person-identifier-system.html) - новая система идентификаторов для человека, которому доверено получить препарат по рецепту. Значение соединяет UUID пациента и UUID родственника в DMED.
+
+[Идентификатор приёма DMED](NamingSystem-dmed-appointment-identifier-system.html) описывает уже используемую систему `https://dhp.uz/fhir/core/sid/org/uz/dmed`, по которой находится Encounter приёма, на котором создан рецепт или курс лечения. Значение - ID приёма в DMED и суффикс `-appointment`.
+
 #### Изменено
 
 В справочник [«Причины отвода доноров»](CodeSystem-donor-deferral-reason-cs.html) добавлены положительные и сомнительные результаты исследований на бруцеллёз (`donrsn-0001-00043`, `donrsn-0001-00044`) и малярию (`donrsn-0001-00045`, `donrsn-0001-00046`).
+
+[Prescription Medication](StructureDefinition-prescription-medication.html): в примерах у торгового наименования и его партий разные ключи `dmedMedication`. Пример [транзакции рецепта](Bundle-example-prescription-transaction.html) находит или создаёт торговое наименование по box group ID реестра с `lot-number:missing=true`, потому что реестр загружает препараты без ключа DMED, а пример [отпуска](Bundle-example-prescription-dispense-transaction.html) находит или создаёт партию по её ключу `dmedMedication`.
+
+В [примере транзакции](Bundle-example-prescription-transaction.html) больше нет Provenance, а на странице [рецепта](prescription.html#signing-the-prescription) объяснено, что интеграция DMED его не отправляет.
 
 ### Версия 0.16.1
 

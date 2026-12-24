@@ -95,7 +95,8 @@ ConceptMap [причин отмены DMED](ConceptMap-dmed-prescription-cancell
 
 | Записываемая информация | Справочник | Пример кода | Где хранится |
 | :--- | :--- | :--- | :--- |
-| Торговое наименование DMED | - | `48210` | `identifier[dmedMedication]` |
+| Торговое наименование DMED | - | `recExampleTN00001` | `identifier[dmedMedication]` |
+| Ключ партии | - | `recExampleTN00001-00b02da8fa99ecf7c5fb6ddf1919e987f21dfd7ddb5b5d53bcbd01044e7e37d7`, из [example-prescription-medication-batch](Medication-example-prescription-medication-batch.html) | `identifier[dmedMedication]` |
 | Группа упаковок реестра | - | `102345` | `identifier[uzpharmBoxGroupID]` |
 | GTIN | - | `09506000134352`, из [example-prescription-medication-batch](Medication-example-prescription-medication-batch.html) | `identifier[globalTradeItemID]` |
 | Позиция склада отделения | - | `222`, из [example-prescription-course-medication](Medication-example-prescription-course-medication.html) | `identifier` с системой `https://dhp.uz/fhir/core/sid/prd/uz/dmed-treatment-item` |
@@ -109,7 +110,7 @@ ConceptMap [причин отмены DMED](ConceptMap-dmed-prescription-cancell
 
 ### Подписание рецепта (Provenance) {#signing-the-prescription}
 
-Provenance фиксирует подпись врача под версией рецепта. Он отправляется вместе с рецептом при подписании и повторно при подписании после изменения; изменения статуса и согласования фиксируются в AuditEvent.
+Интеграция DMED не отправляет Provenance: рецепт в DMED подписывают одноразовым кодом, цифровой подписи нет. Врач указан в `MedicationRequest.requester`, время подписи в `MedicationRequest.authoredOn`, а каждое обращение к DHP фиксируется в AuditEvent. Профиль ниже предназначен для систем, у которых есть цифровая подпись.
 
 Профиль: [PrescriptionProvenance](StructureDefinition-prescription-provenance.html)
 
@@ -200,7 +201,7 @@ MedicationAdministration фиксирует дозу, введённую мед�
 
 ### Отправка данных (Bundle) {#sending-the-data}
 
-Рецепт отправляется транзакционным Bundle вместе с Medication и Provenance, а отпуск - с Medication партии и ChargeItem, чтобы каждый сохранялся атомарно. Каждая запись использует условное создание по идентификатору, поэтому повторная доставка не создаёт дубликатов; обновления учитывают версию.
+Рецепт отправляется транзакционным Bundle вместе с Medication, а отпуск - с Medication партии и ChargeItem, чтобы каждый сохранялся атомарно. Каждая запись использует условное создание по идентификатору, поэтому повторная доставка не создаёт дубликатов; обновления учитывают версию.
 
 Пример: [example-prescription-transaction](Bundle-example-prescription-transaction.html), [example-prescription-dispense-transaction](Bundle-example-prescription-dispense-transaction.html)
 
@@ -233,7 +234,7 @@ MedicationAdministration фиксирует дозу, введённую мед�
 | Patient | [UZCorePatient](https://dhp.uz/fhir/core/StructureDefinition-uz-core-patient.html) | [example-prescription-patient](Patient-example-prescription-patient.html) | Пациент, для которого лекарство (`subject`, `patient`, `receiver`) |
 | Condition | [UZCoreCondition](https://dhp.uz/fhir/core/StructureDefinition-uz-core-condition.html) | [example-prescription-condition](Condition-example-prescription-condition.html) | Показание обычного рецепта (`reason`) |
 | Condition | [UZCoreCondition](https://dhp.uz/fhir/core/StructureDefinition-uz-core-condition.html) | [example-reimbursement-condition](Condition-example-reimbursement-condition.html) | Диагноз, покрываемый программой реимбурсации (`reason`) |
-| Encounter | [UZCoreEncounter](https://dhp.uz/fhir/core/StructureDefinition-uz-core-encounter.html) | [example-prescription-appointment](Encounter-example-prescription-appointment.html) | Приём, на котором создан рецепт или курс лечения (`encounter`) |
+| Encounter | [UZCoreEncounter](https://dhp.uz/fhir/core/StructureDefinition-uz-core-encounter.html) | [example-prescription-appointment](Encounter-example-prescription-appointment.html) | Приём, на котором создан рецепт или курс лечения, находится по [идентификатору приёма DMED](NamingSystem-dmed-appointment-identifier-system.html) (`encounter`) |
 | CarePlan | [UZCoreCarePlan](https://dhp.uz/fhir/core/StructureDefinition-uz-core-careplan.html) | [example-prescription-treatment-course](CarePlan-example-prescription-treatment-course.html) | Курс лечения, к которому относится введение (`basedOn`) |
 | Organization | [UZCoreOrganization](https://dhp.uz/fhir/core/StructureDefinition-uz-core-organization.html) | [example-prescription-organization](Organization-example-prescription-organization.html) | Поликлиника выписавшего врача, проверяющего и медсестры (`organization` их ролей) |
 | Organization | [UZCoreOrganization](https://dhp.uz/fhir/core/StructureDefinition-uz-core-organization.html) | [example-prescription-pharmacy](Organization-example-prescription-pharmacy.html) | Аптека (`organization` роли фармацевта) |

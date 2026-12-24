@@ -94,7 +94,7 @@ Content-Type: application/fhir+json
 }
 ```
 
-Provenance ni imzolanayotgan retsept versiyasi bilan bitta tranzaksiya Bundle ida yuboring, `target` da retseptning `fullUrl` ini ko'rsating, [retsept tranzaksiyasi](Bundle-example-prescription-transaction.html) dagi kabi. Provenance da biznes identifikatori yo'q va u yangilanmaydi: tahrirlangan retseptni imzolash yangi Provenance ni qayd etadi.
+Provenance ni imzolanayotgan retsept versiyasi bilan bitta tranzaksiya Bundle ida yuboring, `target` da retseptning `fullUrl` ini ko'rsating. Provenance da biznes identifikatori yo'q va u yangilanmaydi: tahrirlangan retseptni imzolash yangi Provenance ni qayd etadi.
 
 Qidiruv parametrlari [FHIR R5 Provenance](https://hl7.org/fhir/R5/provenance.html#search) dagi kabi.
 

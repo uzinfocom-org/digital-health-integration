@@ -92,7 +92,7 @@ Content-Type: application/fhir+json
 }
 ```
 
-Send the Provenance in the same transaction Bundle as the prescription version it signs, with `target` pointing to the prescription's `fullUrl`, as in the [prescription transaction](Bundle-example-prescription-transaction.html). A Provenance has no business identifier and is not updated: signing an edited prescription records a new Provenance.
+Send the Provenance in the same transaction Bundle as the prescription version it signs, with `target` pointing to the prescription's `fullUrl`. A Provenance has no business identifier and is not updated: signing an edited prescription records a new Provenance.
 
 The search parameters are those of [FHIR R5 Provenance](https://hl7.org/fhir/R5/provenance.html#search).
 

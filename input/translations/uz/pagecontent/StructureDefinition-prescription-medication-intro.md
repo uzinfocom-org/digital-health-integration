@@ -74,7 +74,7 @@ Shifokor retsept uchun tanlaydigan dori - Farmatsevtika qo'mitasi reyestri mahsu
     {
       "use": "official",
       "system": "https://dhp.uz/fhir/core/sid/prd/uz/dmed-medication",
-      "value": "48210"
+      "value": "recExampleTN00001"
     },
     {
       "system": "https://uzpharminfo.uz/boxGroupId",
@@ -103,7 +103,7 @@ Shifokor retsept uchun tanlaydigan dori - Farmatsevtika qo'mitasi reyestri mahsu
 }
 ```
 
-Birinchi identifikator - manba tizimidagi dori raqami, ikkinchisi - UZ Core da belgilangan reyestrdagi qadoqlar guruhi identifikatori. `meta.source` boshqa retsept resurslaridagi kabi manba tizimini ko'rsatadi. Nomlar ingliz tilida, shuning uchun resursda `language` `en` ga teng. Kombinatsiyalangan mahsulot `code` da ATX kodini, har bir tarkibiy qism esa `ingredient.item` da o'z XPN ini oladi.
+Birinchi identifikator - dorining DMED dagi kaliti, ikkinchisi - UZ Core da belgilangan reyestrdagi qadoqlar guruhi identifikatori. `meta.source` boshqa retsept resurslaridagi kabi manba tizimini ko'rsatadi. Nomlar ingliz tilida, shuning uchun resursda `language` `en` ga teng. Kombinatsiyalangan mahsulot `code` da ATX kodini, har bir tarkibiy qism esa `ingredient.item` da o'z XPN ini oladi.
 
 #### Topshirilgan partiya
 
@@ -123,7 +123,7 @@ Dorixona topshirgan partiya - xuddi shu mahsulot ma'lumotlari va partiya bilan a
     {
       "use": "official",
       "system": "https://dhp.uz/fhir/core/sid/prd/uz/dmed-medication",
-      "value": "48210"
+      "value": "recExampleTN00001-00b02da8fa99ecf7c5fb6ddf1919e987f21dfd7ddb5b5d53bcbd01044e7e37d7"
     },
     {
       "system": "https://uzpharminfo.uz/boxGroupId",
@@ -160,6 +160,6 @@ Dorixona topshirgan partiya - xuddi shu mahsulot ma'lumotlari va partiya bilan a
 }
 ```
 
-Bitta partiyaning barcha dori berishlari bir xil Medication ga murojaat qiladi: yangisini yaratishdan oldin uni reyestr identifikatori va partiya raqami bo'yicha toping. Davolash kursida ishlatiladigan [bo'lim zaxirasi birligi](Medication-example-prescription-course-medication.html) ham xuddi shunday quriladi, faqat reyestr identifikatorlari o'rniga bo'lim zaxirasi identifikatori bilan.
+Bitta partiyaning barcha dori berishlari bir xil Medication ga murojaat qiladi: yangisini yaratishdan oldin uni DMED kaliti bo'yicha toping. Davolash kursida ishlatiladigan [bo'lim zaxirasi birligi](Medication-example-prescription-course-medication.html) ham xuddi shunday quriladi, faqat reyestr identifikatorlari o'rniga bo'lim zaxirasi identifikatori bilan.
 
 API chaqiruvlari misollari ushbu sahifa pastidagi [Tez boshlash](#quick-start) bo'limida keltirilgan.

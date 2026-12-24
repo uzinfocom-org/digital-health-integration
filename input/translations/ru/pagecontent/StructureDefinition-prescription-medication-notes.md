@@ -15,8 +15,7 @@ GET [base]/Medication/[id]/_history
 
 ```http
 GET [base]/Medication?identifier=https://dhp.uz/fhir/core/sid/prd/uz/dmed-medication%7C[value]
-GET [base]/Medication?identifier=https://uzpharminfo.uz/boxGroupId%7C[value]&lot-number:missing=true
-GET [base]/Medication?identifier=https://uzpharminfo.uz/boxGroupId%7C[value]&lot-number=[lot]
+GET [base]/Medication?identifier=https://uzpharminfo.uz/boxGroupId%7C[value]
 GET [base]/Medication?code=https://terminology.dhp.uz/fhir/core/CodeSystem/inn-medication-name-cs%7C005325
 ```
 
@@ -42,7 +41,7 @@ If-None-Exist: identifier=https://uzpharminfo.uz/boxGroupId%7C102345&lot-number:
     {
       "use": "official",
       "system": "https://dhp.uz/fhir/core/sid/prd/uz/dmed-medication",
-      "value": "48210"
+      "value": "recExampleTN00001"
     },
     {
       "system": "https://uzpharminfo.uz/boxGroupId",
@@ -76,7 +75,7 @@ If-None-Exist: identifier=https://uzpharminfo.uz/boxGroupId%7C102345&lot-number:
 ```http
 POST [base]/Medication
 Content-Type: application/fhir+json
-If-None-Exist: identifier=https://uzpharminfo.uz/boxGroupId%7C102345&lot-number=PCM-0926
+If-None-Exist: identifier=https://dhp.uz/fhir/core/sid/prd/uz/dmed-medication%7CrecExampleTN00001-00b02da8fa99ecf7c5fb6ddf1919e987f21dfd7ddb5b5d53bcbd01044e7e37d7
 ```
 
 ```json
@@ -93,7 +92,7 @@ If-None-Exist: identifier=https://uzpharminfo.uz/boxGroupId%7C102345&lot-number=
     {
       "use": "official",
       "system": "https://dhp.uz/fhir/core/sid/prd/uz/dmed-medication",
-      "value": "48210"
+      "value": "recExampleTN00001-00b02da8fa99ecf7c5fb6ddf1919e987f21dfd7ddb5b5d53bcbd01044e7e37d7"
     },
     {
       "system": "https://uzpharminfo.uz/boxGroupId",
@@ -126,7 +125,7 @@ If-None-Exist: identifier=https://uzpharminfo.uz/boxGroupId%7C102345&lot-number=
 }
 ```
 
-Препарат из реестра и его партии имеют одни и те же идентификаторы, поэтому условие проверяет и номер партии: `lot-number:missing=true` находит только препарат, а `lot-number=[lot]` - только эту партию. Тогда все отпуски партии ссылаются на один и тот же Medication. `If-None-Exist` делает создание условным по бизнес-идентификатору: если ресурс с таким идентификатором уже существует, сервер не создаёт второй, поэтому повторная доставка безопасна. В транзакционном Bundle тот же запрос указывается в `entry.request.ifNoneExist`, как в [транзакции рецепта](Bundle-example-prescription-transaction.html).
+Торговое наименование ищется по box group ID реестра Фармкомитета среди Medication без номера партии: реестр загружает препарат с этим идентификатором, но без ключа DMED, поэтому условие по ключу DMED создало бы дубль. У партии тот же box group ID, что и у препарата, поэтому партия ищется по своему ключу DMED: идентификатор записи Airtable торгового наименования, дефис и SHA-256 номера партии строчными шестнадцатеричными цифрами; номер партии берётся точно как в DMED, в UTF-8. Тогда все отпуски партии ссылаются на один и тот же Medication. `If-None-Exist` делает создание условным по бизнес-идентификатору: если ресурс с таким идентификатором уже существует, сервер не создаёт второй, поэтому повторная доставка безопасна. В транзакционном Bundle тот же запрос указывается в `entry.request.ifNoneExist`, как в [транзакции рецепта](Bundle-example-prescription-transaction.html).
 
 Полный список поддерживаемых параметров поиска приведён в [CapabilityStatement](https://dhp.uz/fhir/core/ru/CapabilityStatement-DHPCapabilityStatement.html).
 

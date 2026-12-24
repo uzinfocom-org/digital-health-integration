@@ -72,7 +72,7 @@ The medicine a doctor chooses for a prescription is a Pharmaceutical Committee r
     {
       "use": "official",
       "system": "https://dhp.uz/fhir/core/sid/prd/uz/dmed-medication",
-      "value": "48210"
+      "value": "recExampleTN00001"
     },
     {
       "system": "https://uzpharminfo.uz/boxGroupId",
@@ -101,7 +101,7 @@ The medicine a doctor chooses for a prescription is a Pharmaceutical Committee r
 }
 ```
 
-The first identifier is the source system's medicine number and the second the registry box group identifier, which UZ Core defines. `meta.source` names the source system, as on the other prescription resources. The displays are in English, so the resource sets `language` to `en`. A combination product gets its ATC code in `code` and each component its own INN in `ingredient.item`.
+The first identifier is the DMED key of the medicine and the second the registry box group identifier, which UZ Core defines. `meta.source` names the source system, as on the other prescription resources. The displays are in English, so the resource sets `language` to `en`. A combination product gets its ATC code in `code` and each component its own INN in `ingredient.item`.
 
 #### A dispensed batch
 
@@ -121,7 +121,7 @@ The batch a pharmacy hands over is a separate Medication with the same product d
     {
       "use": "official",
       "system": "https://dhp.uz/fhir/core/sid/prd/uz/dmed-medication",
-      "value": "48210"
+      "value": "recExampleTN00001-00b02da8fa99ecf7c5fb6ddf1919e987f21dfd7ddb5b5d53bcbd01044e7e37d7"
     },
     {
       "system": "https://uzpharminfo.uz/boxGroupId",
@@ -158,6 +158,6 @@ The batch a pharmacy hands over is a separate Medication with the same product d
 }
 ```
 
-All dispenses of one batch reference the same Medication: find it by the registry identifier and lot number before creating a new one. The [ward stock item](Medication-example-prescription-course-medication.html) used in a treatment course is built the same way, with the ward stock identifier instead of the registry identifiers.
+All dispenses of one batch reference the same Medication: find it by its DMED key before creating a new one. The [ward stock item](Medication-example-prescription-course-medication.html) used in a treatment course is built the same way, with the ward stock identifier instead of the registry identifiers.
 
 For example API calls, see the [Quick Start](#quick-start) at the bottom of this page.

@@ -144,7 +144,7 @@ Title: "Example Prescription Medication - Registry Product"
 Description: "Paracetamol tablets: a DMED trade name with its Pharmaceutical Committee registry identifier."
 * meta.source = $dmed-prescription-source
 * language = #en
-* identifier[dmedMedication].value = "48210"
+* identifier[dmedMedication].value = "recExampleTN00001"
 * identifier[uzpharmBoxGroupID].value = "102345"
 * code = $inn-medication-name-cs#005325 "paracetamol"
 * status = #active
@@ -174,7 +174,7 @@ Title: "Example Prescription Medication - Dispensed Batch"
 Description: "The batch of paracetamol tablets actually dispensed, shared by all dispenses of this batch."
 * meta.source = $dmed-prescription-source
 * language = #en
-* identifier[dmedMedication].value = "48210"
+* identifier[dmedMedication].value = "recExampleTN00001-00b02da8fa99ecf7c5fb6ddf1919e987f21dfd7ddb5b5d53bcbd01044e7e37d7"
 * identifier[uzpharmBoxGroupID].value = "102345"
 * identifier[globalTradeItemID].value = "09506000134352"
 * code = $inn-medication-name-cs#005325 "paracetamol"
@@ -191,7 +191,7 @@ Title: "Example Prescription Medication - Reimbursed Product"
 Description: "Metformin tablets: a DMED trade name on the reimbursement list, with its Pharmaceutical Committee registry identifier."
 * meta.source = $dmed-prescription-source
 * language = #en
-* identifier[dmedMedication].value = "48377"
+* identifier[dmedMedication].value = "recExampleTN00002"
 * identifier[uzpharmBoxGroupID].value = "104512"
 * code = $inn-medication-name-cs#004274 "metformin"
 * status = #active
@@ -550,7 +550,7 @@ Instance: example-prescription-transaction
 InstanceOf: Bundle
 Usage: #example
 Title: "Example Bundle - Prescription Transaction"
-Description: "Atomic creation of a medication, an ordinary prescription and its signature provenance."
+Description: "Atomic creation of a medication and an ordinary prescription."
 * type = #transaction
 * timestamp = "2026-09-17T09:01:05+05:00"
 * entry[0]
@@ -567,18 +567,12 @@ Description: "Atomic creation of a medication, an ordinary prescription and its 
     * method = #POST
     * url = "MedicationRequest"
     * ifNoneExist = "identifier=https://dhp.uz/fhir/core/sid/doc/uz/dmed-prescription|A00012076"
-* entry[+]
-  * fullUrl = "https://example.org/fhir/Provenance/example-prescription-signature"
-  * resource = example-prescription-signature
-  * request
-    * method = #POST
-    * url = "Provenance"
 
 Instance: example-prescription-dispense-transaction
 InstanceOf: Bundle
 Usage: #example
 Title: "Example Bundle - Dispense Transaction"
-Description: "A dispense from one batch: the batch Medication is found or created by box group ID and lot number, then the dispense and its charge are created."
+Description: "A dispense from one batch: the batch Medication is found or created by its own DMED key, then the dispense and its charge are created."
 * type = #transaction
 * timestamp = "2026-09-18T10:40:05+05:00"
 * entry[0]
@@ -587,7 +581,7 @@ Description: "A dispense from one batch: the batch Medication is found or create
   * request
     * method = #POST
     * url = "Medication"
-    * ifNoneExist = "identifier=https://uzpharminfo.uz/boxGroupId|102345&lot-number=PCM-0926"
+    * ifNoneExist = "identifier=https://dhp.uz/fhir/core/sid/prd/uz/dmed-medication|recExampleTN00001-00b02da8fa99ecf7c5fb6ddf1919e987f21dfd7ddb5b5d53bcbd01044e7e37d7"
 * entry[+]
   * fullUrl = "https://example.org/fhir/MedicationDispense/example-prescription-dispense"
   * resource = example-prescription-dispense
@@ -607,14 +601,11 @@ Instance: example-prescription-transaction-response
 InstanceOf: Bundle
 Usage: #example
 Title: "Example Bundle - Prescription Transaction Response"
-Description: "DHP response to the prescription transaction: the medication already existed, the prescription and its provenance were created."
+Description: "DHP response to the prescription transaction: the medication already existed, the prescription was created."
 * type = #transaction-response
 * timestamp = "2026-09-17T09:01:06+05:00"
 * entry[0].response
   * status = "200 OK"
-  * etag = "W/\"1\""
-* entry[+].response
-  * status = "201 Created"
   * etag = "W/\"1\""
 * entry[+].response
   * status = "201 Created"
@@ -643,6 +634,8 @@ InstanceOf: UZCoreEncounter
 Usage: #example
 Title: "Example UZ Core Encounter - Appointment"
 Description: "Outpatient appointment at which the doctor started the treatment course."
+* identifier[0].system = $dmed-appointment-id
+* identifier[=].value = "41270-appointment"
 * status = #completed
 * class[dhpClass] = $v3-ActCode#AMB "ambulatory"
 * type[nationalType] = $encounter-type-cs#mserv-0001-00004 "Treatment services"
