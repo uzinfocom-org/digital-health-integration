@@ -197,6 +197,61 @@ Description: "Metformin tablets: a DMED trade name on the reimbursement list, wi
 * status = #active
 * doseForm = $medication-doseform-cs#TAB101 "tablets"
 
+Instance: example-prescription-inn-medication
+InstanceOf: PrescriptionMedication
+Usage: #example
+Title: "Example Prescription Medication - INN with Code"
+Description: "Bisoprolol 5 mg tablets prescribed by INN. The INN has a UZ Core INN code, so it is the code of the Medication and of its ingredient. The key joins the DMED `airtable_id` of the INN, the dose form and the strength."
+* meta.source = $dmed-prescription-source
+* language = #en
+* identifier[dmedMedication].value = "recxTDepvMXdoLS0F-recExampleForm001-recExampleDose001"
+* code = $inn-medication-name-cs#001055 "bisoprolol"
+* status = #active
+* doseForm = $medication-doseform-cs#TAB101 "tablets"
+* ingredient[0]
+  * item.concept = $inn-medication-name-cs#001055 "bisoprolol"
+  * isActive = true
+  * strengthQuantity = 5 'mg' "mg"
+
+Instance: example-prescription-combination-medication
+InstanceOf: PrescriptionMedication
+Usage: #example
+Title: "Example Prescription Medication - Combination INN"
+Description: "Bisoprolol 5 mg + amlodipine 10 mg tablets prescribed by a combination INN. The combination has no code of its own: each component is an ingredient coded by its UZ Core INN code. The key joins the dose form and the sorted pairs of component INN and component strength."
+* meta.source = $dmed-prescription-source
+* language = #en
+* identifier[dmedMedication].value = "recExampleForm001-rec3ewYei5gM0t8U4-recExampleDose003-recxTDepvMXdoLS0F-recExampleDose002"
+* status = #active
+* doseForm = $medication-doseform-cs#TAB101 "tablets"
+* ingredient[0]
+  * item.concept = $inn-medication-name-cs#001055 "bisoprolol"
+  * isActive = true
+  * strengthQuantity = 5 'mg' "mg"
+* ingredient[+]
+  * item.concept = $inn-medication-name-cs#000431 "amlodipine"
+  * isActive = true
+  * strengthQuantity = 10 'mg' "mg"
+
+Instance: example-prescription-inn-medication-without-code
+InstanceOf: PrescriptionMedication
+Usage: #example
+Title: "Example Prescription Medication - INN without Code"
+Description: "Acetylsalicylic acid 75 mg tablets prescribed by an INN that has no UZ Core INN code. The Medication has no code; the ingredient carries the DMED name as text, in Uzbek with a Russian translation."
+* meta.source = $dmed-prescription-source
+* language = #uz
+* identifier[dmedMedication].value = "rec2E3DrAZ09TGyQ7-recExampleForm001-recExampleDose004"
+* status = #active
+* doseForm = $medication-doseform-cs#TAB101 "tabletkalar"
+* ingredient[0]
+  * item.concept.text = "Asetilsalitsil kislotasi"
+  * item.concept.text.extension[+].url = $translation-extension
+  * item.concept.text.extension[=].extension[0].url = "lang"
+  * item.concept.text.extension[=].extension[=].valueCode = #ru
+  * item.concept.text.extension[=].extension[+].url = "content"
+  * item.concept.text.extension[=].extension[=].valueString = "Ацетилсалициловая кислота"
+  * isActive = true
+  * strengthQuantity = 75 'mg' "mg"
+
 Instance: example-ordinary-prescription
 InstanceOf: PrescriptionMedicationRequest
 Usage: #example
@@ -508,6 +563,50 @@ Description: "A renewal: a new prescription with a new DMED number. DMED does no
 * dispenseRequest.validityPeriod
   * start = "2026-10-16"
   * end = "2027-01-13"
+
+Instance: example-prescription-inn-without-code
+InstanceOf: PrescriptionMedicationRequest
+Usage: #example
+Title: "Example Prescription MedicationRequest - INN without Code"
+Description: "An ordinary prescription by an INN that has no UZ Core INN code: the medicine is named as text and references the Medication with the dose form and strength. It is sent without waiting for a code."
+* insert PrescriptionExampleOrdinaryBody
+* identifier[dmedPrescription].value = "A00012201"
+* status = #active
+* medication.reference = Reference(example-prescription-inn-medication-without-code)
+* medication.concept.text = "Asetilsalitsil kislotasi"
+* medication.concept.text.extension[+].url = $translation-extension
+* medication.concept.text.extension[=].extension[0].url = "lang"
+* medication.concept.text.extension[=].extension[=].valueCode = #ru
+* medication.concept.text.extension[=].extension[+].url = "content"
+* medication.concept.text.extension[=].extension[=].valueString = "Ацетилсалициловая кислота"
+* authoredOn = "2026-12-22T09:00:00+05:00"
+* effectiveDosePeriod.start = "2026-12-22"
+* effectiveDosePeriod.end = "2027-01-20"
+* dispenseRequest.validityPeriod
+  * start = "2026-12-22"
+  * end = "2027-03-21"
+
+Instance: example-prescription-combination
+InstanceOf: PrescriptionMedicationRequest
+Usage: #example
+Title: "Example Prescription MedicationRequest - Combination INN"
+Description: "An ordinary prescription by a combination INN: the medicine is named as text and references the Medication whose ingredients are the components."
+* insert PrescriptionExampleOrdinaryBody
+* identifier[dmedPrescription].value = "A00012202"
+* status = #active
+* medication.reference = Reference(example-prescription-combination-medication)
+* medication.concept.text = "Bisoprolol, Amlodipin"
+* medication.concept.text.extension[+].url = $translation-extension
+* medication.concept.text.extension[=].extension[0].url = "lang"
+* medication.concept.text.extension[=].extension[=].valueCode = #ru
+* medication.concept.text.extension[=].extension[+].url = "content"
+* medication.concept.text.extension[=].extension[=].valueString = "Бисопролол, Амлодипин"
+* authoredOn = "2026-12-22T09:10:00+05:00"
+* effectiveDosePeriod.start = "2026-12-22"
+* effectiveDosePeriod.end = "2027-01-20"
+* dispenseRequest.validityPeriod
+  * start = "2026-12-22"
+  * end = "2027-03-21"
 
 Instance: example-prescription-administration-not-done
 InstanceOf: PrescriptionMedicationAdministration

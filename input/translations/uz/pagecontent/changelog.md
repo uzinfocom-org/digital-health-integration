@@ -1,8 +1,18 @@
 ### Ishlab chiqilmoqda
 
+#### Qo'shildi
+
+[airtable_id bo'yicha DMED XPN](CodeSystem-dmed-prescription-inn-airtable-cs.html) va uning [qiymatlar to'plami](ValueSet-dmed-prescription-inn-airtable-vs.html) 2 772 ta bir komponentli DMED XPN ini barcha DMED muhitlarida bir xil bo'lgan `airtable_id` si bo'yicha kodlaydi.
+
 #### O'zgartirildi
 
 [Donorni chetlatish sabablari](CodeSystem-donor-deferral-reason-cs.html) ro‘yxatiga brutsellyozga (`donrsn-0001-00043`, `donrsn-0001-00044`) va bezgakka (`donrsn-0001-00045`, `donrsn-0001-00046`) tekshiruvlarning ijobiy va shubhali natijalari qo‘shildi.
+
+[Prescription Medication](StructureDefinition-prescription-medication.html) da `code` majburiy emas: UZ Core XPN kodi yo'q XPN yoki kombinatsiyalangan XPN bo'yicha yozilgan dorining kodi yo'q, nomi esa matn bilan yuboriladi, [kodsiz XPN](Medication-example-prescription-inn-medication-without-code.html) va [kombinatsiya](Medication-example-prescription-combination-medication.html) misollaridagi kabi.
+
+#### Buzuvchi o'zgarishlar
+
+[DMED XPN](ConceptMap-dmed-prescription-inn-to-medication-classification-cm.html) ConceptMap i DMED XPN ini ichki yozuv raqami o'rniga `airtable_id` bo'yicha va faqat UZ Core XPN kodlariga moslaydi: ATC guruhi olib tashlandi. UZ Core XPN kodi yo'q XPN rad etilmaydi, nomi bilan yuboriladi. XPN ning tuzlari, efirlari va gidratlari endi `equivalent` o'rniga `source-is-narrower-than-target` sifatida moslanadi. Moslik boshqa modda kodini bergan o'n bitta XPN, masalan aminofillin kodiga teofillin va dekstran kodiga dekstroza, endi moslanmaydi va nomi bilan yuboriladi; yana yettitasi, masalan feniramin va enalaprilat, endi o'zining UZ Core XPN kodini oladi. Ichki yozuv raqami bilan kodlangan DMED XPN kod tizimi `dmed-prescription-inn-cs` va uning qiymatlar to'plami `dmed-prescription-inn-vs` olib tashlandi.
 
 ### Versiya 0.16.1
 

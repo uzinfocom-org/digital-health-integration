@@ -1,8 +1,18 @@
 ### In development
 
+#### Added
+
+[DMED prescription INN by airtable_id](CodeSystem-dmed-prescription-inn-airtable-cs.html), with its [value set](ValueSet-dmed-prescription-inn-airtable-vs.html), codes the 2 772 single-substance DMED INN by their `airtable_id`, which is the same on every DMED environment.
+
 #### Changed
 
 [Donor deferral reasons](CodeSystem-donor-deferral-reason-cs.html) now include positive and inconclusive test results for brucellosis (`donrsn-0001-00043`, `donrsn-0001-00044`) and malaria (`donrsn-0001-00045`, `donrsn-0001-00046`).
+
+[Prescription Medication](StructureDefinition-prescription-medication.html) makes `code` optional: a medicine prescribed by an INN without a UZ Core INN code, or by a combination INN, has no code and is named as text, as the [INN without code](Medication-example-prescription-inn-medication-without-code.html) and [combination](Medication-example-prescription-combination-medication.html) examples show.
+
+#### Breaking changes
+
+The [DMED INN](ConceptMap-dmed-prescription-inn-to-medication-classification-cm.html) ConceptMap maps DMED INN by `airtable_id` instead of the internal record number, and only to UZ Core INN codes: its ATC group is removed. An INN without a UZ Core INN code is sent by its name instead of being rejected. Salts, esters and hydrates of an INN now map as `source-is-narrower-than-target` instead of `equivalent`. Eleven INN that the map gave a code of another substance, such as theophylline for aminophylline and dextrose for dextran, are no longer mapped and are sent by name; seven others, such as pheniramine and enalaprilat, now take their own UZ Core INN code. The DMED prescription INN code system `dmed-prescription-inn-cs` and its value set `dmed-prescription-inn-vs`, coded by the internal record number, are removed.
 
 ### Version 0.16.1
 

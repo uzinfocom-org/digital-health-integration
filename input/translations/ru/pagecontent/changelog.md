@@ -1,8 +1,18 @@
 ### В разработке
 
+#### Добавлено
+
+[МНН DMED по airtable_id](CodeSystem-dmed-prescription-inn-airtable-cs.html) с [набором значений](ValueSet-dmed-prescription-inn-airtable-vs.html) кодирует 2 772 однокомпонентных МНН DMED по `airtable_id`, одинаковому во всех средах DMED.
+
 #### Изменено
 
 В справочник [«Причины отвода доноров»](CodeSystem-donor-deferral-reason-cs.html) добавлены положительные и сомнительные результаты исследований на бруцеллёз (`donrsn-0001-00043`, `donrsn-0001-00044`) и малярию (`donrsn-0001-00045`, `donrsn-0001-00046`).
+
+В [Prescription Medication](StructureDefinition-prescription-medication.html) `code` стал необязательным: у лекарства, выписанного по МНН без кода МНН UZ Core или по комбинированному МНН, кода нет, а название передаётся текстом, как в примерах [МНН без кода](Medication-example-prescription-inn-medication-without-code.html) и [комбинации](Medication-example-prescription-combination-medication.html).
+
+#### Несовместимые изменения
+
+ConceptMap [МНН DMED](ConceptMap-dmed-prescription-inn-to-medication-classification-cm.html) сопоставляет МНН DMED по `airtable_id` вместо внутреннего номера записи и только с кодами МНН UZ Core: группа ATC удалена. МНН без кода МНН UZ Core передаётся по названию, а не отклоняется. Соли, эфиры и гидраты МНН теперь сопоставляются как `source-is-narrower-than-target`, а не `equivalent`. Одиннадцать МНН, которым сопоставление давало код другого вещества, например теофиллин коду аминофиллина и декстроза коду декстрана, больше не сопоставляются и передаются по названию; ещё семь, например фенирамин и эналаприлат, теперь получают свой код МНН UZ Core. Кодовая система МНН DMED `dmed-prescription-inn-cs` и её набор значений `dmed-prescription-inn-vs` с кодами по внутреннему номеру записи удалены.
 
 ### Версия 0.16.1
 

@@ -15,6 +15,7 @@ Description: "Medication prescribed, dispensed or administered in the Prescripti
 * identifier[dmedMedication].system 1..1 MS
 * identifier[dmedMedication].system = $dmed-medication-id
 * identifier[dmedMedication].value 1..1 MS
-* code 1..1 MS
+* code 0..1 MS
+* code ^comment = "Absent when the medicine has no code: a combination INN is sent as its components in `ingredient`, and an INN without a UZ Core INN code is sent by its name in `ingredient.item.concept.text`. The prescription carries the name in `MedicationRequest.medication.concept.text`."
 * status 1..1 MS
 * doseForm 1..1 MS
