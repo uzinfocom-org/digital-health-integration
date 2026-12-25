@@ -1,5 +1,9 @@
 ### Ishlab chiqilmoqda
 
+#### Qo'shildi
+
+[Public Health Evidence Request Task](StructureDefinition-public-health-evidence-request-task.html) Sog'liqni saqlash vazirligi xodimi PHR boshqaruv panelida tasdiqlangan holatlar yoki namuna tadqiqoti natijalari bo'yicha yaratadigan dalil yig'ish so'rovini qayd etadi; misollar: [bajarilgan](Task-example-public-health-evidence-request.html), [xato yaratilgan](Task-example-public-health-evidence-request-entered-in-error.html) va [suv namunasi bo'yicha](Task-example-public-health-evidence-request-water-sample.html). So'rov [to'rtta holatdan](ValueSet-public-health-evidence-request-status-vs.html) birida bo'ladi, bekor qilingan va xato yaratilgan so'rovda [sabab kodi](ValueSet-public-health-evidence-request-status-reason-vs.html) ko'rsatilishi shart.
+
 #### O'zgartirildi
 
 [Donorni chetlatish sabablari](CodeSystem-donor-deferral-reason-cs.html) ro‘yxatiga brutsellyozga (`donrsn-0001-00043`, `donrsn-0001-00044`) va bezgakka (`donrsn-0001-00045`, `donrsn-0001-00046`) tekshiruvlarning ijobiy va shubhali natijalari qo‘shildi.

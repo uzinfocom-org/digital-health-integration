@@ -1,5 +1,9 @@
 ### В разработке
 
+#### Добавлено
+
+[Public Health Evidence Request Task](StructureDefinition-public-health-evidence-request-task.html) фиксирует запрос на сбор доказательств, который сотрудник Минздрава создаёт в административной панели PHR по подтверждённым случаям или результатам исследований проб; примеры: [выполненный](Task-example-public-health-evidence-request.html), [созданный ошибочно](Task-example-public-health-evidence-request-entered-in-error.html) и [по пробе воды](Task-example-public-health-evidence-request-water-sample.html). Запрос имеет один из [четырёх статусов](ValueSet-public-health-evidence-request-status-vs.html), а отменённый запрос и запрос, созданный ошибочно, должны содержать [причину в виде кода](ValueSet-public-health-evidence-request-status-reason-vs.html).
+
 #### Изменено
 
 В справочник [«Причины отвода доноров»](CodeSystem-donor-deferral-reason-cs.html) добавлены положительные и сомнительные результаты исследований на бруцеллёз (`donrsn-0001-00043`, `donrsn-0001-00044`) и малярию (`donrsn-0001-00045`, `donrsn-0001-00046`).
