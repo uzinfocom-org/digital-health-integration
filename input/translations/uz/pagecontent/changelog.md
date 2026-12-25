@@ -4,6 +4,10 @@
 
 [Donorni chetlatish sabablari](CodeSystem-donor-deferral-reason-cs.html) ro‘yxatiga brutsellyozga (`donrsn-0001-00043`, `donrsn-0001-00044`) va bezgakka (`donrsn-0001-00045`, `donrsn-0001-00046`) tekshiruvlarning ijobiy va shubhali natijalari qo‘shildi.
 
+#### Buzuvchi o'zgarishlar
+
+[027-shakl](form-027-mapping.html) endi ambulator tibbiy holat raqamini har bir tibbiy axborot tizimi uchun alohida [tizimda](NamingSystem-medical-case-number-system.html) uzatadi, chunki raqamlar bir xil bo'lib qolishi mumkin. DMED uni `https://dhp.uz/fhir/core/sid/doc/uz/medical-case-number` o'rniga `https://dhp.uz/fhir/core/sid/doc/uz/medical-case-number/dmed` tizimida uzatadi. Qiymat o'zgarmaydi.
+
 ### Versiya 0.16.1
 
 #### O'zgartirildi

@@ -4,6 +4,10 @@
 
 [Donor deferral reasons](CodeSystem-donor-deferral-reason-cs.html) now include positive and inconclusive test results for brucellosis (`donrsn-0001-00043`, `donrsn-0001-00044`) and malaria (`donrsn-0001-00045`, `donrsn-0001-00046`).
 
+#### Breaking changes
+
+[Form 027](form-027-mapping.html) now sends the outpatient medical case number in a separate [system](NamingSystem-medical-case-number-system.html) for each medical information system, because the numbers can coincide. DMED sends it in `https://dhp.uz/fhir/core/sid/doc/uz/medical-case-number/dmed` instead of `https://dhp.uz/fhir/core/sid/doc/uz/medical-case-number`. The value does not change.
+
 ### Version 0.16.1
 
 #### Changed

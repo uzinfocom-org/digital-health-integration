@@ -59,7 +59,7 @@ Section code: LOINC `LP74442-2` "Admission Information".
 | Muassasa kodi | Код учреждения | [Organization](https://dhp.uz/fhir/core/en/StructureDefinition-uz-core-organization.html).identifier[taxId] | `system` `https://dhp.uz/fhir/core/sid/org/uz/soliq`<br>`type` `TAX` | 310271027 |
 | Muassasa nomi | Наименование учреждения | Organization.name | - | Chilonzor tuman poliklinikasi |
 | Bemorning ro'yxatdan o'tish raqami | Регистрационный номер пациента | Patient.identifier[healthCardId], the same value as Med ID raqami | `system` `https://dhp.uz/fhir/core/sid/pid/uz/hc`<br>`type` `HC` | HC-2026-00027 |
-| Tibbiy holat raqami | Номер случая (эпизода) DMED | Encounter.identifier: outpatient medical case number; distinct from the hospitalization identifier. Omit when the source has no medical case. | `system` `https://dhp.uz/fhir/core/sid/doc/uz/medical-case-number` | 2181164 |
+| Tibbiy holat raqami | Номер случая (эпизода) DMED | Encounter.identifier: outpatient medical case number; distinct from the hospitalization identifier. Omit when the source has no medical case. | `system` `https://dhp.uz/fhir/core/sid/doc/uz/medical-case-number/{mis}` (`{mis}` is the code of the information system, `dmed` for DMED) | 2181164 |
 | Bemor turi | Тип пациента | The treatment setting of the referral, sent in ServiceRequest.orderDetail in "7. Next steps". Encounter.class of the visit is `AMB`, or `IMP` when the medical case is inpatient | v3-ActCode | `AMB` "ambulatory" |
 | Murojaat sanasi | Дата подачи заявления | Encounter.actualPeriod.start | - | 2026-02-08T09:00:00+05:00 |
 | Chiqarilgan sana | Дата выписки | Encounter.actualPeriod.end | - | 2026-02-10T09:00:00+05:00 |

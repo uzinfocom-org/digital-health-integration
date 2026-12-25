@@ -91,12 +91,30 @@ Usage: #definition
 * status = #active
 * kind = #identifier
 * responsible = "Uzinfocom"
-* date = "2026-11-23"
-* description = "Number of a medical case: the episode of outpatient visits a medical information system (DMED `medical_case_id`) opens for a patient. Medical case numbers and hospitalization identifiers come from different number sequences, so a medical case is never identified in the medical record number system."
+* date = "2026-12-25"
+* description = "This system identifies a medical case: the episode of outpatient visits that a medical information system opens for a patient. Medical case numbers and hospitalization identifiers come from different number sequences, so a medical case is never identified in the medical record number system. A number is unique only within the medical information system that assigned it, so this URI is the root of one system per medical information system, such as https://dhp.uz/fhir/core/sid/doc/uz/medical-case-number/dmed for DMED. Numbers are sent in the system of the medical information system that assigned them, not in this root."
 * jurisdiction = urn:iso:std:iso:3166#UZ "Uzbekistan"
 * usage = "Used in Encounter.identifier of the outpatient visit a Form 027 extract is written from"
 * uniqueId[0].type = #uri
 * uniqueId[=].value = "https://dhp.uz/fhir/core/sid/doc/uz/medical-case-number"
+* uniqueId[=].preferred = true
+* uniqueId[=].comment = "This is the root URI. In practice, append the code of the medical information system: https://dhp.uz/fhir/core/sid/doc/uz/medical-case-number/{mis}"
+
+Instance: medical-case-number-dmed-system
+InstanceOf: NamingSystem
+Description: "Identifier system for the medical case numbers assigned by DMED"
+Usage: #definition
+* url = "https://terminology.dhp.uz/fhir/integrations/NamingSystem/medical-case-number-dmed-system"
+* name = "UzbekistanMedicalCaseNumberDmedSystem"
+* status = #active
+* kind = #identifier
+* responsible = "Uzinfocom"
+* date = "2026-12-25"
+* description = "Medical case numbers assigned by DMED. The value is the identifier of the medical case in DMED, such as 2181164, with no prefix. It is one of the per-system naming systems under the [medical case number](NamingSystem-medical-case-number-system.html) root."
+* jurisdiction = urn:iso:std:iso:3166#UZ "Uzbekistan"
+* usage = "Used in Encounter.identifier of the outpatient visit a Form 027 extract is written from"
+* uniqueId[0].type = #uri
+* uniqueId[=].value = "https://dhp.uz/fhir/core/sid/doc/uz/medical-case-number/dmed"
 * uniqueId[=].preferred = true
 
 Instance: screening-identifier-system

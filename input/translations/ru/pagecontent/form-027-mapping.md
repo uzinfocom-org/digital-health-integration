@@ -61,7 +61,7 @@
 | Muassasa kodi | Код учреждения | [Organization](https://dhp.uz/fhir/core/en/StructureDefinition-uz-core-organization.html).identifier[taxId] | `system` `https://dhp.uz/fhir/core/sid/org/uz/soliq`<br>`type` `TAX` | 310271027 |
 | Muassasa nomi | Наименование учреждения | Organization.name | - | Chilonzor tuman poliklinikasi |
 | Bemorning ro'yxatdan o'tish raqami | Регистрационный номер пациента | Patient.identifier[healthCardId], то же значение, что Med ID raqami | `system` `https://dhp.uz/fhir/core/sid/pid/uz/hc`<br>`type` `HC` | HC-2026-00027 |
-| Tibbiy holat raqami | Номер случая (эпизода) DMED | Encounter.identifier: номер медицинского случая амбулаторного приёма; отличается от идентификатора госпитализации. При отсутствии случая не передаётся. | `system` `https://dhp.uz/fhir/core/sid/doc/uz/medical-case-number` | 2181164 |
+| Tibbiy holat raqami | Номер случая (эпизода) DMED | Encounter.identifier: номер медицинского случая амбулаторного приёма; отличается от идентификатора госпитализации. При отсутствии случая не передаётся. | `system` `https://dhp.uz/fhir/core/sid/doc/uz/medical-case-number/{mis}` (`{mis}` - код информационной системы, для DMED `dmed`) | 2181164 |
 | Bemor turi | Тип пациента | Вид лечения по направлению, передаётся в ServiceRequest.orderDetail в "7. Последующие мероприятия". Encounter.class приёма `AMB`, или `IMP`, если случай стационарный | v3-ActCode | `AMB` "ambulatory" |
 | Murojaat sanasi | Дата подачи заявления | Encounter.actualPeriod.start | - | 2026-02-08T09:00:00+05:00 |
 | Chiqarilgan sana | Дата выписки | Encounter.actualPeriod.end | - | 2026-02-10T09:00:00+05:00 |

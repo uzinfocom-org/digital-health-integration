@@ -4,6 +4,10 @@
 
 В справочник [«Причины отвода доноров»](CodeSystem-donor-deferral-reason-cs.html) добавлены положительные и сомнительные результаты исследований на бруцеллёз (`donrsn-0001-00043`, `donrsn-0001-00044`) и малярию (`donrsn-0001-00045`, `donrsn-0001-00046`).
 
+#### Несовместимые изменения
+
+[Форма 027](form-027-mapping.html) теперь передаёт номер амбулаторного медицинского случая в отдельной [системе](NamingSystem-medical-case-number-system.html) для каждой медицинской информационной системы, потому что номера могут совпадать. DMED передаёт его в `https://dhp.uz/fhir/core/sid/doc/uz/medical-case-number/dmed` вместо `https://dhp.uz/fhir/core/sid/doc/uz/medical-case-number`. Значение не меняется.
+
 ### Версия 0.16.1
 
 #### Изменено

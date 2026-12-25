@@ -61,7 +61,7 @@ Bo'lim kodi: LOINC `LP74442-2` "Admission Information".
 | Muassasa kodi | Код учреждения | [Organization](https://dhp.uz/fhir/core/en/StructureDefinition-uz-core-organization.html).identifier[taxId] | `system` `https://dhp.uz/fhir/core/sid/org/uz/soliq`<br>`type` `TAX` | 310271027 |
 | Muassasa nomi | Наименование учреждения | Organization.name | - | Chilonzor tuman poliklinikasi |
 | Bemorning ro'yxatdan o'tish raqami | Регистрационный номер пациента | Patient.identifier[healthCardId], Med ID raqami bilan bir xil qiymat | `system` `https://dhp.uz/fhir/core/sid/pid/uz/hc`<br>`type` `HC` | HC-2026-00027 |
-| Tibbiy holat raqami | Номер случая (эпизода) DMED | Encounter.identifier: ambulator tibbiy holat raqami; gospitalizatsiya identifikatoridan farq qiladi. Manbada tibbiy holat bo'lmasa uzatilmaydi. | `system` `https://dhp.uz/fhir/core/sid/doc/uz/medical-case-number` | 2181164 |
+| Tibbiy holat raqami | Номер случая (эпизода) DMED | Encounter.identifier: ambulator tibbiy holat raqami; gospitalizatsiya identifikatoridan farq qiladi. Manbada tibbiy holat bo'lmasa uzatilmaydi. | `system` `https://dhp.uz/fhir/core/sid/doc/uz/medical-case-number/{mis}` (`{mis}` - axborot tizimi kodi, DMED uchun `dmed`) | 2181164 |
 | Bemor turi | Тип пациента | Yo'llanma bo'yicha davolash turi, "7. Keyingi tadbirlar" dagi ServiceRequest.orderDetail ga yuboriladi. Qabulning Encounter.class qiymati `AMB`, tibbiy holat statsionar bo'lsa `IMP` | v3-ActCode | `AMB` "ambulatory" |
 | Murojaat sanasi | Дата подачи заявления | Encounter.actualPeriod.start | - | 2026-02-08T09:00:00+05:00 |
 | Chiqarilgan sana | Дата выписки | Encounter.actualPeriod.end | - | 2026-02-10T09:00:00+05:00 |
