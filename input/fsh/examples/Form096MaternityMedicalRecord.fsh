@@ -315,6 +315,8 @@ Description: "Example of Form 096 (Tug'ruq tibbiy kartasi) represented as a FHIR
 * entry[=].resource = observation-096-gestational-age
 * entry[+].fullUrl = "urn:uuid:09600150-1111-2222-3333-444444444444"
 * entry[=].resource = observation-096-delivery-features
+* entry[+].fullUrl = "urn:uuid:09600151-1111-2222-3333-444444444444"
+* entry[=].resource = location-096-department
 
 
 
@@ -606,7 +608,20 @@ Usage: #inline
 * status = #active
 * name = "Maternity ward, room 12"
 * identifier[unit].type = $location-kinds-cs#Ward
+* identifier[unit].use = #official
 * identifier[unit].value = "12"
+* managingOrganization = Reference(urn:uuid:09600004-1111-2222-3333-444444444444)
+
+
+Instance: location-096-department
+InstanceOf: UZCoreLocation
+Usage: #inline
+* language = #en
+* status = #active
+* name = "Physiological maternity department"
+* identifier[unit].type = $location-kinds-cs#Branch
+* identifier[unit].use = #official
+* identifier[unit].value = "714" // Department identifier in the information system
 * managingOrganization = Reference(urn:uuid:09600004-1111-2222-3333-444444444444)
 
 
@@ -626,8 +641,10 @@ Usage: #inline
 * admission.origin = Reference(urn:uuid:09600011-1111-2222-3333-444444444444)
 * admission.dischargeDisposition = $discharge-disposition-home-cs#mserv-0004-00004
 * length = 2.28 'd' "days"
-* location.location = Reference(urn:uuid:09600012-1111-2222-3333-444444444444)
-* location.location.display = "Maternity ward, room 12"
+* location[0].location = Reference(urn:uuid:09600012-1111-2222-3333-444444444444)
+* location[0].location.display = "Maternity ward, room 12"
+* location[+].location = Reference(urn:uuid:09600151-1111-2222-3333-444444444444)
+* location[=].location.display = "Physiological maternity department"
 * participant[0].actor = Reference(urn:uuid:09600007-1111-2222-3333-444444444444)
 * participant[1].actor = Reference(urn:uuid:09600008-1111-2222-3333-444444444444)
 

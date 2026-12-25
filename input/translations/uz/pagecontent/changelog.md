@@ -2,6 +2,8 @@
 
 #### O'zgartirildi
 
+[096-shakl](form-096-mapping.html) bo'limni palatadan alohida Location sifatida uzatadi: `Branch` turidagi `identifier[unit]` bo'lim identifikatorini, `name` esa uning nomini saqlaydi; bu asosiy misolda ko'rsatilgan.
+
 [Donorni chetlatish sabablari](CodeSystem-donor-deferral-reason-cs.html) ro‘yxatiga brutsellyozga (`donrsn-0001-00043`, `donrsn-0001-00044`) va bezgakka (`donrsn-0001-00045`, `donrsn-0001-00046`) tekshiruvlarning ijobiy va shubhali natijalari qo‘shildi.
 
 ### Versiya 0.16.1

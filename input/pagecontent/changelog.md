@@ -4,6 +4,8 @@
 
 [Donor deferral reasons](CodeSystem-donor-deferral-reason-cs.html) now include positive and inconclusive test results for brucellosis (`donrsn-0001-00043`, `donrsn-0001-00044`) and malaria (`donrsn-0001-00045`, `donrsn-0001-00046`).
 
+[Form 096](form-096-mapping.html) maps the department to its own Location next to the ward, with `identifier[unit]` of type `Branch` holding the department identifier and the department name, as the main example now shows.
+
 ### Version 0.16.1
 
 #### Changed
