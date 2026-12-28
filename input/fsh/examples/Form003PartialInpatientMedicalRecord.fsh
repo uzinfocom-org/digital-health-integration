@@ -2,7 +2,7 @@ Instance: example-form-003-partial-inpatient-medical-record
 InstanceOf: Bundle
 Usage: #example
 Title: "Form 003 - Partial inpatient medical record"
-Description: "Synthetic partial DMED document with administrative text and a patient identifier. No discharge, diagnosis, examination, treatment, temperature chart or signature data is asserted."
+Description: "Synthetic partial DMED document with the form number, the hospital, the doctor, administrative text and a patient identifier. No discharge, diagnosis, examination, treatment, temperature chart or signature data is asserted."
 * language = #en
 * identifier.system = "urn:ietf:rfc:3986"
 * identifier.value = "urn:uuid:00310000-0000-4000-8000-000000000000"
@@ -25,8 +25,10 @@ Instance: composition-003-partial
 InstanceOf: Form003InpatientMedicalRecordComposition
 Usage: #inline
 * language = #en
-* identifier.system = "urn:ietf:rfc:3986"
-* identifier.value = "urn:uuid:00310011-0000-4000-8000-000000000000"
+* identifier[0].system = "urn:ietf:rfc:3986"
+* identifier[=].value = "urn:uuid:00310011-0000-4000-8000-000000000000"
+* identifier[+].system = "https://dhp.uz/fhir/core/sid/doc/uz/form-number"
+* identifier[=].value = "003"
 * status = #preliminary
 * category[dhpCategory] = $composition-category-cs#Comp-001-0001 "Medical record"
 * category[formCategory] = $document-category-cs#form-003 "Patient medical record"
@@ -34,6 +36,7 @@ Usage: #inline
 * encounter = Reference(urn:uuid:00310003-0000-4000-8000-000000000000)
 * date = "2026-11-24T09:00:00+05:00"
 * author = Reference(urn:uuid:00310005-0000-4000-8000-000000000000)
+* custodian = Reference(urn:uuid:00310004-0000-4000-8000-000000000000)
 * title = "Form 003 - Partial Inpatient Medical Record"
 * section[administrativeInformation].title = "Administrative information"
 * section[administrativeInformation].code = form-003-section-cs#administrative-information
@@ -70,6 +73,9 @@ Usage: #inline
 Instance: organization-003-partial
 InstanceOf: UZCoreOrganization
 Usage: #inline
+* identifier[taxId].type = $identifier-type#TAX "Tax ID number"
+* identifier[taxId].system = $organization-tax-id-system-dhp
+* identifier[taxId].value = "204567891"
 * name = "Samarqand viloyat ko'p tarmoqli tibbiyot markazi"
 
 Instance: practitionerrole-003-partial
@@ -82,6 +88,7 @@ Usage: #inline
 Instance: practitioner-003-partial
 InstanceOf: UZCorePractitioner
 Usage: #inline
+* identifier[nationalId].value = "12345678900014"
 * name.use = #official
 * name.text = "Ergashev S.T."
 * name.family = "Ergashev"

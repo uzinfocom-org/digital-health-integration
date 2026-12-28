@@ -2,6 +2,8 @@
 
 #### Changed
 
+`Composition.status` of [Form 027](form-027-mapping.html) is `final` when the extract is first sent, on saving the form, instead of once it is signed; every later version is `amended`. The Form 027 example sends the complete blood count report as `lab-rep-01` from [Lab Report Types](https://dhp.uz/fhir/core/en/CodeSystem-lab-report-types-cs.html) instead of LOINC `58410-2`. [Form 003](form-003-mapping.html) uses the same `Encounter.priority` codes as Form 066: a planned admission is `EL` instead of `R`, and `UR` and `transferred` are added. The [partial Form 003 example](Bundle-example-form-003-partial-inpatient-medical-record.html) now carries the form number, the custodian, the hospital's tax ID and the doctor's PINFL.
+
 [Donor deferral reasons](CodeSystem-donor-deferral-reason-cs.html) now include positive and inconclusive test results for brucellosis (`donrsn-0001-00043`, `donrsn-0001-00044`) and malaria (`donrsn-0001-00045`, `donrsn-0001-00046`).
 
 ### Version 0.16.1

@@ -2,6 +2,8 @@
 
 #### Изменено
 
+`Composition.status` [формы 027](form-027-mapping.html) равен `final` при первой отправке выписки, при сохранении формы, а не после подписания; каждая следующая версия передаётся как `amended`. В примере формы 027 общий анализ крови передаётся с кодом `lab-rep-01` из [Lab Report Types](https://dhp.uz/fhir/core/ru/CodeSystem-lab-report-types-cs.html) вместо LOINC `58410-2`. [Форма 003](form-003-mapping.html) использует те же коды `Encounter.priority`, что и форма 066: плановая госпитализация - `EL` вместо `R`, добавлены `UR` и `transferred`. В [частичный пример формы 003](Bundle-example-form-003-partial-inpatient-medical-record.html) добавлены номер формы, организация-хранитель, ИНН больницы и ПИНФЛ врача.
+
 В справочник [«Причины отвода доноров»](CodeSystem-donor-deferral-reason-cs.html) добавлены положительные и сомнительные результаты исследований на бруцеллёз (`donrsn-0001-00043`, `donrsn-0001-00044`) и малярию (`donrsn-0001-00045`, `donrsn-0001-00046`).
 
 ### Версия 0.16.1

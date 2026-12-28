@@ -4,6 +4,8 @@
 
 [Donorni chetlatish sabablari](CodeSystem-donor-deferral-reason-cs.html) ro‘yxatiga brutsellyozga (`donrsn-0001-00043`, `donrsn-0001-00044`) va bezgakka (`donrsn-0001-00045`, `donrsn-0001-00046`) tekshiruvlarning ijobiy va shubhali natijalari qo‘shildi.
 
+Endi [027-shakl](form-027-mapping.html) ko'chirmasining `Composition.status` qiymati birinchi yuborishda, ya'ni shakl saqlanganda `final` bo'ladi, imzolangandan keyin emas; har bir keyingi versiya `amended` bilan yuboriladi. 027-shakl misolida umumiy qon tahlili LOINC `58410-2` o'rniga [Lab Report Types](https://dhp.uz/fhir/core/uz/CodeSystem-lab-report-types-cs.html) dagi `lab-rep-01` kodi bilan uzatiladi. [003-shakl](form-003-mapping.html) `Encounter.priority` uchun 066-shakl bilan bir xil kodlardan foydalanadi: rejali yotqizish `R` o'rniga `EL`, shuningdek `UR` va `transferred` qo'shildi. [003-shaklning qisman misoliga](Bundle-example-form-003-partial-inpatient-medical-record.html) shakl raqami, hujjat egasi bo'lgan tashkilot, shifoxona STIRi va shifokorning JShShIRi qo'shildi.
+
 ### Versiya 0.16.1
 
 #### O'zgartirildi

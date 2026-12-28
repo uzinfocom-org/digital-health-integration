@@ -8,7 +8,7 @@ Description: "Composition profile for Form 027 (Tibbiy muassasadagi bemorning ti
 * identifier 1..*
 * identifier ^short = "Document instance UUID and form number (027)"
 
-* status ^short = "Document status: final once the extract is signed, amended for later corrections"
+* status ^short = "Document status: final when the extract is first sent, on saving the form, amended for every later version"
 
 * type = $composition-type-cs#emdoc-0010-0106
 * type ^short = "Form 027 document type (extract from medical record); LOINC 34133-9 \"Summary of episode note\" may be sent as an additional coding"

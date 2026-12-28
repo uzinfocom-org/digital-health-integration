@@ -336,7 +336,7 @@ InstanceOf: UZCoreDiagnosticReport
 Usage: #inline
 * language = #en
 * status = #final
-* code = $loinc#58410-2 "CBC panel - Blood by Automated count"
+* code = $lab-report-types-cs#lab-rep-01 "CBC panel"
 * subject = Reference(urn:uuid:02700002-1111-2222-3333-444444444444)
 * encounter = Reference(urn:uuid:02700003-1111-2222-3333-444444444444)
 * effectiveDateTime = "2026-02-08T10:00:00+05:00"
