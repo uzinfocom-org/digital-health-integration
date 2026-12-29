@@ -8,6 +8,11 @@ Description: "Each dosage instruction has a route, or a method when DMED gives a
 Severity: #error
 Expression: "dosageInstruction.all(route.exists() or method.exists())"
 
+Invariant: prescription-mr-3
+Description: "The expected supply duration is at most 90 days"
+Severity: #error
+Expression: "value <= 90"
+
 Profile: PrescriptionMedicationRequest
 Parent: UZCoreMedicationRequest
 Id: prescription-medicationrequest
@@ -90,7 +95,7 @@ Description: "Electronic prescription created in DMED."
 * dispenseRequest.quantity.system 1..1 MS
 * dispenseRequest.quantity.code 1..1 MS
 * dispenseRequest.expectedSupplyDuration 1..1 MS
-* dispenseRequest.expectedSupplyDuration ^maxValueQuantity = 90 'd' "days"
+* dispenseRequest.expectedSupplyDuration obeys prescription-mr-3
 * dispenseRequest.expectedSupplyDuration ^short = "At most 90 days"
 * dispenseRequest.expectedSupplyDuration.value 1..1 MS
 * dispenseRequest.expectedSupplyDuration.unit 1..1 MS

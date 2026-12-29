@@ -2,6 +2,8 @@
 
 #### Изменено
 
+В [Prescription MedicationRequest](StructureDefinition-prescription-medicationrequest.html) предел `dispenseRequest.expectedSupplyDuration` в 90 дней теперь задан инвариантом `prescription-mr-3` вместо `maxValueQuantity`, который валидаторы не поддерживают для `Duration`. Предел не изменился.
+
 В справочник [«Причины отвода доноров»](CodeSystem-donor-deferral-reason-cs.html) добавлены положительные и сомнительные результаты исследований на бруцеллёз (`donrsn-0001-00043`, `donrsn-0001-00044`) и малярию (`donrsn-0001-00045`, `donrsn-0001-00046`).
 
 ### Версия 0.16.1

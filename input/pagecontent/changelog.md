@@ -2,6 +2,8 @@
 
 #### Changed
 
+[Prescription MedicationRequest](StructureDefinition-prescription-medicationrequest.html) now limits `dispenseRequest.expectedSupplyDuration` to 90 days with the `prescription-mr-3` invariant instead of `maxValueQuantity`, which validators do not support for `Duration`. The limit is the same.
+
 [Donor deferral reasons](CodeSystem-donor-deferral-reason-cs.html) now include positive and inconclusive test results for brucellosis (`donrsn-0001-00043`, `donrsn-0001-00044`) and malaria (`donrsn-0001-00045`, `donrsn-0001-00046`).
 
 ### Version 0.16.1

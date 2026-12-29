@@ -2,6 +2,8 @@
 
 #### O'zgartirildi
 
+[Prescription MedicationRequest](StructureDefinition-prescription-medicationrequest.html) profilida `dispenseRequest.expectedSupplyDuration` uchun 90 kunlik chegara endi `maxValueQuantity` o‘rniga `prescription-mr-3` invarianti bilan belgilanadi, chunki validatorlar uni `Duration` uchun qo‘llab-quvvatlamaydi. Chegara o‘zgarmadi.
+
 [Donorni chetlatish sabablari](CodeSystem-donor-deferral-reason-cs.html) ro‘yxatiga brutsellyozga (`donrsn-0001-00043`, `donrsn-0001-00044`) va bezgakka (`donrsn-0001-00045`, `donrsn-0001-00046`) tekshiruvlarning ijobiy va shubhali natijalari qo‘shildi.
 
 ### Versiya 0.16.1
